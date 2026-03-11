@@ -1,0 +1,49 @@
+FROM nvcr.io/nvidia/pytorch:21.10-py3
+
+# 1. Set environment variables
+WORKDIR /app
+ARG DEBIAN_FRONTEND=noninteractive
+ENV TZ=Etc/UTC
+
+# 2. Install ALL dependencies (Build + Runtime)
+RUN apt-get update && apt-get install -y \
+    flex \
+    bison \
+    libcairo2-dev \
+    libboost-all-dev \
+    cmake \
+    python3-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# 3. Upgrade pip and install Python requirements
+# Note: If torch is in your requirements.txt, I recommend removing it 
+# to keep the optimized version already in the NVIDIA base image.
+COPY requirements.txt .
+
+RUN pip install --upgrade pip && \
+    pip uninstall -y torch torchvision torchaudio && \
+    pip install torch==1.10.2+cu113 torchvision==0.11.3+cu113 \
+    --extra-index-url https://download.pytorch.org/whl/cu113
+
+RUN pip install -r requirements.txt
+
+# 4. Copy source code
+COPY . .
+
+# 5. Compile DREAMPlace operations
+# We compile and install in the same environment we will run in
+RUN mkdir -p build && \
+    cd build && \
+    cmake .. -DCMAKE_INSTALL_PREFIX=/app -DCMAKE_INSTALL_PREFIX=/app -DCMAKE_CXX_FLAGS="-D_GLIBCXX_USE_CXX11_ABI=0" -DCMAKE_CUDA_FLAGS="-D_GLIBCXX_USE_CXX11_ABI=0" -DCMAKE_BUILD_TYPE=Release -DUSE_CUDA=TRUE \
+    make -j$(nproc) && \
+    make install
+
+# 6. Final environment setup
+ENV PYTHONPATH="/app"
+# Ensure the dynamic linker can find the newly compiled .so files
+ENV LD_LIBRARY_PATH="/app/lib:/opt/conda/lib/python3.8/site-packages/torch/lib:${LD_LIBRARY_PATH}"
+
+# Refresh the linker cache
+RUN ldconfig
+
+ENTRYPOINT ["python", "cypress/engine.py"]

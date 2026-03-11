@@ -50,7 +50,7 @@ logging.basicConfig(
     format="[%(levelname)-7s] %(name)s - %(message)s",
     handlers=[
         logging.FileHandler("DREAMPlace.log", mode="w"),
-        # logging.StreamHandler(sys.stdout),
+        logging.StreamHandler(sys.stdout),
     ],
 )
 

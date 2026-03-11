@@ -12,17 +12,17 @@ ARG ssh_pub_key
 
 RUN echo "$ssh_prv_key"
 RUN echo "$ssh_pub_key"
-RUN mkdir /root/.ssh && \
-    echo "$ssh_prv_key" > /root/.ssh/id_ed25519 && \
-    echo "$ssh_pub_key" > /root/.ssh/id_ed25519.pub && \
-    chmod 600 /root/.ssh/id_ed25519 && \
-    chmod 600 /root/.ssh/id_ed25519.pub && \
-    ssh-keyscan -t rsa github.com >> /root/.ssh/known_hosts
+# RUN mkdir /root/.ssh && \
+#     echo "$ssh_prv_key" > /root/.ssh/id_ed25519 && \
+#     echo "$ssh_pub_key" > /root/.ssh/id_ed25519.pub && \
+#     chmod 600 /root/.ssh/id_ed25519 && \
+#     chmod 600 /root/.ssh/id_ed25519.pub && \
+#     ssh-keyscan -t rsa github.com >> /root/.ssh/known_hosts
 
-RUN git clone --recursive git@github.com:nvlabs/Cypress /Cypress
+RUN git clone --recursive https://github.com/NVlabs/Cypress.git /Cypress
 
-RUN rm /root/.ssh/id_ed25519 && \
-    rm /root/.ssh/id_ed25519.pub
+# RUN rm /root/.ssh/id_ed25519 && \
+#     rm /root/.ssh/id_ed25519.pub
 
 # update torch
 RUN pip install --upgrade pip 
@@ -35,12 +35,11 @@ RUN apt-get update \
             flex \
             libcairo2-dev 
 
-RUN wget -O boost_1_66_0.tar.gz https://boostorg.jfrog.io/artifactory/main/release/1.66.0/source/boost_1_66_0.tar.gz && \
-    tar xvf boost_1_66_0.tar.gz && \
+RUN wget -O boost_1_66_0.tar.bz2 https://archives.boost.io/release/1.66.0/source/boost_1_66_0.tar.bz2 && \
+    tar -xjf boost_1_66_0.tar.bz2 && \
     cd boost_1_66_0 && \
-    ./bootstrap.sh  &&\
+    ./bootstrap.sh && \
     ./b2 -q install -j 16 --without-python
-
 # install system dependency from conda
 RUN conda install -y -c conda-forge bison
 

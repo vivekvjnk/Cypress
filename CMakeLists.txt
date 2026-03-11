@@ -44,6 +44,8 @@ set(CUDA_PROPAGATE_HOST_FLAGS ON)
 # it will change the RPATH when installing 
 set(CMAKE_INSTALL_RPATH_USE_LINK_PATH TRUE)
 
+find_package(Python3 REQUIRED COMPONENTS Interpreter Development)
+set(PYTHON_EXECUTABLE ${Python3_EXECUTABLE})
 include(cmake/TorchExtension.cmake)
 
 set(CMAKE_CXX_STANDARD 14)
