@@ -1,0 +1,183 @@
+UCLA nodes 1.0
+
+NumNodes : 178
+NumTerminals : 16
+
+pcb_component_2 2313 864 
+pcb_component_3 2450 950 
+pcb_component_4 2313 864 
+pcb_component_5 950 2450 
+pcb_component_6 2450 950 
+pcb_component_7 2450 950 
+pcb_component_8 2313 864 
+pcb_component_9 950 2450 
+pcb_component_10 2450 950 
+pcb_component_11 2450 950 
+pcb_component_12 2313 864 
+pcb_component_13 950 2450 
+pcb_component_14 2450 950 
+pcb_component_15 2450 950 
+pcb_component_16 2313 864 
+pcb_component_17 950 2450 
+pcb_component_18 2450 950 
+pcb_component_19 2450 950 
+pcb_component_20 2313 864 
+pcb_component_21 950 2450 
+pcb_component_22 2450 950 
+pcb_component_23 2450 950 
+pcb_component_24 2313 864 
+pcb_component_25 950 2450 
+pcb_component_26 2450 950 
+pcb_component_27 2450 950 
+pcb_component_28 2313 864 
+pcb_component_29 950 2450 
+pcb_component_30 2450 950 
+pcb_component_31 2450 950 
+pcb_component_32 2313 864 
+pcb_component_33 950 2450 
+pcb_component_34 2450 950 
+pcb_component_35 2450 950 
+pcb_component_36 2313 864 
+pcb_component_37 950 2450 
+pcb_component_38 2450 950 
+pcb_component_39 2450 950 
+pcb_component_40 2313 864 
+pcb_component_41 950 2450 
+pcb_component_42 2450 950 
+pcb_component_43 2450 950 
+pcb_component_44 2313 864 
+pcb_component_45 950 2450 
+pcb_component_46 2450 950 
+pcb_component_47 2450 950 
+pcb_component_48 2313 864 
+pcb_component_49 950 2450 
+pcb_component_50 2450 950 
+pcb_component_51 2450 950 
+pcb_component_52 2313 864 
+pcb_component_53 950 2450 
+pcb_component_54 2450 950 
+pcb_component_55 2450 950 
+pcb_component_56 2313 864 
+pcb_component_57 950 2450 
+pcb_component_58 2450 950 
+pcb_component_59 2450 950 
+pcb_component_60 2313 864 
+pcb_component_61 950 2450 
+pcb_component_62 2450 950 
+pcb_component_63 2450 950 
+pcb_component_64 2313 864 
+pcb_component_65 950 2450 
+pcb_component_66 2450 950 
+pcb_component_67 2450 950 
+pcb_component_68 2450 950 
+pcb_component_69 2450 950 
+pcb_component_70 2450 950 
+pcb_component_71 2450 950 
+pcb_component_72 2450 950 
+pcb_component_73 2450 950 
+pcb_component_74 2450 950 
+pcb_component_75 2450 950 
+pcb_component_76 2450 950 
+pcb_component_77 2450 950 
+pcb_component_78 2450 950 
+pcb_component_79 2450 950 
+pcb_component_80 2450 950 
+pcb_component_81 2450 950 
+pcb_component_82 2450 950 
+pcb_component_83 2450 950 
+pcb_component_84 2450 950 
+pcb_component_85 2450 950 
+pcb_component_86 2450 950 
+pcb_component_87 2450 950 
+pcb_component_88 4914 7120 
+pcb_component_91 2450 949 
+pcb_component_92 2449 949 
+pcb_component_93 1559 640 
+pcb_component_94 1559 640 
+pcb_component_95 1560 640 
+pcb_component_96 1560 640 
+pcb_component_97 1560 640 
+pcb_component_98 1560 640 
+pcb_component_99 1560 640 
+pcb_component_100 1560 640 
+pcb_component_101 1560 640 
+pcb_component_102 1560 640 
+pcb_component_103 1560 640 
+pcb_component_104 1560 640 
+pcb_component_105 1560 640 
+pcb_component_106 1560 640 
+pcb_component_107 1560 640 
+pcb_component_108 1560 640 
+pcb_component_109 1560 640 
+pcb_component_110 1560 640 
+pcb_component_111 1560 640 
+pcb_component_112 1560 640 
+pcb_component_113 1560 640 
+pcb_component_114 3299 2699 
+pcb_component_115 3299 2699 
+pcb_component_117 3700 2499 
+pcb_component_118 950 2450 
+pcb_component_119 950 2450 
+pcb_component_120 950 2450 
+pcb_component_121 950 2450 
+pcb_component_122 950 2450 
+pcb_component_123 2450 950 
+pcb_component_124 2450 950 
+pcb_component_125 2450 950 
+pcb_component_126 2450 950 
+pcb_component_127 2450 950 
+pcb_component_128 2450 950 
+pcb_component_129 2450 950 
+pcb_component_130 950 2450 
+pcb_component_131 2450 950 
+pcb_component_132 2450 950 
+pcb_component_133 4398 7589 
+pcb_component_134 2450 950 
+pcb_component_135 1799 10500 
+pcb_component_136 1600 6600 
+pcb_component_137 4199 5000 
+pcb_component_138 1600 6600 
+pcb_component_139 1799 10500 
+pcb_component_140 2600 5600 
+pcb_component_141 1600 8900 
+pcb_component_142 4180 1219 
+pcb_component_143 10500 1799 
+pcb_component_144 2849 1400 
+pcb_component_145 1400 2849 
+pcb_component_146 1400 2849 
+pcb_component_147 2450 950 
+pcb_component_148 4378 7360 
+pcb_component_151 2850 1400 
+pcb_component_152 2850 1400 
+pcb_component_153 2850 1400 
+pcb_component_154 2850 1400 
+pcb_component_163 2449 949 
+pcb_component_164 2449 950 
+pcb_component_165 2450 949 
+pcb_component_166 2450 950 
+pcb_component_167 7150 3350 
+pcb_component_168 2449 950 
+pcb_component_169 2449 950 
+pcb_component_170 2449 950 
+pcb_component_171 2449 950 
+pcb_component_172 1500 1500 
+pcb_component_173 1500 1500 
+pcb_component_174 1500 1500 
+pcb_component_175 31980 1500 
+pcb_component_177 24360 1500 
+pcb_component_0 13000 13000 terminal
+pcb_component_1 6022 11600 terminal
+pcb_component_89 5839 13460 terminal
+pcb_component_90 5839 13460 terminal
+pcb_component_116 4409 12700 terminal
+pcb_component_149 9079 9444 terminal
+pcb_component_150 9079 9444 terminal
+pcb_component_155 16154 10700 terminal
+pcb_component_156 16154 10700 terminal
+pcb_component_157 16154 10700 terminal
+pcb_component_158 16154 10700 terminal
+pcb_component_159 16154 10700 terminal
+pcb_component_160 16154 10700 terminal
+pcb_component_161 16154 10700 terminal
+pcb_component_162 16154 10700 terminal
+pcb_component_176 42140 1500 terminal

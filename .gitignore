@@ -5,6 +5,7 @@ obj
 *.a
 *.pyc
 results
+results_big
 log
 dreamplace/version.py
 dist

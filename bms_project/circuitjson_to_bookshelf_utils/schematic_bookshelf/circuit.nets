@@ -1,0 +1,470 @@
+UCLA nets 1.0
+
+NumNets : 227
+NumPins : 238
+
+NetDegree : 1 N0
+	schematic_component_1 I : -1000 299
+NetDegree : 1 N1
+	schematic_component_1 I : 1000 -500
+NetDegree : 1 N2
+	schematic_component_8 I : 550 0
+NetDegree : 1 N3
+	schematic_component_19 I : -550 0
+NetDegree : 1 N4
+	schematic_component_19 I : 550 0
+NetDegree : 2 N5
+	schematic_component_23 I : 0 549
+	schematic_component_1 I : -1000 700
+NetDegree : 2 N6
+	schematic_component_23 I : 0 -549
+	schematic_component_1 I : -1000 -100
+NetDegree : 1 N7
+	schematic_component_26 I : -550 0
+NetDegree : 1 N8
+	schematic_component_26 I : 550 0
+NetDegree : 1 N9
+	schematic_component_27 I : -550 0
+NetDegree : 1 N10
+	schematic_component_27 I : 550 0
+NetDegree : 1 N11
+	schematic_component_37 I : -549 0
+NetDegree : 1 N12
+	schematic_component_37 I : 549 0
+NetDegree : 1 N13
+	schematic_component_44 I : 600 700
+NetDegree : 1 N14
+	schematic_component_44 I : 600 500
+NetDegree : 1 N15
+	schematic_component_46 I : 600 99
+NetDegree : 1 N16
+	schematic_component_2 I : -549 290
+NetDegree : 1 N17
+	schematic_component_2 I : 0 -399
+NetDegree : 2 N18
+	schematic_component_2 I : 549 289
+	schematic_component_25 I : 0 -549
+NetDegree : 2 N19
+	schematic_component_2 I : 549 289
+	schematic_component_6 I : -549 0
+NetDegree : 1 N20
+	schematic_component_25 I : 0 549
+NetDegree : 2 N21
+	schematic_component_6 I : 549 0
+	schematic_component_7 I : -550 0
+NetDegree : 1 N22
+	schematic_component_7 I : 550 0
+NetDegree : 1 N23
+	schematic_component_0 I : 1000 -1100
+NetDegree : 1 N24
+	schematic_component_0 I : 1000 -300
+NetDegree : 1 N25
+	schematic_component_0 I : 1000 -900
+NetDegree : 1 N26
+	schematic_component_1 I : 1000 700
+NetDegree : 1 N27
+	schematic_component_45 I : 599 100
+NetDegree : 1 N28
+	schematic_component_45 I : 599 -100
+NetDegree : 1 N29
+	schematic_component_39 I : -100 -600
+NetDegree : 1 N30
+	schematic_component_21 I : -549 0
+NetDegree : 2 N31
+	schematic_component_21 I : 549 0
+	schematic_component_39 I : 99 -600
+NetDegree : 1 N32
+	schematic_component_0 I : 1000 -2300
+NetDegree : 1 N33
+	schematic_component_0 I : 1000 -100
+NetDegree : 1 N34
+	schematic_component_30 I : -549 0
+NetDegree : 1 N35
+	schematic_component_30 I : 549 0
+NetDegree : 1 N36
+	schematic_component_31 I : -550 0
+NetDegree : 1 N37
+	schematic_component_31 I : 550 0
+NetDegree : 1 N38
+	schematic_component_32 I : -549 0
+NetDegree : 1 N39
+	schematic_component_32 I : 549 0
+NetDegree : 1 N40
+	schematic_component_33 I : -550 0
+NetDegree : 1 N41
+	schematic_component_33 I : 549 0
+NetDegree : 1 N42
+	schematic_component_44 I : 600 -299
+NetDegree : 1 N43
+	schematic_component_28 I : -549 0
+NetDegree : 1 N44
+	schematic_component_28 I : 549 0
+NetDegree : 1 N45
+	schematic_component_8 I : -550 0
+NetDegree : 1 N46
+	schematic_component_29 I : -549 0
+NetDegree : 1 N47
+	schematic_component_29 I : 549 0
+NetDegree : 1 N48
+	schematic_component_1 I : -1000 700
+NetDegree : 1 N49
+	schematic_component_1 I : -1000 -500
+NetDegree : 1 N50
+	schematic_component_1 I : -1000 500
+NetDegree : 1 N51
+	schematic_component_1 I : -1000 -700
+NetDegree : 1 N52
+	schematic_component_35 I : -549 0
+NetDegree : 1 N53
+	schematic_component_35 I : 549 0
+NetDegree : 2 N54
+	schematic_component_23 I : 0 549
+	schematic_component_1 I : -1000 299
+NetDegree : 1 N55
+	schematic_component_23 I : 0 -549
+NetDegree : 1 N56
+	schematic_component_1 I : -1000 99
+NetDegree : 1 N57
+	schematic_component_1 I : -1000 -100
+NetDegree : 1 N58
+	schematic_component_1 I : -1000 -299
+NetDegree : 1 N59
+	schematic_component_1 I : 1000 700
+NetDegree : 1 N60
+	schematic_component_1 I : 1000 -700
+NetDegree : 1 N61
+	schematic_component_1 I : 1000 -500
+NetDegree : 1 N62
+	schematic_component_1 I : 1000 500
+NetDegree : 1 N63
+	schematic_component_36 I : -549 0
+NetDegree : 1 N64
+	schematic_component_36 I : 549 0
+NetDegree : 1 N65
+	schematic_component_1 I : 1000 100
+NetDegree : 1 N66
+	schematic_component_46 I : 600 -99
+NetDegree : 1 N67
+	schematic_component_1 I : 1000 -99
+NetDegree : 1 N68
+	schematic_component_1 I : 1000 299
+NetDegree : 1 N69
+	schematic_component_40 I : -99 -599
+NetDegree : 1 N70
+	schematic_component_5 I : -550 0
+NetDegree : 2 N71
+	schematic_component_5 I : 550 0
+	schematic_component_40 I : 99 -599
+NetDegree : 1 N72
+	schematic_component_44 I : 600 -700
+NetDegree : 1 N73
+	schematic_component_44 I : 600 -500
+NetDegree : 1 N74
+	schematic_component_44 I : 600 299
+NetDegree : 1 N75
+	schematic_component_44 I : 600 -99
+NetDegree : 2 N76
+	schematic_component_20 I : -549 0
+	schematic_component_44 I : 600 100
+NetDegree : 1 N77
+	schematic_component_20 I : 549 0
+NetDegree : 1 N78
+	schematic_component_0 I : 1000 -500
+NetDegree : 1 N79
+	schematic_component_0 I : 1000 299
+NetDegree : 1 N80
+	schematic_component_0 I : -1000 3200
+NetDegree : 1 N81
+	schematic_component_0 I : 1000 -2500
+NetDegree : 1 N82
+	schematic_component_0 I : 1000 -2900
+NetDegree : 1 N83
+	schematic_component_0 I : -1000 -3200
+NetDegree : 1 N84
+	schematic_component_0 I : -1000 -2800
+NetDegree : 1 N85
+	schematic_component_0 I : -1000 -2400
+NetDegree : 1 N86
+	schematic_component_0 I : -1000 -2000
+NetDegree : 1 N87
+	schematic_component_0 I : -1000 -1600
+NetDegree : 1 N88
+	schematic_component_0 I : -1000 -1199
+NetDegree : 1 N89
+	schematic_component_0 I : -1000 -799
+NetDegree : 1 N90
+	schematic_component_0 I : -1000 -399
+NetDegree : 1 N91
+	schematic_component_0 I : -1000 0
+NetDegree : 1 N92
+	schematic_component_0 I : -1000 400
+NetDegree : 1 N93
+	schematic_component_0 I : -1000 800
+NetDegree : 1 N94
+	schematic_component_0 I : -1000 1200
+NetDegree : 1 N95
+	schematic_component_0 I : -1000 1600
+NetDegree : 1 N96
+	schematic_component_0 I : -1000 2000
+NetDegree : 1 N97
+	schematic_component_0 I : -1000 2400
+NetDegree : 1 N98
+	schematic_component_0 I : -1000 2800
+NetDegree : 1 N99
+	schematic_component_0 I : 1000 -3100
+NetDegree : 1 N100
+	schematic_component_0 I : -1000 -3000
+NetDegree : 1 N101
+	schematic_component_0 I : -1000 -2600
+NetDegree : 1 N102
+	schematic_component_0 I : -1000 -2200
+NetDegree : 1 N103
+	schematic_component_0 I : -1000 -1800
+NetDegree : 1 N104
+	schematic_component_0 I : -1000 -1400
+NetDegree : 1 N105
+	schematic_component_0 I : -1000 -999
+NetDegree : 1 N106
+	schematic_component_0 I : -1000 -599
+NetDegree : 1 N107
+	schematic_component_0 I : -1000 -199
+NetDegree : 1 N108
+	schematic_component_0 I : -1000 200
+NetDegree : 1 N109
+	schematic_component_0 I : -1000 600
+NetDegree : 1 N110
+	schematic_component_0 I : -1000 1000
+NetDegree : 1 N111
+	schematic_component_0 I : -1000 1400
+NetDegree : 1 N112
+	schematic_component_0 I : -1000 1800
+NetDegree : 1 N113
+	schematic_component_0 I : -1000 2200
+NetDegree : 1 N114
+	schematic_component_0 I : -1000 2600
+NetDegree : 1 N115
+	schematic_component_0 I : -1000 3000
+NetDegree : 1 N116
+	schematic_component_0 I : 1000 2300
+NetDegree : 1 N117
+	schematic_component_0 I : 1000 2100
+NetDegree : 1 N118
+	schematic_component_0 I : 1000 1900
+NetDegree : 1 N119
+	schematic_component_0 I : 1000 1700
+NetDegree : 1 N120
+	schematic_component_0 I : 1000 1500
+NetDegree : 1 N121
+	schematic_component_0 I : 1000 1299
+NetDegree : 1 N122
+	schematic_component_0 I : 1000 1099
+NetDegree : 1 N123
+	schematic_component_0 I : 1000 899
+NetDegree : 1 N124
+	schematic_component_41 I : 600 1500
+NetDegree : 1 N125
+	schematic_component_41 I : 600 1299
+NetDegree : 1 N126
+	schematic_component_41 I : 600 1099
+NetDegree : 1 N127
+	schematic_component_41 I : 600 899
+NetDegree : 1 N128
+	schematic_component_41 I : 600 699
+NetDegree : 1 N129
+	schematic_component_41 I : 600 499
+NetDegree : 1 N130
+	schematic_component_41 I : 600 299
+NetDegree : 1 N131
+	schematic_component_41 I : 600 99
+NetDegree : 1 N132
+	schematic_component_41 I : 600 -100
+NetDegree : 1 N133
+	schematic_component_41 I : 600 -300
+NetDegree : 1 N134
+	schematic_component_41 I : 600 -500
+NetDegree : 1 N135
+	schematic_component_41 I : 600 -700
+NetDegree : 1 N136
+	schematic_component_41 I : 600 -900
+NetDegree : 1 N137
+	schematic_component_41 I : 600 -1100
+NetDegree : 1 N138
+	schematic_component_41 I : 600 -1300
+NetDegree : 1 N139
+	schematic_component_41 I : 600 -1500
+NetDegree : 1 N140
+	schematic_component_42 I : 600 -99
+NetDegree : 1 N141
+	schematic_component_42 I : 600 99
+NetDegree : 1 N142
+	schematic_component_0 I : 1000 -1300
+NetDegree : 1 N143
+	schematic_component_0 I : 1000 -1900
+NetDegree : 1 N144
+	schematic_component_0 I : 1000 -1500
+NetDegree : 1 N145
+	schematic_component_0 I : 1000 -1700
+NetDegree : 1 N146
+	schematic_component_0 I : 1000 2500
+NetDegree : 1 N147
+	schematic_component_0 I : 1000 -2100
+NetDegree : 1 N148
+	schematic_component_0 I : 1000 -700
+NetDegree : 1 N149
+	schematic_component_0 I : 1000 99
+NetDegree : 1 N150
+	schematic_component_0 I : 1000 -2700
+NetDegree : 1 N151
+	schematic_component_0 I : 1000 2900
+NetDegree : 1 N152
+	schematic_component_0 I : 1000 2700
+NetDegree : 1 N153
+	schematic_component_11 I : -550 0
+NetDegree : 1 N154
+	schematic_component_13 I : -550 0
+NetDegree : 1 N155
+	schematic_component_11 I : -550 0
+NetDegree : 1 N156
+	schematic_component_11 I : 550 0
+NetDegree : 1 N157
+	schematic_component_13 I : -550 0
+NetDegree : 1 N158
+	schematic_component_13 I : 550 0
+NetDegree : 1 N159
+	schematic_component_34 I : -549 0
+NetDegree : 1 N160
+	schematic_component_34 I : 549 0
+NetDegree : 1 N161
+	schematic_component_65 I : -200 0
+NetDegree : 1 N162
+	schematic_component_66 I : -200 0
+NetDegree : 1 N163
+	schematic_component_9 I : -550 0
+NetDegree : 1 N164
+	schematic_component_9 I : 550 0
+NetDegree : 1 N165
+	schematic_component_69 I : -1000 0
+NetDegree : 1 N166
+	schematic_component_69 I : 1000 0
+NetDegree : 1 N167
+	schematic_component_10 I : -550 0
+NetDegree : 1 N168
+	schematic_component_10 I : 550 0
+NetDegree : 1 N169
+	schematic_component_70 I : -1000 0
+NetDegree : 1 N170
+	schematic_component_70 I : 1000 0
+NetDegree : 1 N171
+	schematic_component_12 I : -549 0
+NetDegree : 1 N172
+	schematic_component_12 I : 549 0
+NetDegree : 1 N173
+	schematic_component_71 I : -1000 0
+NetDegree : 1 N174
+	schematic_component_71 I : 1000 0
+NetDegree : 1 N175
+	schematic_component_14 I : -550 0
+NetDegree : 1 N176
+	schematic_component_14 I : 550 0
+NetDegree : 1 N177
+	schematic_component_72 I : -1000 0
+NetDegree : 1 N178
+	schematic_component_72 I : 1000 0
+NetDegree : 1 N179
+	schematic_component_15 I : -549 0
+NetDegree : 1 N180
+	schematic_component_15 I : 549 0
+NetDegree : 1 N181
+	schematic_component_73 I : -1000 0
+NetDegree : 1 N182
+	schematic_component_73 I : 1000 0
+NetDegree : 1 N183
+	schematic_component_16 I : -549 0
+NetDegree : 1 N184
+	schematic_component_16 I : 549 0
+NetDegree : 1 N185
+	schematic_component_74 I : -1000 0
+NetDegree : 1 N186
+	schematic_component_74 I : 1000 0
+NetDegree : 1 N187
+	schematic_component_17 I : -550 0
+NetDegree : 1 N188
+	schematic_component_17 I : 550 0
+NetDegree : 1 N189
+	schematic_component_75 I : -1000 0
+NetDegree : 1 N190
+	schematic_component_75 I : 1000 0
+NetDegree : 1 N191
+	schematic_component_18 I : -549 0
+NetDegree : 1 N192
+	schematic_component_18 I : 549 0
+NetDegree : 1 N193
+	schematic_component_76 I : -1000 0
+NetDegree : 1 N194
+	schematic_component_76 I : 1000 0
+NetDegree : 1 N195
+	schematic_component_4 I : 519 0
+NetDegree : 1 N196
+	schematic_component_4 I : -519 0
+NetDegree : 1 N197
+	schematic_component_24 I : -549 0
+NetDegree : 1 N198
+	schematic_component_24 I : 549 0
+NetDegree : 1 N199
+	schematic_component_48 I : -200 0
+NetDegree : 1 N200
+	schematic_component_38 I : -550 0
+NetDegree : 1 N201
+	schematic_component_38 I : 550 0
+NetDegree : 2 N202
+	schematic_component_22 I : 549 0
+	schematic_component_3 I : -540 0
+NetDegree : 2 N203
+	schematic_component_3 I : 540 0
+	schematic_component_43 I : 99 599
+NetDegree : 1 N204
+	schematic_component_43 I : -99 599
+NetDegree : 1 N205
+	schematic_component_22 I : -549 0
+NetDegree : 1 N206
+	schematic_component_47 I : -200 0
+NetDegree : 1 N207
+	schematic_component_49 I : -199 0
+NetDegree : 1 N208
+	schematic_component_50 I : -200 0
+NetDegree : 1 N209
+	schematic_component_51 I : -199 0
+NetDegree : 1 N210
+	schematic_component_52 I : -200 0
+NetDegree : 1 N211
+	schematic_component_53 I : -200 0
+NetDegree : 1 N212
+	schematic_component_54 I : -200 0
+NetDegree : 1 N213
+	schematic_component_55 I : -200 0
+NetDegree : 1 N214
+	schematic_component_56 I : -200 0
+NetDegree : 1 N215
+	schematic_component_57 I : -200 0
+NetDegree : 1 N216
+	schematic_component_58 I : -200 0
+NetDegree : 1 N217
+	schematic_component_59 I : -200 0
+NetDegree : 1 N218
+	schematic_component_60 I : -200 0
+NetDegree : 1 N219
+	schematic_component_61 I : -200 0
+NetDegree : 1 N220
+	schematic_component_62 I : -199 0
+NetDegree : 1 N221
+	schematic_component_63 I : -200 0
+NetDegree : 1 N222
+	schematic_component_64 I : -200 0
+NetDegree : 1 N223
+	schematic_component_65 I : -200 0
+NetDegree : 1 N224
+	schematic_component_66 I : -200 0
+NetDegree : 1 N225
+	schematic_component_67 I : -200 0
+NetDegree : 1 N226
+	schematic_component_68 I : -199 0

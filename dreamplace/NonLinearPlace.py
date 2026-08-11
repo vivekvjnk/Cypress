@@ -403,7 +403,8 @@ class NonLinearPlace(BasicPlace.BasicPlace):
                     )
                     
                     if params.enable_rotation and update_orient_cond:
-                        best_wl, best_nc = model.wirelength.data, model.net_crossing.data
+                        best_wl = model.wirelength.data
+                        best_nc = model.net_crossing.data if hasattr(model, 'net_crossing') and model.net_crossing is not None else 0
                         for _ in range(100):
                             model.op_collections.pin_pos_op.use_best_theta = False
                             model.freeze_pos = True
@@ -415,11 +416,13 @@ class NonLinearPlace(BasicPlace.BasicPlace):
                             # with torch.no_grad():
                                 # self.orient_logits -= 1e-5 * grad_rot
                             # if model.wirelength.data < best_wl or model.net_crossing.data < best_nc:
-                            if model.wirelength.data < best_wl and model.net_crossing.data < best_nc:
+                            has_nc = hasattr(model, 'net_crossing') and model.net_crossing is not None
+                            if (model.wirelength.data < best_wl and model.net_crossing.data < best_nc) if has_nc else (model.wirelength.data < best_wl):
                             # if model.wirelength.data < best_wl:
                                 logging.info("update best theta")
                                 self.update_best_theta()
-                                best_wl, best_nc = model.wirelength.data, model.net_crossing.data
+                                best_wl = model.wirelength.data
+                                best_nc = model.net_crossing.data if has_nc else 0
                             model.freeze_pos = False
                             model.op_collections.pin_pos_op.use_best_theta = True
                     else:
