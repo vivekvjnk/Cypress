@@ -1,0 +1,1006 @@
+[INFO   ] DREAMPlace - parameters = {'aux_input': 'bms_project/power_circuit/bookshelf/circuit.aux', 'lef_input': '', 'def_input': '', 'verilog_input': '', 'gpu': 1, 'gpu_id': 0, 'num_bins_x': 128, 'num_bins_y': 128, 'global_place_stages': [{'num_bins_x': 128, 'num_bins_y': 128, 'iteration': 5000, 'learning_rate': 0.01, 'wirelength': 'weighted_average', 'optimizer': 'nesterov', 'Llambda_density_weight_iteration': 1, 'Lsub_iteration': 1}], 'target_density': 0.7, 'density_weight': 8e-05, 'net_crossing_flag': 0, 'net_crossing_weight': 0.0, 'random_seed': 42, 'result_dir': 'bms_project/power_circuit/results', 'scale_factor': 1.0, 'ignore_net_weight': 10, 'shift_factor': [0.0, 0.0], 'ignore_net_degree': 100, 'gp_noise_ratio': 0.025, 'enable_fillers': 0, 'global_place_flag': 1, 'legalize_flag': 1, 'detailed_place_flag': 0, 'stop_overflow': 0.07, 'dtype': 'float32', 'detailed_place_engine': '', 'detailed_place_command': '-nolegal -nodetail', 'plot_flag': 1, 'RePlAce_ref_hpwl': 350000, 'RePlAce_LOWER_PCOF': 0.95, 'RePlAce_UPPER_PCOF': 1.05, 'gamma': 10.0, 'RePlAce_skip_energy_flag': 0, 'random_center_init_flag': 1, 'init_loc_perc_x': 0.5, 'init_loc_perc_y': 0.5, 'sort_nets_by_degree': 0, 'num_threads': 8, 'dump_global_place_solution_flag': 0, 'dump_legalize_solution_flag': 0, 'routability_opt_flag': 0, 'route_num_bins_x': 512, 'route_num_bins_y': 512, 'node_area_adjust_overflow': 0.15, 'max_num_area_adjust': 3, 'adjust_nctugr_area_flag': 0, 'adjust_rudy_area_flag': 1, 'adjust_pin_area_flag': 1, 'area_adjust_stop_ratio': 0.01, 'route_area_adjust_stop_ratio': 0.01, 'pin_area_adjust_stop_ratio': 0.05, 'unit_horizontal_capacity': 1.5625, 'unit_vertical_capacity': 1.45, 'unit_pin_capacity': 0.058, 'max_route_opt_adjust_rate': 2.0, 'route_opt_adjust_exponent': 2.0, 'pin_stretch_ratio': 1.414213562, 'max_pin_opt_adjust_rate': 1.5, 'deterministic_flag': 0, 'get_congestion_map': 0, 'macro_halo_x': 0, 'macro_halo_y': 0, 'macro_overlap_flag': 0, 'macro_overlap_weight': 8e-06, 'macro_overlap_mult_weight': 1, 'macro_padding_x': 0, 'macro_padding_y': 0, 'bndry_padding_x': 0, 'bndry_padding_y': 0, 'pin_density': -1, 'route_info_input': '', 'evaluate_pl': 0, 'risa_weights': 0, 'proj_name': 'default', 'create_gif': 1, 'enable_rotation': 1, 'plot_frequency': 50}
+[INFO   ] DREAMPlace - 
+========================================================
+                       DREAMPlace
+            Yibo Lin (http://yibolin.com)
+   David Z. Pan (http://users.ece.utexas.edu/~dpan)
+========================================================
+
+[INFO   ] DREAMPlace - setting up raw database takes 0.35 seconds
+[INFO   ] DREAMPlace - set shift_factor = (0, 0), as original row bbox = (0, 0, 100000, 100000)
+[INFO   ] DREAMPlace - set scale_factor = 1, as site_width = 1
+[INFO   ] DREAMPlace - shift coordinate system by (0, 0), scale coordinate system by 1
+[INFO   ] DREAMPlace - detect movable macros 162, area 6.8182e+08, reduce those area from movable_area
+[INFO   ] DREAMPlace - 
+================================= Benchmark Statistics =================================
+#nodes = 178, #terminals = 16, # terminal_NIs = 0, #movable = 162, #nets = 298
+die area = (0, 0, 100000, 100000) 1e+10
+row height = 1, site width = 1
+num_bins = 128x128, bin sizes = 781.25x781.25
+#pins = 548, #movable_pins = 343
+total_movable_node_area = 6.8182e+08, total_fixed_node_area = 1.83066e+09, total_space_area = 8.2607e+09
+total_movable_node_area = 0, total_fixed_node_area = 2.51248e+09, total_space_area = 7.57888e+09
+utilization = 0, target_density = 0.7
+total_filler_node_area = 0, #fillers = 0, filler sizes = 0x0
+========================================================================================
+[INFO   ] DREAMPlace - setting up placement database takes 0.39 seconds
+[INFO   ] DREAMPlace - move cells to location (50000.0, 50000.0) with random noise
+[INFO   ] DREAMPlace - Using Torch GPU device # 0: NVIDIA RTX 1000 Ada Generation Laptop GPU
+[WARNING] DREAMPlace - net weights are all the same, ignored
+[INFO   ] DREAMPlace - POWVFILE = /Cypress/thirdparty/NCTUgr.ICCAD2012/POWV9.dat
+[INFO   ] DREAMPlace - POSTFILE = /Cypress/thirdparty/NCTUgr.ICCAD2012/POST9.dat
+[INFO   ] DREAMPlace - non-linear placement initialization takes 3.42 seconds
+[INFO   ] DREAMPlace - 128x128 bins #bins 128x128, bin sizes 781.25x781.25, max_num_bins = 43, padding = 0
+[INFO   ] dreamplace.ops.electric_potential.electric_potential - regard 162 cells as movable macros in global placement
+[INFO   ] DREAMPlace - 128x128 bins #bins 128x128, bin sizes 781.25x781.25, max_num_bins = 43, padding = 0
+[INFO   ] dreamplace.ops.electric_potential.electric_potential - regard 162 cells as movable macros in global placement
+[INFO   ] DREAMPlace - 128x128 bins #bins 128x128, bin sizes 781.25x781.25, max_num_bins = 43, padding = 0
+[INFO   ] dreamplace.ops.electric_potential.electric_potential - regard 0 cells as movable macros in global placement
+[WARNING] DREAMPlace - quadratic density penalty is disabled, density weight update is forced to be based on HPWL
+[INFO   ] DREAMPlace - use nesterov optimizer
+[INFO   ] DREAMPlace - add 2.5% noise
+[INFO   ] dreamplace.ops.electric_potential.electric_potential - fixed density map: average 74453.5, max 427246, bin area 610352
+[INFO   ] DREAMPlace - nesterov initialization takes 0.0237591 seconds
+[INFO   ] dreamplace.ops.electric_potential.electric_potential - fixed density map: average 74453.5, max 427246, bin area 610352
+[INFO   ] DREAMPlace - density_weight = 2.150374E-12
+[INFO   ] DREAMPlace - plotting to bms_project/power_circuit/results/circuit/plot/iter0000.png takes 0.035 seconds
+[INFO   ] DREAMPlace - optimizer step 8.379 ms
+[INFO   ] DREAMPlace - iteration    0, (   0,  0,  0), Obj 1.781458E+07, NetCrossing 3.788E+01, NetCrossingWeight 0.000000E+00, DensityWeight 0.000000E+00, HPWL 2.913910E+07, Overflow 7.475529E-01, MaxDensity 8.627E+01, gamma 1.562500E+05, time 1.192ms
+[INFO   ] DREAMPlace - full step 48.178 ms
+[INFO   ] DREAMPlace - optimizer step 3.812 ms
+[INFO   ] DREAMPlace - iteration    1, (   1,  0,  0), Obj 1.238848E+07, NetCrossing 4.457E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.150374E-12, HPWL 2.377914E+07, Overflow 5.984769E-01, MaxDensity 2.128E+01, gamma 4.293648E+04, time 0.978ms
+[INFO   ] DREAMPlace - full step 5.235 ms
+[INFO   ] DREAMPlace - optimizer step 3.309 ms
+[INFO   ] DREAMPlace - iteration    2, (   2,  0,  0), Obj 2.106472E+07, NetCrossing 4.330E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.257441E-12, HPWL 2.266702E+07, Overflow 6.118375E-01, MaxDensity 1.789E+01, gamma 2.002380E+04, time 0.936ms
+[INFO   ] DREAMPlace - full step 4.620 ms
+[INFO   ] DREAMPlace - optimizer step 1.465 ms
+[INFO   ] DREAMPlace - iteration    3, (   3,  0,  0), Obj 2.157964E+07, NetCrossing 4.304E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.369602E-12, HPWL 2.244111E+07, Overflow 6.253419E-01, MaxDensity 1.759E+01, gamma 2.144058E+04, time 0.869ms
+[INFO   ] DREAMPlace - full step 2.684 ms
+[INFO   ] DREAMPlace - optimizer step 2.742 ms
+[INFO   ] DREAMPlace - iteration    4, (   4,  0,  0), Obj 2.152935E+07, NetCrossing 4.026E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.487087E-12, HPWL 2.230452E+07, Overflow 6.222510E-01, MaxDensity 1.387E+01, gamma 2.297453E+04, time 0.836ms
+[INFO   ] DREAMPlace - full step 3.932 ms
+[INFO   ] DREAMPlace - optimizer step 2.723 ms
+[INFO   ] DREAMPlace - iteration    5, (   5,  0,  0), Obj 2.150125E+07, NetCrossing 4.145E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.610136E-12, HPWL 2.228246E+07, Overflow 6.171848E-01, MaxDensity 1.750E+01, gamma 2.261403E+04, time 0.847ms
+[INFO   ] DREAMPlace - full step 3.920 ms
+[INFO   ] DREAMPlace - optimizer step 2.736 ms
+[INFO   ] DREAMPlace - iteration    6, (   6,  0,  0), Obj 2.150064E+07, NetCrossing 4.201E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.738999E-12, HPWL 2.223383E+07, Overflow 6.283126E-01, MaxDensity 1.516E+01, gamma 2.203533E+04, time 0.820ms
+[INFO   ] DREAMPlace - full step 3.897 ms
+[INFO   ] DREAMPlace - optimizer step 2.998 ms
+[INFO   ] DREAMPlace - iteration    7, (   7,  0,  0), Obj 2.150483E+07, NetCrossing 4.731E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.873936E-12, HPWL 2.221154E+07, Overflow 6.126944E-01, MaxDensity 1.750E+01, gamma 2.332642E+04, time 0.833ms
+[INFO   ] DREAMPlace - full step 4.194 ms
+[INFO   ] DREAMPlace - optimizer step 1.515 ms
+[INFO   ] DREAMPlace - iteration    8, (   8,  0,  0), Obj 2.148703E+07, NetCrossing 4.433E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.015220E-12, HPWL 2.219731E+07, Overflow 6.190172E-01, MaxDensity 1.546E+01, gamma 2.153480E+04, time 0.876ms
+[INFO   ] DREAMPlace - full step 2.757 ms
+[INFO   ] DREAMPlace - optimizer step 2.832 ms
+[INFO   ] DREAMPlace - iteration    9, (   9,  0,  0), Obj 2.150777E+07, NetCrossing 4.049E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.163133E-12, HPWL 2.218228E+07, Overflow 6.148440E-01, MaxDensity 1.649E+01, gamma 2.224290E+04, time 0.863ms
+[INFO   ] DREAMPlace - full step 4.052 ms
+[INFO   ] DREAMPlace - optimizer step 1.494 ms
+[INFO   ] DREAMPlace - iteration   10, (  10,  0,  0), Obj 2.149813E+07, NetCrossing 4.084E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.317969E-12, HPWL 2.216818E+07, Overflow 6.267799E-01, MaxDensity 1.506E+01, gamma 2.177298E+04, time 0.865ms
+[INFO   ] DREAMPlace - full step 2.720 ms
+[INFO   ] DREAMPlace - optimizer step 1.478 ms
+[INFO   ] DREAMPlace - iteration   11, (  11,  0,  0), Obj 2.150329E+07, NetCrossing 4.339E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.480037E-12, HPWL 2.215810E+07, Overflow 6.257182E-01, MaxDensity 1.489E+01, gamma 2.314419E+04, time 0.851ms
+[INFO   ] DREAMPlace - full step 2.687 ms
+[INFO   ] DREAMPlace - optimizer step 1.561 ms
+[INFO   ] DREAMPlace - iteration   12, (  12,  0,  0), Obj 2.148641E+07, NetCrossing 4.001E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.649657E-12, HPWL 2.215868E+07, Overflow 6.368696E-01, MaxDensity 1.541E+01, gamma 2.301880E+04, time 0.852ms
+[INFO   ] DREAMPlace - full step 2.790 ms
+[INFO   ] DREAMPlace - optimizer step 1.590 ms
+[INFO   ] DREAMPlace - iteration   13, (  13,  0,  0), Obj 2.148776E+07, NetCrossing 4.405E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.831826E-12, HPWL 2.215176E+07, Overflow 6.333063E-01, MaxDensity 1.541E+01, gamma 2.437045E+04, time 0.901ms
+[INFO   ] DREAMPlace - full step 2.877 ms
+[INFO   ] DREAMPlace - optimizer step 1.630 ms
+[INFO   ] DREAMPlace - iteration   14, (  14,  0,  0), Obj 2.147089E+07, NetCrossing 4.036E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.017788E-12, HPWL 2.215105E+07, Overflow 6.422173E-01, MaxDensity 1.541E+01, gamma 2.393013E+04, time 0.907ms
+[INFO   ] DREAMPlace - full step 2.920 ms
+[INFO   ] DREAMPlace - optimizer step 1.449 ms
+[INFO   ] DREAMPlace - iteration   15, (  15,  0,  0), Obj 2.147636E+07, NetCrossing 4.589E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.212354E-12, HPWL 2.214755E+07, Overflow 6.385050E-01, MaxDensity 1.541E+01, gamma 2.504651E+04, time 0.849ms
+[INFO   ] DREAMPlace - full step 2.653 ms
+[INFO   ] DREAMPlace - optimizer step 1.518 ms
+[INFO   ] DREAMPlace - iteration   16, (  16,  0,  0), Obj 2.146222E+07, NetCrossing 4.471E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.415900E-12, HPWL 2.214849E+07, Overflow 6.423813E-01, MaxDensity 1.541E+01, gamma 2.457524E+04, time 0.865ms
+[INFO   ] DREAMPlace - full step 2.733 ms
+[INFO   ] DREAMPlace - optimizer step 1.536 ms
+[INFO   ] DREAMPlace - iteration   17, (  17,  0,  0), Obj 2.146826E+07, NetCrossing 4.015E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.636088E-12, HPWL 2.214656E+07, Overflow 6.409091E-01, MaxDensity 1.538E+01, gamma 2.506754E+04, time 0.853ms
+[INFO   ] DREAMPlace - full step 2.752 ms
+[INFO   ] DREAMPlace - optimizer step 1.526 ms
+[INFO   ] DREAMPlace - iteration   18, (  18,  0,  0), Obj 2.146193E+07, NetCrossing 3.923E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.859137E-12, HPWL 2.214642E+07, Overflow 6.426464E-01, MaxDensity 1.525E+01, gamma 2.487942E+04, time 0.895ms
+[INFO   ] DREAMPlace - full step 2.781 ms
+[INFO   ] DREAMPlace - optimizer step 1.478 ms
+[INFO   ] DREAMPlace - iteration   19, (  19,  0,  0), Obj 2.146432E+07, NetCrossing 4.098E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.092408E-12, HPWL 2.214575E+07, Overflow 6.420306E-01, MaxDensity 1.516E+01, gamma 2.510156E+04, time 0.872ms
+[INFO   ] DREAMPlace - full step 2.711 ms
+[INFO   ] DREAMPlace - optimizer step 2.667 ms
+[INFO   ] DREAMPlace - iteration   20, (  20,  0,  0), Obj 2.146140E+07, NetCrossing 3.669E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.336345E-12, HPWL 2.214610E+07, Overflow 6.423059E-01, MaxDensity 1.512E+01, gamma 2.502260E+04, time 0.900ms
+[INFO   ] DREAMPlace - full step 3.919 ms
+[INFO   ] DREAMPlace - optimizer step 2.661 ms
+[INFO   ] DREAMPlace - iteration   21, (  21,  0,  0), Obj 2.146238E+07, NetCrossing 4.119E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.602889E-12, HPWL 2.214480E+07, Overflow 6.402842E-01, MaxDensity 1.514E+01, gamma 2.505788E+04, time 0.834ms
+[INFO   ] DREAMPlace - full step 3.837 ms
+[INFO   ] DREAMPlace - optimizer step 2.880 ms
+[INFO   ] DREAMPlace - iteration   22, (  22,  0,  0), Obj 2.146189E+07, NetCrossing 4.142E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.870105E-12, HPWL 2.214539E+07, Overflow 6.416436E-01, MaxDensity 1.516E+01, gamma 2.479999E+04, time 0.831ms
+[INFO   ] DREAMPlace - full step 4.070 ms
+[INFO   ] DREAMPlace - optimizer step 2.846 ms
+[INFO   ] DREAMPlace - iteration   23, (  23,  0,  0), Obj 2.146519E+07, NetCrossing 3.844E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.163101E-12, HPWL 2.214344E+07, Overflow 6.392850E-01, MaxDensity 1.520E+01, gamma 2.497310E+04, time 0.853ms
+[INFO   ] DREAMPlace - full step 4.087 ms
+[INFO   ] DREAMPlace - optimizer step 2.649 ms
+[INFO   ] DREAMPlace - iteration   24, (  24,  0,  0), Obj 2.146296E+07, NetCrossing 4.718E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.455743E-12, HPWL 2.214449E+07, Overflow 6.412700E-01, MaxDensity 1.524E+01, gamma 2.467351E+04, time 0.844ms
+[INFO   ] DREAMPlace - full step 3.842 ms
+[INFO   ] DREAMPlace - optimizer step 2.725 ms
+[INFO   ] DREAMPlace - iteration   25, (  25,  0,  0), Obj 2.146679E+07, NetCrossing 4.394E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.777531E-12, HPWL 2.214274E+07, Overflow 6.382950E-01, MaxDensity 1.527E+01, gamma 2.492540E+04, time 0.834ms
+[INFO   ] DREAMPlace - full step 3.893 ms
+[INFO   ] DREAMPlace - optimizer step 2.638 ms
+[INFO   ] DREAMPlace - iteration   26, (  26,  0,  0), Obj 2.146357E+07, NetCrossing 4.049E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.097928E-12, HPWL 2.214365E+07, Overflow 6.391127E-01, MaxDensity 1.529E+01, gamma 2.454885E+04, time 0.835ms
+[INFO   ] DREAMPlace - full step 3.810 ms
+[INFO   ] DREAMPlace - optimizer step 2.626 ms
+[INFO   ] DREAMPlace - iteration   27, (  27,  0,  0), Obj 2.146838E+07, NetCrossing 3.981E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.451887E-12, HPWL 2.214261E+07, Overflow 6.368296E-01, MaxDensity 1.529E+01, gamma 2.465177E+04, time 0.821ms
+[INFO   ] DREAMPlace - full step 3.786 ms
+[INFO   ] DREAMPlace - optimizer step 1.472 ms
+[INFO   ] DREAMPlace - iteration   28, (  28,  0,  0), Obj 2.146708E+07, NetCrossing 3.968E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.802602E-12, HPWL 2.214318E+07, Overflow 6.371360E-01, MaxDensity 1.529E+01, gamma 2.436546E+04, time 0.857ms
+[INFO   ] DREAMPlace - full step 2.661 ms
+[INFO   ] DREAMPlace - optimizer step 1.397 ms
+[INFO   ] DREAMPlace - iteration   29, (  29,  0,  0), Obj 2.147070E+07, NetCrossing 3.809E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.192079E-12, HPWL 2.214254E+07, Overflow 6.357146E-01, MaxDensity 1.529E+01, gamma 2.440370E+04, time 0.825ms
+[INFO   ] DREAMPlace - full step 2.554 ms
+[INFO   ] DREAMPlace - optimizer step 1.394 ms
+[INFO   ] DREAMPlace - iteration   30, (  30,  0,  0), Obj 2.147022E+07, NetCrossing 3.811E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.575916E-12, HPWL 2.214277E+07, Overflow 6.359463E-01, MaxDensity 1.528E+01, gamma 2.422685E+04, time 0.845ms
+[INFO   ] DREAMPlace - full step 2.577 ms
+[INFO   ] DREAMPlace - optimizer step 1.392 ms
+[INFO   ] DREAMPlace - iteration   31, (  31,  0,  0), Obj 2.147244E+07, NetCrossing 4.339E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.004420E-12, HPWL 2.214228E+07, Overflow 6.352220E-01, MaxDensity 1.527E+01, gamma 2.425559E+04, time 0.829ms
+[INFO   ] DREAMPlace - full step 2.556 ms
+[INFO   ] DREAMPlace - optimizer step 2.652 ms
+[INFO   ] DREAMPlace - iteration   32, (  32,  0,  0), Obj 2.147208E+07, NetCrossing 4.387E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.424433E-12, HPWL 2.214278E+07, Overflow 6.354653E-01, MaxDensity 1.526E+01, gamma 2.416586E+04, time 0.827ms
+[INFO   ] DREAMPlace - full step 3.831 ms
+[INFO   ] DREAMPlace - optimizer step 2.850 ms
+[INFO   ] DREAMPlace - iteration   33, (  33,  0,  0), Obj 2.147320E+07, NetCrossing 4.352E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.894970E-12, HPWL 2.214250E+07, Overflow 6.343059E-01, MaxDensity 1.526E+01, gamma 2.419596E+04, time 0.837ms
+[INFO   ] DREAMPlace - full step 4.039 ms
+[INFO   ] DREAMPlace - optimizer step 2.856 ms
+[INFO   ] DREAMPlace - iteration   34, (  34,  0,  0), Obj 2.147281E+07, NetCrossing 4.049E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.035445E-11, HPWL 2.214313E+07, Overflow 6.348992E-01, MaxDensity 1.526E+01, gamma 2.405284E+04, time 0.849ms
+[INFO   ] DREAMPlace - full step 4.066 ms
+[INFO   ] DREAMPlace - optimizer step 2.875 ms
+[INFO   ] DREAMPlace - iteration   35, (  35,  0,  0), Obj 2.147460E+07, NetCrossing 4.195E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.087122E-11, HPWL 2.214247E+07, Overflow 6.334958E-01, MaxDensity 1.527E+01, gamma 2.412598E+04, time 0.869ms
+[INFO   ] DREAMPlace - full step 4.119 ms
+[INFO   ] DREAMPlace - optimizer step 1.524 ms
+[INFO   ] DREAMPlace - iteration   36, (  36,  0,  0), Obj 2.147369E+07, NetCrossing 4.632E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.137376E-11, HPWL 2.214303E+07, Overflow 6.339602E-01, MaxDensity 1.527E+01, gamma 2.395335E+04, time 0.863ms
+[INFO   ] DREAMPlace - full step 2.747 ms
+[INFO   ] DREAMPlace - optimizer step 2.822 ms
+[INFO   ] DREAMPlace - iteration   37, (  37,  0,  0), Obj 2.147584E+07, NetCrossing 3.798E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.194152E-11, HPWL 2.214230E+07, Overflow 6.315619E-01, MaxDensity 1.528E+01, gamma 2.401035E+04, time 0.880ms
+[INFO   ] DREAMPlace - full step 4.050 ms
+[INFO   ] DREAMPlace - optimizer step 1.400 ms
+[INFO   ] DREAMPlace - iteration   38, (  38,  0,  0), Obj 2.147513E+07, NetCrossing 3.794E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.249103E-11, HPWL 2.214274E+07, Overflow 6.315405E-01, MaxDensity 1.529E+01, gamma 2.371749E+04, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.576 ms
+[INFO   ] DREAMPlace - optimizer step 1.396 ms
+[INFO   ] DREAMPlace - iteration   39, (  39,  0,  0), Obj 2.147877E+07, NetCrossing 4.018E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.311478E-11, HPWL 2.214207E+07, Overflow 6.291478E-01, MaxDensity 1.529E+01, gamma 2.371488E+04, time 0.839ms
+[INFO   ] DREAMPlace - full step 2.563 ms
+[INFO   ] DREAMPlace - optimizer step 1.376 ms
+[INFO   ] DREAMPlace - iteration   40, (  40,  0,  0), Obj 2.147880E+07, NetCrossing 4.396E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.371554E-11, HPWL 2.214262E+07, Overflow 6.286727E-01, MaxDensity 1.530E+01, gamma 2.342631E+04, time 0.833ms
+[INFO   ] DREAMPlace - full step 2.552 ms
+[INFO   ] DREAMPlace - optimizer step 1.406 ms
+[INFO   ] DREAMPlace - iteration   41, (  41,  0,  0), Obj 2.148236E+07, NetCrossing 4.196E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.440022E-11, HPWL 2.214221E+07, Overflow 6.261404E-01, MaxDensity 1.530E+01, gamma 2.336943E+04, time 0.838ms
+[INFO   ] DREAMPlace - full step 2.580 ms
+[INFO   ] DREAMPlace - optimizer step 1.400 ms
+[INFO   ] DREAMPlace - iteration   42, (  42,  0,  0), Obj 2.148306E+07, NetCrossing 4.070E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.505686E-11, HPWL 2.214261E+07, Overflow 6.255487E-01, MaxDensity 1.530E+01, gamma 2.306858E+04, time 0.831ms
+[INFO   ] DREAMPlace - full step 2.558 ms
+[INFO   ] DREAMPlace - optimizer step 1.395 ms
+[INFO   ] DREAMPlace - iteration   43, (  43,  0,  0), Obj 2.148675E+07, NetCrossing 3.891E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.580881E-11, HPWL 2.214226E+07, Overflow 6.242082E-01, MaxDensity 1.531E+01, gamma 2.299885E+04, time 0.826ms
+[INFO   ] DREAMPlace - full step 2.559 ms
+[INFO   ] DREAMPlace - optimizer step 1.663 ms
+[INFO   ] DREAMPlace - iteration   44, (  44,  0,  0), Obj 2.148760E+07, NetCrossing 4.056E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.652637E-11, HPWL 2.214269E+07, Overflow 6.245821E-01, MaxDensity 1.531E+01, gamma 2.284162E+04, time 0.863ms
+[INFO   ] DREAMPlace - full step 2.883 ms
+[INFO   ] DREAMPlace - optimizer step 2.745 ms
+[INFO   ] DREAMPlace - iteration   45, (  45,  0,  0), Obj 2.148952E+07, NetCrossing 3.888E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.735163E-11, HPWL 2.214226E+07, Overflow 6.230323E-01, MaxDensity 1.531E+01, gamma 2.288538E+04, time 0.849ms
+[INFO   ] DREAMPlace - full step 3.949 ms
+[INFO   ] DREAMPlace - optimizer step 1.437 ms
+[INFO   ] DREAMPlace - iteration   46, (  46,  0,  0), Obj 2.148899E+07, NetCrossing 4.064E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.813560E-11, HPWL 2.214275E+07, Overflow 6.226004E-01, MaxDensity 1.531E+01, gamma 2.270461E+04, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.610 ms
+[INFO   ] DREAMPlace - optimizer step 1.449 ms
+[INFO   ] DREAMPlace - iteration   47, (  47,  0,  0), Obj 2.149119E+07, NetCrossing 3.715E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.904109E-11, HPWL 2.214215E+07, Overflow 6.200590E-01, MaxDensity 1.532E+01, gamma 2.265448E+04, time 0.829ms
+[INFO   ] DREAMPlace - full step 2.614 ms
+[INFO   ] DREAMPlace - optimizer step 1.426 ms
+[INFO   ] DREAMPlace - iteration   48, (  48,  0,  0), Obj 2.149180E+07, NetCrossing 4.114E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.989740E-11, HPWL 2.214274E+07, Overflow 6.192248E-01, MaxDensity 1.532E+01, gamma 2.236180E+04, time 0.835ms
+[INFO   ] DREAMPlace - full step 2.591 ms
+[INFO   ] DREAMPlace - optimizer step 1.476 ms
+[INFO   ] DREAMPlace - iteration   49, (  49,  0,  0), Obj 2.149536E+07, NetCrossing 3.455E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.089055E-11, HPWL 2.214209E+07, Overflow 6.163834E-01, MaxDensity 1.533E+01, gamma 2.226654E+04, time 0.860ms
+[INFO   ] DREAMPlace - full step 2.671 ms
+[INFO   ] DREAMPlace - optimizer step 1.529 ms
+[INFO   ] DREAMPlace - iteration   50, (  50,  0,  0), Obj 2.149652E+07, NetCrossing 4.246E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.182567E-11, HPWL 2.214275E+07, Overflow 6.155778E-01, MaxDensity 1.533E+01, gamma 2.194516E+04, time 0.889ms
+[INFO   ] DREAMPlace - full step 2.773 ms
+[INFO   ] DREAMPlace - optimizer step 1.519 ms
+[INFO   ] DREAMPlace - iteration   51, (  51,  0,  0), Obj 2.150042E+07, NetCrossing 4.292E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.291484E-11, HPWL 2.214202E+07, Overflow 6.118735E-01, MaxDensity 1.534E+01, gamma 2.185488E+04, time 0.896ms
+[INFO   ] DREAMPlace - full step 2.773 ms
+[INFO   ] DREAMPlace - optimizer step 1.543 ms
+[INFO   ] DREAMPlace - iteration   52, (  52,  0,  0), Obj 2.150152E+07, NetCrossing 4.249E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.393578E-11, HPWL 2.214270E+07, Overflow 6.109411E-01, MaxDensity 1.534E+01, gamma 2.144453E+04, time 0.879ms
+[INFO   ] DREAMPlace - full step 2.799 ms
+[INFO   ] DREAMPlace - optimizer step 1.482 ms
+[INFO   ] DREAMPlace - iteration   53, (  53,  0,  0), Obj 2.150651E+07, NetCrossing 4.129E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.513020E-11, HPWL 2.214206E+07, Overflow 6.066458E-01, MaxDensity 1.535E+01, gamma 2.134246E+04, time 0.860ms
+[INFO   ] DREAMPlace - full step 2.705 ms
+[INFO   ] DREAMPlace - optimizer step 1.477 ms
+[INFO   ] DREAMPlace - iteration   54, (  54,  0,  0), Obj 2.150775E+07, NetCrossing 4.507E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.624460E-11, HPWL 2.214292E+07, Overflow 6.059569E-01, MaxDensity 1.535E+01, gamma 2.087851E+04, time 0.882ms
+[INFO   ] DREAMPlace - full step 2.736 ms
+[INFO   ] DREAMPlace - optimizer step 1.625 ms
+[INFO   ] DREAMPlace - iteration   55, (  55,  0,  0), Obj 2.151342E+07, NetCrossing 4.598E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.755352E-11, HPWL 2.214216E+07, Overflow 6.012210E-01, MaxDensity 1.536E+01, gamma 2.080505E+04, time 0.877ms
+[INFO   ] DREAMPlace - full step 2.873 ms
+[INFO   ] DREAMPlace - optimizer step 1.511 ms
+[INFO   ] DREAMPlace - iteration   56, (  56,  0,  0), Obj 2.151432E+07, NetCrossing 4.145E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.876963E-11, HPWL 2.214307E+07, Overflow 6.013622E-01, MaxDensity 1.536E+01, gamma 2.030694E+04, time 0.856ms
+[INFO   ] DREAMPlace - full step 2.719 ms
+[INFO   ] DREAMPlace - optimizer step 1.551 ms
+[INFO   ] DREAMPlace - iteration   57, (  57,  0,  0), Obj 2.152047E+07, NetCrossing 3.459E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.020426E-11, HPWL 2.214222E+07, Overflow 5.971259E-01, MaxDensity 1.537E+01, gamma 2.032161E+04, time 0.860ms
+[INFO   ] DREAMPlace - full step 2.774 ms
+[INFO   ] DREAMPlace - optimizer step 1.434 ms
+[INFO   ] DREAMPlace - iteration   58, (  58,  0,  0), Obj 2.152029E+07, NetCrossing 4.415E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.153105E-11, HPWL 2.214325E+07, Overflow 5.967106E-01, MaxDensity 1.537E+01, gamma 1.988586E+04, time 0.831ms
+[INFO   ] DREAMPlace - full step 2.617 ms
+[INFO   ] DREAMPlace - optimizer step 1.410 ms
+[INFO   ] DREAMPlace - iteration   59, (  59,  0,  0), Obj 2.152572E+07, NetCrossing 4.300E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.310286E-11, HPWL 2.214227E+07, Overflow 5.920702E-01, MaxDensity 1.538E+01, gamma 1.984364E+04, time 0.823ms
+[INFO   ] DREAMPlace - full step 2.599 ms
+[INFO   ] DREAMPlace - optimizer step 1.461 ms
+[INFO   ] DREAMPlace - iteration   60, (  60,  0,  0), Obj 2.152625E+07, NetCrossing 4.182E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.455007E-11, HPWL 2.214341E+07, Overflow 5.917891E-01, MaxDensity 1.538E+01, gamma 1.937802E+04, time 0.828ms
+[INFO   ] DREAMPlace - full step 2.669 ms
+[INFO   ] DREAMPlace - optimizer step 1.515 ms
+[INFO   ] DREAMPlace - iteration   61, (  61,  0,  0), Obj 2.153214E+07, NetCrossing 4.358E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.627182E-11, HPWL 2.214232E+07, Overflow 5.854521E-01, MaxDensity 1.539E+01, gamma 1.935016E+04, time 0.864ms
+[INFO   ] DREAMPlace - full step 2.774 ms
+[INFO   ] DREAMPlace - optimizer step 1.512 ms
+[INFO   ] DREAMPlace - iteration   62, (  62,  0,  0), Obj 2.153250E+07, NetCrossing 4.235E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.785000E-11, HPWL 2.214355E+07, Overflow 5.846941E-01, MaxDensity 1.539E+01, gamma 1.873279E+04, time 0.867ms
+[INFO   ] DREAMPlace - full step 2.754 ms
+[INFO   ] DREAMPlace - optimizer step 2.075 ms
+[INFO   ] DREAMPlace - iteration   63, (  63,  0,  0), Obj 2.154047E+07, NetCrossing 3.883E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.973565E-11, HPWL 2.214238E+07, Overflow 5.766957E-01, MaxDensity 1.540E+01, gamma 1.866028E+04, time 0.843ms
+[INFO   ] DREAMPlace - full step 3.291 ms
+[INFO   ] DREAMPlace - optimizer step 1.495 ms
+[INFO   ] DREAMPlace - iteration   64, (  64,  0,  0), Obj 2.154142E+07, NetCrossing 4.313E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.145624E-11, HPWL 2.214374E+07, Overflow 5.754026E-01, MaxDensity 1.540E+01, gamma 1.791199E+04, time 0.867ms
+[INFO   ] DREAMPlace - full step 2.732 ms
+[INFO   ] DREAMPlace - optimizer step 1.516 ms
+[INFO   ] DREAMPlace - iteration   65, (  65,  0,  0), Obj 2.155139E+07, NetCrossing 4.455E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.352078E-11, HPWL 2.214244E+07, Overflow 5.665286E-01, MaxDensity 1.541E+01, gamma 1.779386E+04, time 0.874ms
+[INFO   ] DREAMPlace - full step 2.773 ms
+[INFO   ] DREAMPlace - optimizer step 1.499 ms
+[INFO   ] DREAMPlace - iteration   66, (  66,  0,  0), Obj 2.155300E+07, NetCrossing 4.428E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.539620E-11, HPWL 2.214388E+07, Overflow 5.655736E-01, MaxDensity 1.541E+01, gamma 1.700397E+04, time 0.868ms
+[INFO   ] DREAMPlace - full step 2.756 ms
+[INFO   ] DREAMPlace - optimizer step 1.619 ms
+[INFO   ] DREAMPlace - iteration   67, (  67,  0,  0), Obj 2.156401E+07, NetCrossing 4.286E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.765638E-11, HPWL 2.214244E+07, Overflow 5.573895E-01, MaxDensity 1.542E+01, gamma 1.692108E+04, time 0.865ms
+[INFO   ] DREAMPlace - full step 2.866 ms
+[INFO   ] DREAMPlace - optimizer step 1.452 ms
+[INFO   ] DREAMPlace - iteration   68, (  68,  0,  0), Obj 2.156519E+07, NetCrossing 3.863E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.970007E-11, HPWL 2.214397E+07, Overflow 5.589507E-01, MaxDensity 1.542E+01, gamma 1.622711E+04, time 0.837ms
+[INFO   ] DREAMPlace - full step 2.633 ms
+[INFO   ] DREAMPlace - optimizer step 1.418 ms
+[INFO   ] DREAMPlace - iteration   69, (  69,  0,  0), Obj 2.157533E+07, NetCrossing 4.494E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.217393E-11, HPWL 2.214239E+07, Overflow 5.517805E-01, MaxDensity 1.543E+01, gamma 1.635726E+04, time 0.822ms
+[INFO   ] DREAMPlace - full step 2.596 ms
+[INFO   ] DREAMPlace - optimizer step 1.421 ms
+[INFO   ] DREAMPlace - iteration   70, (  70,  0,  0), Obj 2.157340E+07, NetCrossing 3.406E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.440047E-11, HPWL 2.214398E+07, Overflow 5.542846E-01, MaxDensity 1.543E+01, gamma 1.576800E+04, time 0.821ms
+[INFO   ] DREAMPlace - full step 2.569 ms
+[INFO   ] DREAMPlace - optimizer step 1.405 ms
+[INFO   ] DREAMPlace - iteration   71, (  71,  0,  0), Obj 2.158229E+07, NetCrossing 3.884E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.710789E-11, HPWL 2.214231E+07, Overflow 5.476613E-01, MaxDensity 1.544E+01, gamma 1.597134E+04, time 0.830ms
+[INFO   ] DREAMPlace - full step 2.584 ms
+[INFO   ] DREAMPlace - optimizer step 1.504 ms
+[INFO   ] DREAMPlace - iteration   72, (  72,  0,  0), Obj 2.157918E+07, NetCrossing 4.000E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.953308E-11, HPWL 2.214397E+07, Overflow 5.513766E-01, MaxDensity 1.544E+01, gamma 1.543913E+04, time 0.848ms
+[INFO   ] DREAMPlace - full step 2.697 ms
+[INFO   ] DREAMPlace - optimizer step 1.616 ms
+[INFO   ] DREAMPlace - iteration   73, (  73,  0,  0), Obj 2.158740E+07, NetCrossing 4.109E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.249528E-11, HPWL 2.214230E+07, Overflow 5.440881E-01, MaxDensity 1.545E+01, gamma 1.573545E+04, time 0.896ms
+[INFO   ] DREAMPlace - full step 2.912 ms
+[INFO   ] DREAMPlace - optimizer step 1.599 ms
+[INFO   ] DREAMPlace - iteration   74, (  74,  0,  0), Obj 2.158280E+07, NetCrossing 4.485E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.513622E-11, HPWL 2.214407E+07, Overflow 5.496615E-01, MaxDensity 1.546E+01, gamma 1.515941E+04, time 0.902ms
+[INFO   ] DREAMPlace - full step 2.882 ms
+[INFO   ] DREAMPlace - optimizer step 1.593 ms
+[INFO   ] DREAMPlace - iteration   75, (  75,  0,  0), Obj 2.159185E+07, NetCrossing 3.906E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.837616E-11, HPWL 2.214234E+07, Overflow 5.416328E-01, MaxDensity 1.547E+01, gamma 1.559796E+04, time 0.882ms
+[INFO   ] DREAMPlace - full step 2.869 ms
+[INFO   ] DREAMPlace - optimizer step 1.585 ms
+[INFO   ] DREAMPlace - iteration   76, (  76,  0,  0), Obj 2.158493E+07, NetCrossing 4.037E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.125137E-11, HPWL 2.214421E+07, Overflow 5.470352E-01, MaxDensity 1.548E+01, gamma 1.497016E+04, time 0.893ms
+[INFO   ] DREAMPlace - full step 2.850 ms
+[INFO   ] DREAMPlace - optimizer step 1.586 ms
+[INFO   ] DREAMPlace - iteration   77, (  77,  0,  0), Obj 2.159491E+07, NetCrossing 4.019E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.479450E-11, HPWL 2.214248E+07, Overflow 5.393850E-01, MaxDensity 1.548E+01, gamma 1.538975E+04, time 0.872ms
+[INFO   ] DREAMPlace - full step 2.867 ms
+[INFO   ] DREAMPlace - optimizer step 1.557 ms
+[INFO   ] DREAMPlace - iteration   78, (  78,  0,  0), Obj 2.158820E+07, NetCrossing 4.377E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.792401E-11, HPWL 2.214448E+07, Overflow 5.455326E-01, MaxDensity 1.548E+01, gamma 1.479896E+04, time 0.869ms
+[INFO   ] DREAMPlace - full step 2.789 ms
+[INFO   ] DREAMPlace - optimizer step 1.537 ms
+[INFO   ] DREAMPlace - iteration   79, (  79,  0,  0), Obj 2.159772E+07, NetCrossing 4.239E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.179731E-11, HPWL 2.214270E+07, Overflow 5.365500E-01, MaxDensity 1.549E+01, gamma 1.527188E+04, time 0.853ms
+[INFO   ] DREAMPlace - full step 2.779 ms
+[INFO   ] DREAMPlace - optimizer step 1.418 ms
+[INFO   ] DREAMPlace - iteration   80, (  80,  0,  0), Obj 2.159008E+07, NetCrossing 4.694E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.520279E-11, HPWL 2.214480E+07, Overflow 5.418501E-01, MaxDensity 1.549E+01, gamma 1.458583E+04, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.596 ms
+[INFO   ] DREAMPlace - optimizer step 1.402 ms
+[INFO   ] DREAMPlace - iteration   81, (  81,  0,  0), Obj 2.160127E+07, NetCrossing 4.334E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.943674E-11, HPWL 2.214292E+07, Overflow 5.337334E-01, MaxDensity 1.549E+01, gamma 1.498681E+04, time 0.835ms
+[INFO   ] DREAMPlace - full step 2.581 ms
+[INFO   ] DREAMPlace - optimizer step 1.407 ms
+[INFO   ] DREAMPlace - iteration   82, (  82,  0,  0), Obj 2.159467E+07, NetCrossing 4.236E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.314164E-11, HPWL 2.214512E+07, Overflow 5.389742E-01, MaxDensity 1.549E+01, gamma 1.437712E+04, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.567 ms
+[INFO   ] DREAMPlace - optimizer step 1.406 ms
+[INFO   ] DREAMPlace - iteration   83, (  83,  0,  0), Obj 2.160480E+07, NetCrossing 4.307E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.776870E-11, HPWL 2.214323E+07, Overflow 5.303810E-01, MaxDensity 1.550E+01, gamma 1.476788E+04, time 0.826ms
+[INFO   ] DREAMPlace - full step 2.590 ms
+[INFO   ] DREAMPlace - optimizer step 1.511 ms
+[INFO   ] DREAMPlace - iteration   84, (  84,  0,  0), Obj 2.159827E+07, NetCrossing 4.249E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.017984E-10, HPWL 2.214542E+07, Overflow 5.345185E-01, MaxDensity 1.550E+01, gamma 1.413260E+04, time 0.851ms
+[INFO   ] DREAMPlace - full step 2.710 ms
+[INFO   ] DREAMPlace - optimizer step 1.507 ms
+[INFO   ] DREAMPlace - iteration   85, (  85,  0,  0), Obj 2.160900E+07, NetCrossing 4.321E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.068556E-10, HPWL 2.214345E+07, Overflow 5.267382E-01, MaxDensity 1.551E+01, gamma 1.443500E+04, time 0.872ms
+[INFO   ] DREAMPlace - full step 2.750 ms
+[INFO   ] DREAMPlace - optimizer step 1.519 ms
+[INFO   ] DREAMPlace - iteration   86, (  86,  0,  0), Obj 2.160384E+07, NetCrossing 4.517E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.112376E-10, HPWL 2.214565E+07, Overflow 5.297661E-01, MaxDensity 1.550E+01, gamma 1.387162E+04, time 0.859ms
+[INFO   ] DREAMPlace - full step 2.732 ms
+[INFO   ] DREAMPlace - optimizer step 1.562 ms
+[INFO   ] DREAMPlace - iteration   87, (  87,  0,  0), Obj 2.161358E+07, NetCrossing 4.389E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.167637E-10, HPWL 2.214379E+07, Overflow 5.223395E-01, MaxDensity 1.551E+01, gamma 1.408821E+04, time 0.858ms
+[INFO   ] DREAMPlace - full step 2.789 ms
+[INFO   ] DREAMPlace - optimizer step 1.426 ms
+[INFO   ] DREAMPlace - iteration   88, (  88,  0,  0), Obj 2.160979E+07, NetCrossing 4.563E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.215276E-10, HPWL 2.214588E+07, Overflow 5.262154E-01, MaxDensity 1.551E+01, gamma 1.356289E+04, time 0.823ms
+[INFO   ] DREAMPlace - full step 2.606 ms
+[INFO   ] DREAMPlace - optimizer step 1.403 ms
+[INFO   ] DREAMPlace - iteration   89, (  89,  0,  0), Obj 2.161911E+07, NetCrossing 4.145E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.275668E-10, HPWL 2.214412E+07, Overflow 5.182266E-01, MaxDensity 1.552E+01, gamma 1.383456E+04, time 0.816ms
+[INFO   ] DREAMPlace - full step 2.575 ms
+[INFO   ] DREAMPlace - optimizer step 1.401 ms
+[INFO   ] DREAMPlace - iteration   90, (  90,  0,  0), Obj 2.161425E+07, NetCrossing 4.342E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.327450E-10, HPWL 2.214599E+07, Overflow 5.221438E-01, MaxDensity 1.552E+01, gamma 1.328044E+04, time 0.833ms
+[INFO   ] DREAMPlace - full step 2.564 ms
+[INFO   ] DREAMPlace - optimizer step 1.392 ms
+[INFO   ] DREAMPlace - iteration   91, (  91,  0,  0), Obj 2.162429E+07, NetCrossing 4.158E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.393460E-10, HPWL 2.214441E+07, Overflow 5.148187E-01, MaxDensity 1.553E+01, gamma 1.354931E+04, time 0.845ms
+[INFO   ] DREAMPlace - full step 2.601 ms
+[INFO   ] DREAMPlace - optimizer step 1.464 ms
+[INFO   ] DREAMPlace - iteration   92, (  92,  0,  0), Obj 2.161938E+07, NetCrossing 4.058E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.449733E-10, HPWL 2.214615E+07, Overflow 5.175972E-01, MaxDensity 1.552E+01, gamma 1.305087E+04, time 0.813ms
+[INFO   ] DREAMPlace - full step 2.639 ms
+[INFO   ] DREAMPlace - optimizer step 1.494 ms
+[INFO   ] DREAMPlace - iteration   93, (  93,  0,  0), Obj 2.162860E+07, NetCrossing 4.460E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.521851E-10, HPWL 2.214482E+07, Overflow 5.104269E-01, MaxDensity 1.553E+01, gamma 1.323774E+04, time 0.866ms
+[INFO   ] DREAMPlace - full step 2.754 ms
+[INFO   ] DREAMPlace - optimizer step 1.505 ms
+[INFO   ] DREAMPlace - iteration   94, (  94,  0,  0), Obj 2.162511E+07, NetCrossing 3.916E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.582992E-10, HPWL 2.214630E+07, Overflow 5.127265E-01, MaxDensity 1.553E+01, gamma 1.276086E+04, time 0.866ms
+[INFO   ] DREAMPlace - full step 2.742 ms
+[INFO   ] DREAMPlace - optimizer step 1.509 ms
+[INFO   ] DREAMPlace - iteration   95, (  95,  0,  0), Obj 2.163416E+07, NetCrossing 4.649E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.661797E-10, HPWL 2.214518E+07, Overflow 5.056764E-01, MaxDensity 1.554E+01, gamma 1.291190E+04, time 0.847ms
+[INFO   ] DREAMPlace - full step 2.730 ms
+[INFO   ] DREAMPlace - optimizer step 1.513 ms
+[INFO   ] DREAMPlace - iteration   96, (  96,  0,  0), Obj 2.163126E+07, NetCrossing 4.307E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.728215E-10, HPWL 2.214664E+07, Overflow 5.087585E-01, MaxDensity 1.554E+01, gamma 1.245441E+04, time 0.861ms
+[INFO   ] DREAMPlace - full step 2.730 ms
+[INFO   ] DREAMPlace - optimizer step 1.503 ms
+[INFO   ] DREAMPlace - iteration   97, (  97,  0,  0), Obj 2.164018E+07, NetCrossing 4.263E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.814254E-10, HPWL 2.214558E+07, Overflow 5.011200E-01, MaxDensity 1.555E+01, gamma 1.265238E+04, time 0.850ms
+[INFO   ] DREAMPlace - full step 2.729 ms
+[INFO   ] DREAMPlace - optimizer step 1.545 ms
+[INFO   ] DREAMPlace - iteration   98, (  98,  0,  0), Obj 2.163629E+07, NetCrossing 4.525E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.886389E-10, HPWL 2.214698E+07, Overflow 5.055355E-01, MaxDensity 1.555E+01, gamma 1.216740E+04, time 0.858ms
+[INFO   ] DREAMPlace - full step 2.758 ms
+[INFO   ] DREAMPlace - optimizer step 1.510 ms
+[INFO   ] DREAMPlace - iteration   99, (  99,  0,  0), Obj 2.164596E+07, NetCrossing 4.160E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.980320E-10, HPWL 2.214591E+07, Overflow 4.972513E-01, MaxDensity 1.556E+01, gamma 1.244544E+04, time 0.846ms
+[INFO   ] DREAMPlace - full step 2.729 ms
+[INFO   ] DREAMPlace - plotting to bms_project/power_circuit/results/circuit/plot/iter0100.png takes 0.029 seconds
+[INFO   ] DREAMPlace - optimizer step 2.069 ms
+[INFO   ] DREAMPlace - iteration  100, ( 100,  0,  0), Obj 2.164038E+07, NetCrossing 3.932E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.058646E-10, HPWL 2.214733E+07, Overflow 5.015889E-01, MaxDensity 1.556E+01, gamma 1.192891E+04, time 0.843ms
+[INFO   ] DREAMPlace - full step 32.839 ms
+[INFO   ] DREAMPlace - optimizer step 1.500 ms
+[INFO   ] DREAMPlace - iteration  101, ( 101,  0,  0), Obj 2.165088E+07, NetCrossing 4.294E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.161152E-10, HPWL 2.214633E+07, Overflow 4.941476E-01, MaxDensity 1.557E+01, gamma 1.219663E+04, time 0.884ms
+[INFO   ] DREAMPlace - full step 2.768 ms
+[INFO   ] DREAMPlace - optimizer step 1.455 ms
+[INFO   ] DREAMPlace - iteration  102, ( 102,  0,  0), Obj 2.164540E+07, NetCrossing 3.863E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.246181E-10, HPWL 2.214774E+07, Overflow 4.976915E-01, MaxDensity 1.557E+01, gamma 1.174096E+04, time 0.848ms
+[INFO   ] DREAMPlace - full step 2.662 ms
+[INFO   ] DREAMPlace - optimizer step 1.441 ms
+[INFO   ] DREAMPlace - iteration  103, ( 103,  0,  0), Obj 2.165484E+07, NetCrossing 3.982E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.358025E-10, HPWL 2.214684E+07, Overflow 4.887424E-01, MaxDensity 1.558E+01, gamma 1.195581E+04, time 0.848ms
+[INFO   ] DREAMPlace - full step 2.663 ms
+[INFO   ] DREAMPlace - optimizer step 1.435 ms
+[INFO   ] DREAMPlace - iteration  104, ( 104,  0,  0), Obj 2.165035E+07, NetCrossing 4.004E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.450308E-10, HPWL 2.214816E+07, Overflow 4.932893E-01, MaxDensity 1.558E+01, gamma 1.142068E+04, time 0.840ms
+[INFO   ] DREAMPlace - full step 2.626 ms
+[INFO   ] DREAMPlace - optimizer step 1.434 ms
+[INFO   ] DREAMPlace - iteration  105, ( 105,  0,  0), Obj 2.166171E+07, NetCrossing 4.237E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.572349E-10, HPWL 2.214738E+07, Overflow 4.877889E-01, MaxDensity 1.559E+01, gamma 1.168951E+04, time 0.840ms
+[INFO   ] DREAMPlace - full step 2.638 ms
+[INFO   ] DREAMPlace - optimizer step 1.432 ms
+[INFO   ] DREAMPlace - iteration  106, ( 106,  0,  0), Obj 2.165594E+07, NetCrossing 3.790E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.672486E-10, HPWL 2.214881E+07, Overflow 4.924192E-01, MaxDensity 1.558E+01, gamma 1.136509E+04, time 0.845ms
+[INFO   ] DREAMPlace - full step 2.616 ms
+[INFO   ] DREAMPlace - optimizer step 1.407 ms
+[INFO   ] DREAMPlace - iteration  107, ( 107,  0,  0), Obj 2.166291E+07, NetCrossing 4.140E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.805550E-10, HPWL 2.214807E+07, Overflow 4.842732E-01, MaxDensity 1.560E+01, gamma 1.163758E+04, time 0.838ms
+[INFO   ] DREAMPlace - full step 2.601 ms
+[INFO   ] DREAMPlace - optimizer step 1.454 ms
+[INFO   ] DREAMPlace - iteration  108, ( 108,  0,  0), Obj 2.165699E+07, NetCrossing 4.052E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.914183E-10, HPWL 2.214934E+07, Overflow 4.893253E-01, MaxDensity 1.560E+01, gamma 1.116248E+04, time 0.825ms
+[INFO   ] DREAMPlace - full step 2.617 ms
+[INFO   ] DREAMPlace - optimizer step 1.437 ms
+[INFO   ] DREAMPlace - iteration  109, ( 109,  0,  0), Obj 2.166728E+07, NetCrossing 4.050E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.059347E-10, HPWL 2.214907E+07, Overflow 4.821438E-01, MaxDensity 1.562E+01, gamma 1.145480E+04, time 0.835ms
+[INFO   ] DREAMPlace - full step 2.647 ms
+[INFO   ] DREAMPlace - optimizer step 1.412 ms
+[INFO   ] DREAMPlace - iteration  110, ( 110,  0,  0), Obj 2.166086E+07, NetCrossing 4.024E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.177171E-10, HPWL 2.215113E+07, Overflow 4.869868E-01, MaxDensity 1.561E+01, gamma 1.104151E+04, time 0.857ms
+[INFO   ] DREAMPlace - full step 2.615 ms
+[INFO   ] DREAMPlace - optimizer step 1.400 ms
+[INFO   ] DREAMPlace - iteration  111, ( 111,  0,  0), Obj 2.166988E+07, NetCrossing 4.317E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.335073E-10, HPWL 2.215127E+07, Overflow 4.772537E-01, MaxDensity 1.563E+01, gamma 1.131854E+04, time 0.851ms
+[INFO   ] DREAMPlace - full step 2.607 ms
+[INFO   ] DREAMPlace - optimizer step 1.470 ms
+[INFO   ] DREAMPlace - iteration  112, ( 112,  0,  0), Obj 2.166367E+07, NetCrossing 4.268E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.501757E-10, HPWL 2.215324E+07, Overflow 4.836346E-01, MaxDensity 1.562E+01, gamma 1.076866E+04, time 0.843ms
+[INFO   ] DREAMPlace - full step 2.648 ms
+[INFO   ] DREAMPlace - optimizer step 1.394 ms
+[INFO   ] DREAMPlace - iteration  113, ( 113,  0,  0), Obj 2.167583E+07, NetCrossing 3.948E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.675834E-10, HPWL 2.215338E+07, Overflow 4.725861E-01, MaxDensity 1.564E+01, gamma 1.112606E+04, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.602 ms
+[INFO   ] DREAMPlace - optimizer step 2.663 ms
+[INFO   ] DREAMPlace - iteration  114, ( 114,  0,  0), Obj 2.166796E+07, NetCrossing 4.218E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.859555E-10, HPWL 2.215549E+07, Overflow 4.782922E-01, MaxDensity 1.563E+01, gamma 1.051451E+04, time 0.833ms
+[INFO   ] DREAMPlace - full step 3.830 ms
+[INFO   ] DREAMPlace - optimizer step 1.513 ms
+[INFO   ] DREAMPlace - iteration  115, ( 115,  0,  0), Obj 2.168137E+07, NetCrossing 3.492E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.051339E-10, HPWL 2.215221E+07, Overflow 4.678052E-01, MaxDensity 1.565E+01, gamma 1.082603E+04, time 0.879ms
+[INFO   ] DREAMPlace - full step 2.779 ms
+[INFO   ] DREAMPlace - optimizer step 2.678 ms
+[INFO   ] DREAMPlace - iteration  116, ( 116,  0,  0), Obj 2.167453E+07, NetCrossing 3.923E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.204843E-10, HPWL 2.215274E+07, Overflow 4.750930E-01, MaxDensity 1.564E+01, gamma 1.026042E+04, time 0.860ms
+[INFO   ] DREAMPlace - full step 3.892 ms
+[INFO   ] DREAMPlace - optimizer step 1.385 ms
+[INFO   ] DREAMPlace - iteration  117, ( 117,  0,  0), Obj 2.168728E+07, NetCrossing 4.228E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.414762E-10, HPWL 2.215017E+07, Overflow 4.663456E-01, MaxDensity 1.566E+01, gamma 1.065026E+04, time 0.847ms
+[INFO   ] DREAMPlace - full step 2.583 ms
+[INFO   ] DREAMPlace - optimizer step 1.403 ms
+[INFO   ] DREAMPlace - iteration  118, ( 118,  0,  0), Obj 2.167833E+07, NetCrossing 4.077E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.581120E-10, HPWL 2.215047E+07, Overflow 4.720222E-01, MaxDensity 1.565E+01, gamma 1.018407E+04, time 0.830ms
+[INFO   ] DREAMPlace - full step 2.572 ms
+[INFO   ] DREAMPlace - optimizer step 1.397 ms
+[INFO   ] DREAMPlace - iteration  119, ( 119,  0,  0), Obj 2.168901E+07, NetCrossing 4.173E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.809972E-10, HPWL 2.215088E+07, Overflow 4.643638E-01, MaxDensity 1.567E+01, gamma 1.048422E+04, time 0.824ms
+[INFO   ] DREAMPlace - full step 2.580 ms
+[INFO   ] DREAMPlace - optimizer step 1.420 ms
+[INFO   ] DREAMPlace - iteration  120, ( 120,  0,  0), Obj 2.168213E+07, NetCrossing 4.004E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.050184E-10, HPWL 2.215322E+07, Overflow 4.723859E-01, MaxDensity 1.566E+01, gamma 1.008132E+04, time 0.846ms
+[INFO   ] DREAMPlace - full step 2.590 ms
+[INFO   ] DREAMPlace - optimizer step 1.570 ms
+[INFO   ] DREAMPlace - iteration  121, ( 121,  0,  0), Obj 2.169166E+07, NetCrossing 4.265E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.300963E-10, HPWL 2.215339E+07, Overflow 4.633644E-01, MaxDensity 1.568E+01, gamma 1.050375E+04, time 0.882ms
+[INFO   ] DREAMPlace - full step 2.810 ms
+[INFO   ] DREAMPlace - optimizer step 1.557 ms
+[INFO   ] DREAMPlace - iteration  122, ( 122,  0,  0), Obj 2.168165E+07, NetCrossing 4.115E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.565876E-10, HPWL 2.215376E+07, Overflow 4.702434E-01, MaxDensity 1.568E+01, gamma 1.002990E+04, time 0.836ms
+[INFO   ] DREAMPlace - full step 2.734 ms
+[INFO   ] DREAMPlace - optimizer step 1.445 ms
+[INFO   ] DREAMPlace - iteration  123, ( 123,  0,  0), Obj 2.169274E+07, NetCrossing 4.122E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.843871E-10, HPWL 2.215242E+07, Overflow 4.618777E-01, MaxDensity 1.570E+01, gamma 1.038923E+04, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.625 ms
+[INFO   ] DREAMPlace - optimizer step 1.439 ms
+[INFO   ] DREAMPlace - iteration  124, ( 124,  0,  0), Obj 2.168424E+07, NetCrossing 4.473E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.060444E-10, HPWL 2.215334E+07, Overflow 4.711452E-01, MaxDensity 1.569E+01, gamma 9.953886E+03, time 0.825ms
+[INFO   ] DREAMPlace - full step 2.613 ms
+[INFO   ] DREAMPlace - optimizer step 1.447 ms
+[INFO   ] DREAMPlace - iteration  125, ( 125,  0,  0), Obj 2.169482E+07, NetCrossing 4.334E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.362649E-10, HPWL 2.215387E+07, Overflow 4.610709E-01, MaxDensity 1.571E+01, gamma 1.043728E+04, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.666 ms
+[INFO   ] DREAMPlace - optimizer step 1.399 ms
+[INFO   ] DREAMPlace - iteration  126, ( 126,  0,  0), Obj 2.168331E+07, NetCrossing 3.758E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.680290E-10, HPWL 2.215483E+07, Overflow 4.685635E-01, MaxDensity 1.569E+01, gamma 9.912879E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.554 ms
+[INFO   ] DREAMPlace - optimizer step 1.523 ms
+[INFO   ] DREAMPlace - iteration  127, ( 127,  0,  0), Obj 2.169582E+07, NetCrossing 4.089E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.013367E-10, HPWL 2.215451E+07, Overflow 4.587949E-01, MaxDensity 1.572E+01, gamma 1.030030E+04, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.731 ms
+[INFO   ] DREAMPlace - optimizer step 1.506 ms
+[INFO   ] DREAMPlace - iteration  128, ( 128,  0,  0), Obj 2.168648E+07, NetCrossing 4.250E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.270372E-10, HPWL 2.215533E+07, Overflow 4.660574E-01, MaxDensity 1.570E+01, gamma 9.798103E+03, time 0.857ms
+[INFO   ] DREAMPlace - full step 2.720 ms
+[INFO   ] DREAMPlace - optimizer step 1.521 ms
+[INFO   ] DREAMPlace - iteration  129, ( 129,  0,  0), Obj 2.169877E+07, NetCrossing 4.488E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.633017E-10, HPWL 2.215621E+07, Overflow 4.584326E-01, MaxDensity 1.573E+01, gamma 1.016906E+04, time 0.849ms
+[INFO   ] DREAMPlace - full step 2.749 ms
+[INFO   ] DREAMPlace - optimizer step 1.579 ms
+[INFO   ] DREAMPlace - iteration  130, ( 130,  0,  0), Obj 2.168979E+07, NetCrossing 4.325E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.013682E-10, HPWL 2.215718E+07, Overflow 4.687578E-01, MaxDensity 1.570E+01, gamma 9.779955E+03, time 0.871ms
+[INFO   ] DREAMPlace - full step 2.810 ms
+[INFO   ] DREAMPlace - optimizer step 1.378 ms
+[INFO   ] DREAMPlace - iteration  131, ( 131,  0,  0), Obj 2.169933E+07, NetCrossing 4.129E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.413233E-10, HPWL 2.215749E+07, Overflow 4.529049E-01, MaxDensity 1.572E+01, gamma 1.031055E+04, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.574 ms
+[INFO   ] DREAMPlace - optimizer step 1.382 ms
+[INFO   ] DREAMPlace - iteration  132, ( 132,  0,  0), Obj 2.168648E+07, NetCrossing 4.179E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.833505E-10, HPWL 2.215760E+07, Overflow 4.629941E-01, MaxDensity 1.571E+01, gamma 9.507207E+03, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.555 ms
+[INFO   ] DREAMPlace - optimizer step 1.392 ms
+[INFO   ] DREAMPlace - iteration  133, ( 133,  0,  0), Obj 2.170613E+07, NetCrossing 4.516E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.275040E-10, HPWL 2.215806E+07, Overflow 4.487699E-01, MaxDensity 1.574E+01, gamma 1.001091E+04, time 0.846ms
+[INFO   ] DREAMPlace - full step 2.590 ms
+[INFO   ] DREAMPlace - optimizer step 1.389 ms
+[INFO   ] DREAMPlace - iteration  134, ( 134,  0,  0), Obj 2.169382E+07, NetCrossing 4.230E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.738167E-10, HPWL 2.215919E+07, Overflow 4.594054E-01, MaxDensity 1.570E+01, gamma 9.308169E+03, time 0.824ms
+[INFO   ] DREAMPlace - full step 2.545 ms
+[INFO   ] DREAMPlace - optimizer step 1.405 ms
+[INFO   ] DREAMPlace - iteration  135, ( 135,  0,  0), Obj 2.171157E+07, NetCrossing 4.248E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.022346E-09, HPWL 2.216004E+07, Overflow 4.464006E-01, MaxDensity 1.573E+01, gamma 9.828760E+03, time 0.833ms
+[INFO   ] DREAMPlace - full step 2.587 ms
+[INFO   ] DREAMPlace - optimizer step 1.513 ms
+[INFO   ] DREAMPlace - iteration  136, ( 136,  0,  0), Obj 2.169833E+07, NetCrossing 4.075E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.073337E-09, HPWL 2.215999E+07, Overflow 4.565222E-01, MaxDensity 1.569E+01, gamma 9.196005E+03, time 0.863ms
+[INFO   ] DREAMPlace - full step 2.732 ms
+[INFO   ] DREAMPlace - optimizer step 1.533 ms
+[INFO   ] DREAMPlace - iteration  137, ( 137,  0,  0), Obj 2.171444E+07, NetCrossing 4.356E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.111668E-09, HPWL 2.216001E+07, Overflow 4.453531E-01, MaxDensity 1.572E+01, gamma 9.684819E+03, time 0.850ms
+[INFO   ] DREAMPlace - full step 2.769 ms
+[INFO   ] DREAMPlace - optimizer step 1.397 ms
+[INFO   ] DREAMPlace - iteration  138, ( 138,  0,  0), Obj 2.170190E+07, NetCrossing 4.375E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.167249E-09, HPWL 2.216062E+07, Overflow 4.554852E-01, MaxDensity 1.570E+01, gamma 9.146846E+03, time 0.865ms
+[INFO   ] DREAMPlace - full step 2.604 ms
+[INFO   ] DREAMPlace - optimizer step 1.402 ms
+[INFO   ] DREAMPlace - iteration  139, ( 139,  0,  0), Obj 2.171581E+07, NetCrossing 4.239E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.225507E-09, HPWL 2.216075E+07, Overflow 4.410452E-01, MaxDensity 1.572E+01, gamma 9.633569E+03, time 0.830ms
+[INFO   ] DREAMPlace - full step 2.595 ms
+[INFO   ] DREAMPlace - optimizer step 1.390 ms
+[INFO   ] DREAMPlace - iteration  140, ( 140,  0,  0), Obj 2.170311E+07, NetCrossing 4.491E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.286758E-09, HPWL 2.216110E+07, Overflow 4.530917E-01, MaxDensity 1.570E+01, gamma 8.947431E+03, time 0.828ms
+[INFO   ] DREAMPlace - full step 2.560 ms
+[INFO   ] DREAMPlace - optimizer step 1.405 ms
+[INFO   ] DREAMPlace - iteration  141, ( 141,  0,  0), Obj 2.172119E+07, NetCrossing 4.089E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.351030E-09, HPWL 2.216179E+07, Overflow 4.420410E-01, MaxDensity 1.573E+01, gamma 9.516303E+03, time 0.834ms
+[INFO   ] DREAMPlace - full step 2.567 ms
+[INFO   ] DREAMPlace - optimizer step 1.383 ms
+[INFO   ] DREAMPlace - iteration  142, ( 142,  0,  0), Obj 2.170648E+07, NetCrossing 4.357E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.418445E-09, HPWL 2.216454E+07, Overflow 4.565207E-01, MaxDensity 1.570E+01, gamma 8.993136E+03, time 0.838ms
+[INFO   ] DREAMPlace - full step 2.548 ms
+[INFO   ] DREAMPlace - optimizer step 1.504 ms
+[INFO   ] DREAMPlace - iteration  143, ( 143,  0,  0), Obj 2.172044E+07, NetCrossing 4.377E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.488797E-09, HPWL 2.216555E+07, Overflow 4.456270E-01, MaxDensity 1.573E+01, gamma 9.684745E+03, time 0.857ms
+[INFO   ] DREAMPlace - full step 2.722 ms
+[INFO   ] DREAMPlace - optimizer step 1.512 ms
+[INFO   ] DREAMPlace - iteration  144, ( 144,  0,  0), Obj 2.170252E+07, NetCrossing 4.117E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.563016E-09, HPWL 2.216687E+07, Overflow 4.550624E-01, MaxDensity 1.572E+01, gamma 9.159675E+03, time 0.854ms
+[INFO   ] DREAMPlace - full step 2.744 ms
+[INFO   ] DREAMPlace - optimizer step 1.503 ms
+[INFO   ] DREAMPlace - iteration  145, ( 145,  0,  0), Obj 2.171614E+07, NetCrossing 3.773E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.640865E-09, HPWL 2.216820E+07, Overflow 4.395749E-01, MaxDensity 1.576E+01, gamma 9.612750E+03, time 0.873ms
+[INFO   ] DREAMPlace - full step 2.748 ms
+[INFO   ] DREAMPlace - optimizer step 2.853 ms
+[INFO   ] DREAMPlace - iteration  146, ( 146,  0,  0), Obj 2.170476E+07, NetCrossing 3.569E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.722589E-09, HPWL 2.217040E+07, Overflow 4.475607E-01, MaxDensity 1.574E+01, gamma 8.880368E+03, time 0.858ms
+[INFO   ] DREAMPlace - full step 4.065 ms
+[INFO   ] DREAMPlace - optimizer step 1.483 ms
+[INFO   ] DREAMPlace - iteration  147, ( 147,  0,  0), Obj 2.172353E+07, NetCrossing 4.328E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.808165E-09, HPWL 2.216851E+07, Overflow 4.389530E-01, MaxDensity 1.577E+01, gamma 9.250754E+03, time 0.833ms
+[INFO   ] DREAMPlace - full step 2.666 ms
+[INFO   ] DREAMPlace - optimizer step 2.593 ms
+[INFO   ] DREAMPlace - iteration  148, ( 148,  0,  0), Obj 2.171428E+07, NetCrossing 4.522E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.870680E-09, HPWL 2.217183E+07, Overflow 4.447085E-01, MaxDensity 1.574E+01, gamma 8.852155E+03, time 0.830ms
+[INFO   ] DREAMPlace - full step 3.763 ms
+[INFO   ] DREAMPlace - optimizer step 1.363 ms
+[INFO   ] DREAMPlace - iteration  149, ( 149,  0,  0), Obj 2.172477E+07, NetCrossing 4.422E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.963304E-09, HPWL 2.217135E+07, Overflow 4.404460E-01, MaxDensity 1.578E+01, gamma 9.116728E+03, time 0.825ms
+[INFO   ] DREAMPlace - full step 2.516 ms
+[INFO   ] DREAMPlace - optimizer step 1.356 ms
+[INFO   ] DREAMPlace - iteration  150, ( 150,  0,  0), Obj 2.171820E+07, NetCrossing 4.221E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.030776E-09, HPWL 2.217507E+07, Overflow 4.459991E-01, MaxDensity 1.577E+01, gamma 8.920037E+03, time 0.819ms
+[INFO   ] DREAMPlace - full step 2.498 ms
+[INFO   ] DREAMPlace - optimizer step 1.375 ms
+[INFO   ] DREAMPlace - iteration  151, ( 151,  0,  0), Obj 2.172433E+07, NetCrossing 4.312E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.131210E-09, HPWL 2.218045E+07, Overflow 4.407344E-01, MaxDensity 1.561E+01, gamma 9.177129E+03, time 0.818ms
+[INFO   ] DREAMPlace - full step 2.527 ms
+[INFO   ] DREAMPlace - optimizer step 1.364 ms
+[INFO   ] DREAMPlace - iteration  152, ( 152,  0,  0), Obj 2.171765E+07, NetCrossing 4.672E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.236093E-09, HPWL 2.218228E+07, Overflow 4.382336E-01, MaxDensity 1.557E+01, gamma 8.933213E+03, time 0.822ms
+[INFO   ] DREAMPlace - full step 2.530 ms
+[INFO   ] DREAMPlace - optimizer step 1.497 ms
+[INFO   ] DREAMPlace - iteration  153, ( 153,  0,  0), Obj 2.172380E+07, NetCrossing 4.198E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.347296E-09, HPWL 2.218027E+07, Overflow 4.365766E-01, MaxDensity 1.540E+01, gamma 8.819626E+03, time 0.825ms
+[INFO   ] DREAMPlace - full step 2.680 ms
+[INFO   ] DREAMPlace - optimizer step 1.485 ms
+[INFO   ] DREAMPlace - iteration  154, ( 154,  0,  0), Obj 2.172705E+07, NetCrossing 3.855E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.426994E-09, HPWL 2.218247E+07, Overflow 4.359438E-01, MaxDensity 1.530E+01, gamma 8.745167E+03, time 0.849ms
+[INFO   ] DREAMPlace - full step 2.698 ms
+[INFO   ] DREAMPlace - optimizer step 1.501 ms
+[INFO   ] DREAMPlace - iteration  155, ( 155,  0,  0), Obj 2.172995E+07, NetCrossing 3.953E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.547565E-09, HPWL 2.218646E+07, Overflow 4.345347E-01, MaxDensity 1.512E+01, gamma 8.716893E+03, time 0.849ms
+[INFO   ] DREAMPlace - full step 2.714 ms
+[INFO   ] DREAMPlace - optimizer step 1.356 ms
+[INFO   ] DREAMPlace - iteration  156, ( 156,  0,  0), Obj 2.173103E+07, NetCrossing 4.229E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.673454E-09, HPWL 2.218916E+07, Overflow 4.330493E-01, MaxDensity 1.500E+01, gamma 8.654270E+03, time 0.847ms
+[INFO   ] DREAMPlace - full step 2.548 ms
+[INFO   ] DREAMPlace - optimizer step 1.441 ms
+[INFO   ] DREAMPlace - iteration  157, ( 157,  0,  0), Obj 2.173266E+07, NetCrossing 4.162E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.806068E-09, HPWL 2.218804E+07, Overflow 4.320583E-01, MaxDensity 1.483E+01, gamma 8.588741E+03, time 0.821ms
+[INFO   ] DREAMPlace - full step 2.597 ms
+[INFO   ] DREAMPlace - optimizer step 1.340 ms
+[INFO   ] DREAMPlace - iteration  158, ( 158,  0,  0), Obj 2.173438E+07, NetCrossing 3.856E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.900183E-09, HPWL 2.218884E+07, Overflow 4.315357E-01, MaxDensity 1.468E+01, gamma 8.545302E+03, time 0.808ms
+[INFO   ] DREAMPlace - full step 2.498 ms
+[INFO   ] DREAMPlace - optimizer step 1.344 ms
+[INFO   ] DREAMPlace - iteration  159, ( 159,  0,  0), Obj 2.173606E+07, NetCrossing 4.216E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.044851E-09, HPWL 2.219044E+07, Overflow 4.295809E-01, MaxDensity 1.449E+01, gamma 8.522482E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.494 ms
+[INFO   ] DREAMPlace - optimizer step 1.332 ms
+[INFO   ] DREAMPlace - iteration  160, ( 160,  0,  0), Obj 2.173710E+07, NetCrossing 4.006E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.196379E-09, HPWL 2.219353E+07, Overflow 4.299248E-01, MaxDensity 1.431E+01, gamma 8.437659E+03, time 0.829ms
+[INFO   ] DREAMPlace - full step 2.486 ms
+[INFO   ] DREAMPlace - optimizer step 1.359 ms
+[INFO   ] DREAMPlace - iteration  161, ( 161,  0,  0), Obj 2.173973E+07, NetCrossing 4.373E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.354755E-09, HPWL 2.219381E+07, Overflow 4.294480E-01, MaxDensity 1.411E+01, gamma 8.452522E+03, time 0.825ms
+[INFO   ] DREAMPlace - full step 2.526 ms
+[INFO   ] DREAMPlace - optimizer step 1.459 ms
+[INFO   ] DREAMPlace - iteration  162, ( 162,  0,  0), Obj 2.173926E+07, NetCrossing 3.966E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.522355E-09, HPWL 2.219475E+07, Overflow 4.406267E-01, MaxDensity 1.390E+01, gamma 8.431924E+03, time 0.874ms
+[INFO   ] DREAMPlace - full step 2.687 ms
+[INFO   ] DREAMPlace - optimizer step 1.444 ms
+[INFO   ] DREAMPlace - iteration  163, ( 163,  0,  0), Obj 2.173993E+07, NetCrossing 4.229E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.697986E-09, HPWL 2.219440E+07, Overflow 4.533655E-01, MaxDensity 1.366E+01, gamma 8.928289E+03, time 0.848ms
+[INFO   ] DREAMPlace - full step 2.653 ms
+[INFO   ] DREAMPlace - optimizer step 1.441 ms
+[INFO   ] DREAMPlace - iteration  164, ( 164,  0,  0), Obj 2.172641E+07, NetCrossing 4.479E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.819722E-09, HPWL 2.219618E+07, Overflow 4.354362E-01, MaxDensity 1.339E+01, gamma 9.529646E+03, time 0.856ms
+[INFO   ] DREAMPlace - full step 2.648 ms
+[INFO   ] DREAMPlace - optimizer step 1.456 ms
+[INFO   ] DREAMPlace - iteration  165, ( 165,  0,  0), Obj 2.171068E+07, NetCrossing 4.584E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.009712E-09, HPWL 2.219608E+07, Overflow 4.265004E-01, MaxDensity 1.299E+01, gamma 8.694283E+03, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.662 ms
+[INFO   ] DREAMPlace - optimizer step 2.954 ms
+[INFO   ] DREAMPlace - iteration  166, ( 166,  0,  0), Obj 2.173248E+07, NetCrossing 3.994E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.140881E-09, HPWL 2.219756E+07, Overflow 4.197157E-01, MaxDensity 1.247E+01, gamma 8.305703E+03, time 0.861ms
+[INFO   ] DREAMPlace - full step 4.165 ms
+[INFO   ] DREAMPlace - optimizer step 2.643 ms
+[INFO   ] DREAMPlace - iteration  167, ( 167,  0,  0), Obj 2.174272E+07, NetCrossing 3.998E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.347027E-09, HPWL 2.219259E+07, Overflow 4.216899E-01, MaxDensity 1.208E+01, gamma 8.022309E+03, time 0.820ms
+[INFO   ] DREAMPlace - full step 3.787 ms
+[INFO   ] DREAMPlace - optimizer step 2.609 ms
+[INFO   ] DREAMPlace - iteration  168, ( 168,  0,  0), Obj 2.175103E+07, NetCrossing 4.505E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.488333E-09, HPWL 2.219205E+07, Overflow 4.227176E-01, MaxDensity 1.190E+01, gamma 8.103759E+03, time 0.812ms
+[INFO   ] DREAMPlace - full step 3.747 ms
+[INFO   ] DREAMPlace - optimizer step 1.365 ms
+[INFO   ] DREAMPlace - iteration  169, ( 169,  0,  0), Obj 2.174914E+07, NetCrossing 4.197E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.633770E-09, HPWL 2.219356E+07, Overflow 4.229376E-01, MaxDensity 1.190E+01, gamma 8.146487E+03, time 0.819ms
+[INFO   ] DREAMPlace - full step 2.508 ms
+[INFO   ] DREAMPlace - optimizer step 1.413 ms
+[INFO   ] DREAMPlace - iteration  170, ( 170,  0,  0), Obj 2.174877E+07, NetCrossing 4.540E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.864430E-09, HPWL 2.219778E+07, Overflow 4.188226E-01, MaxDensity 1.190E+01, gamma 8.155661E+03, time 0.816ms
+[INFO   ] DREAMPlace - full step 2.596 ms
+[INFO   ] DREAMPlace - optimizer step 1.462 ms
+[INFO   ] DREAMPlace - iteration  171, ( 171,  0,  0), Obj 2.174916E+07, NetCrossing 4.197E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.104654E-09, HPWL 2.220032E+07, Overflow 4.181253E-01, MaxDensity 1.190E+01, gamma 7.985731E+03, time 0.850ms
+[INFO   ] DREAMPlace - full step 2.685 ms
+[INFO   ] DREAMPlace - optimizer step 1.557 ms
+[INFO   ] DREAMPlace - iteration  172, ( 172,  0,  0), Obj 2.175380E+07, NetCrossing 4.289E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.357983E-09, HPWL 2.219786E+07, Overflow 4.153368E-01, MaxDensity 1.190E+01, gamma 7.957289E+03, time 0.829ms
+[INFO   ] DREAMPlace - full step 2.749 ms
+[INFO   ] DREAMPlace - optimizer step 1.384 ms
+[INFO   ] DREAMPlace - iteration  173, ( 173,  0,  0), Obj 2.175466E+07, NetCrossing 3.720E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.529386E-09, HPWL 2.219701E+07, Overflow 4.133932E-01, MaxDensity 1.190E+01, gamma 7.844555E+03, time 0.805ms
+[INFO   ] DREAMPlace - full step 2.541 ms
+[INFO   ] DREAMPlace - optimizer step 1.548 ms
+[INFO   ] DREAMPlace - iteration  174, ( 174,  0,  0), Obj 2.175812E+07, NetCrossing 3.885E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.705702E-09, HPWL 2.219578E+07, Overflow 4.150944E-01, MaxDensity 1.190E+01, gamma 7.766931E+03, time 0.871ms
+[INFO   ] DREAMPlace - full step 2.776 ms
+[INFO   ] DREAMPlace - optimizer step 1.381 ms
+[INFO   ] DREAMPlace - iteration  175, ( 175,  0,  0), Obj 2.176112E+07, NetCrossing 4.148E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.887052E-09, HPWL 2.219820E+07, Overflow 4.148599E-01, MaxDensity 1.190E+01, gamma 7.834836E+03, time 0.806ms
+[INFO   ] DREAMPlace - full step 2.527 ms
+[INFO   ] DREAMPlace - optimizer step 1.398 ms
+[INFO   ] DREAMPlace - iteration  176, ( 176,  0,  0), Obj 2.175945E+07, NetCrossing 3.943E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.179322E-09, HPWL 2.219727E+07, Overflow 4.137506E-01, MaxDensity 1.190E+01, gamma 7.825439E+03, time 0.818ms
+[INFO   ] DREAMPlace - full step 2.538 ms
+[INFO   ] DREAMPlace - optimizer step 1.385 ms
+[INFO   ] DREAMPlace - iteration  177, ( 177,  0,  0), Obj 2.176002E+07, NetCrossing 3.877E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.374450E-09, HPWL 2.219701E+07, Overflow 4.112799E-01, MaxDensity 1.190E+01, gamma 7.781148E+03, time 0.849ms
+[INFO   ] DREAMPlace - full step 2.570 ms
+[INFO   ] DREAMPlace - optimizer step 1.397 ms
+[INFO   ] DREAMPlace - iteration  178, ( 178,  0,  0), Obj 2.176173E+07, NetCrossing 4.210E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.575083E-09, HPWL 2.219631E+07, Overflow 4.065598E-01, MaxDensity 1.182E+01, gamma 7.683396E+03, time 0.825ms
+[INFO   ] DREAMPlace - full step 2.567 ms
+[INFO   ] DREAMPlace - optimizer step 1.478 ms
+[INFO   ] DREAMPlace - iteration  179, ( 179,  0,  0), Obj 2.176554E+07, NetCrossing 4.754E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.781351E-09, HPWL 2.219749E+07, Overflow 3.977365E-01, MaxDensity 1.179E+01, gamma 7.500048E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.630 ms
+[INFO   ] DREAMPlace - optimizer step 2.614 ms
+[INFO   ] DREAMPlace - iteration  180, ( 180,  0,  0), Obj 2.177181E+07, NetCrossing 4.364E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.119243E-09, HPWL 2.219925E+07, Overflow 3.906804E-01, MaxDensity 1.180E+01, gamma 7.168970E+03, time 0.837ms
+[INFO   ] DREAMPlace - full step 3.806 ms
+[INFO   ] DREAMPlace - optimizer step 1.379 ms
+[INFO   ] DREAMPlace - iteration  181, ( 181,  0,  0), Obj 2.178204E+07, NetCrossing 4.286E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.473373E-09, HPWL 2.219510E+07, Overflow 3.836166E-01, MaxDensity 1.183E+01, gamma 6.914750E+03, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.559 ms
+[INFO   ] DREAMPlace - optimizer step 2.725 ms
+[INFO   ] DREAMPlace - iteration  182, ( 182,  0,  0), Obj 2.179072E+07, NetCrossing 4.309E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.705510E-09, HPWL 2.219633E+07, Overflow 3.796380E-01, MaxDensity 1.185E+01, gamma 6.669282E+03, time 0.812ms
+[INFO   ] DREAMPlace - full step 3.887 ms
+[INFO   ] DREAMPlace - optimizer step 1.421 ms
+[INFO   ] DREAMPlace - iteration  183, ( 183,  0,  0), Obj 2.179879E+07, NetCrossing 4.469E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.089407E-09, HPWL 2.219271E+07, Overflow 3.785768E-01, MaxDensity 1.182E+01, gamma 6.534884E+03, time 0.812ms
+[INFO   ] DREAMPlace - full step 2.572 ms
+[INFO   ] DREAMPlace - optimizer step 1.430 ms
+[INFO   ] DREAMPlace - iteration  184, ( 184,  0,  0), Obj 2.180376E+07, NetCrossing 4.354E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.339011E-09, HPWL 2.219282E+07, Overflow 3.791597E-01, MaxDensity 1.182E+01, gamma 6.499496E+03, time 0.820ms
+[INFO   ] DREAMPlace - full step 2.589 ms
+[INFO   ] DREAMPlace - optimizer step 1.510 ms
+[INFO   ] DREAMPlace - iteration  185, ( 185,  0,  0), Obj 2.180630E+07, NetCrossing 3.945E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.755834E-09, HPWL 2.219357E+07, Overflow 3.798206E-01, MaxDensity 1.174E+01, gamma 6.518911E+03, time 0.858ms
+[INFO   ] DREAMPlace - full step 2.716 ms
+[INFO   ] DREAMPlace - optimizer step 1.522 ms
+[INFO   ] DREAMPlace - iteration  186, ( 186,  0,  0), Obj 2.180661E+07, NetCrossing 3.965E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.192662E-09, HPWL 2.219506E+07, Overflow 3.800754E-01, MaxDensity 1.166E+01, gamma 6.540991E+03, time 0.846ms
+[INFO   ] DREAMPlace - full step 2.721 ms
+[INFO   ] DREAMPlace - optimizer step 1.505 ms
+[INFO   ] DREAMPlace - iteration  187, ( 187,  0,  0), Obj 2.180673E+07, NetCrossing 4.387E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.650287E-09, HPWL 2.219515E+07, Overflow 3.814860E-01, MaxDensity 1.155E+01, gamma 6.549526E+03, time 0.845ms
+[INFO   ] DREAMPlace - full step 2.685 ms
+[INFO   ] DREAMPlace - optimizer step 1.368 ms
+[INFO   ] DREAMPlace - iteration  188, ( 188,  0,  0), Obj 2.180762E+07, NetCrossing 4.289E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.013267E-08, HPWL 2.219787E+07, Overflow 3.783222E-01, MaxDensity 1.143E+01, gamma 6.596969E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.524 ms
+[INFO   ] DREAMPlace - optimizer step 1.384 ms
+[INFO   ] DREAMPlace - iteration  189, ( 189,  0,  0), Obj 2.180767E+07, NetCrossing 4.407E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.063527E-08, HPWL 2.220145E+07, Overflow 3.781385E-01, MaxDensity 1.136E+01, gamma 6.491033E+03, time 0.816ms
+[INFO   ] DREAMPlace - full step 2.537 ms
+[INFO   ] DREAMPlace - optimizer step 1.472 ms
+[INFO   ] DREAMPlace - iteration  190, ( 190,  0,  0), Obj 2.181262E+07, NetCrossing 4.165E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.116147E-08, HPWL 2.220650E+07, Overflow 3.736460E-01, MaxDensity 1.131E+01, gamma 6.484934E+03, time 0.819ms
+[INFO   ] DREAMPlace - full step 2.636 ms
+[INFO   ] DREAMPlace - optimizer step 1.417 ms
+[INFO   ] DREAMPlace - iteration  191, ( 191,  0,  0), Obj 2.181444E+07, NetCrossing 4.198E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.171128E-08, HPWL 2.221086E+07, Overflow 3.703384E-01, MaxDensity 1.133E+01, gamma 6.337563E+03, time 0.801ms
+[INFO   ] DREAMPlace - full step 2.568 ms
+[INFO   ] DREAMPlace - optimizer step 1.377 ms
+[INFO   ] DREAMPlace - iteration  192, ( 192,  0,  0), Obj 2.182060E+07, NetCrossing 4.679E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.228937E-08, HPWL 2.221472E+07, Overflow 3.620714E-01, MaxDensity 1.132E+01, gamma 6.231203E+03, time 0.811ms
+[INFO   ] DREAMPlace - full step 2.557 ms
+[INFO   ] DREAMPlace - optimizer step 1.502 ms
+[INFO   ] DREAMPlace - iteration  193, ( 193,  0,  0), Obj 2.182562E+07, NetCrossing 4.423E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.289691E-08, HPWL 2.221899E+07, Overflow 3.564571E-01, MaxDensity 1.133E+01, gamma 5.973116E+03, time 0.841ms
+[INFO   ] DREAMPlace - full step 2.708 ms
+[INFO   ] DREAMPlace - optimizer step 1.572 ms
+[INFO   ] DREAMPlace - iteration  194, ( 194,  0,  0), Obj 2.183568E+07, NetCrossing 3.996E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.353370E-08, HPWL 2.222262E+07, Overflow 3.498307E-01, MaxDensity 1.128E+01, gamma 5.803963E+03, time 0.845ms
+[INFO   ] DREAMPlace - full step 2.785 ms
+[INFO   ] DREAMPlace - optimizer step 1.424 ms
+[INFO   ] DREAMPlace - iteration  195, ( 195,  0,  0), Obj 2.184296E+07, NetCrossing 3.582E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.420319E-08, HPWL 2.222640E+07, Overflow 3.453424E-01, MaxDensity 1.126E+01, gamma 5.610473E+03, time 0.847ms
+[INFO   ] DREAMPlace - full step 2.619 ms
+[INFO   ] DREAMPlace - optimizer step 1.393 ms
+[INFO   ] DREAMPlace - iteration  196, ( 196,  0,  0), Obj 2.185091E+07, NetCrossing 4.400E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.490550E-08, HPWL 2.222832E+07, Overflow 3.436704E-01, MaxDensity 1.125E+01, gamma 5.483090E+03, time 0.833ms
+[INFO   ] DREAMPlace - full step 2.559 ms
+[INFO   ] DREAMPlace - optimizer step 1.387 ms
+[INFO   ] DREAMPlace - iteration  197, ( 197,  0,  0), Obj 2.185663E+07, NetCrossing 4.228E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.564657E-08, HPWL 2.223104E+07, Overflow 3.399637E-01, MaxDensity 1.125E+01, gamma 5.436381E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.537 ms
+[INFO   ] DREAMPlace - optimizer step 1.424 ms
+[INFO   ] DREAMPlace - iteration  198, ( 198,  0,  0), Obj 2.185976E+07, NetCrossing 4.152E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.642268E-08, HPWL 2.223335E+07, Overflow 3.365012E-01, MaxDensity 1.126E+01, gamma 5.334243E+03, time 0.816ms
+[INFO   ] DREAMPlace - full step 2.596 ms
+[INFO   ] DREAMPlace - optimizer step 1.402 ms
+[INFO   ] DREAMPlace - iteration  199, ( 199,  0,  0), Obj 2.186509E+07, NetCrossing 4.193E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.723827E-08, HPWL 2.223776E+07, Overflow 3.316662E-01, MaxDensity 1.126E+01, gamma 5.240567E+03, time 0.821ms
+[INFO   ] DREAMPlace - full step 2.576 ms
+[INFO   ] DREAMPlace - plotting to bms_project/power_circuit/results/circuit/plot/iter0200.png takes 0.028 seconds
+[INFO   ] DREAMPlace - optimizer step 1.806 ms
+[INFO   ] DREAMPlace - iteration  200, ( 200,  0,  0), Obj 2.187027E+07, NetCrossing 3.898E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.808906E-08, HPWL 2.224166E+07, Overflow 3.283378E-01, MaxDensity 1.127E+01, gamma 5.112506E+03, time 0.826ms
+[INFO   ] DREAMPlace - full step 31.430 ms
+[INFO   ] DREAMPlace - optimizer step 2.903 ms
+[INFO   ] DREAMPlace - iteration  201, ( 201,  0,  0), Obj 2.187674E+07, NetCrossing 4.152E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.898318E-08, HPWL 2.224646E+07, Overflow 3.272658E-01, MaxDensity 1.126E+01, gamma 5.026171E+03, time 0.942ms
+[INFO   ] DREAMPlace - full step 4.244 ms
+[INFO   ] DREAMPlace - optimizer step 1.423 ms
+[INFO   ] DREAMPlace - iteration  202, ( 202,  0,  0), Obj 2.188129E+07, NetCrossing 4.346E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.991901E-08, HPWL 2.224882E+07, Overflow 3.247166E-01, MaxDensity 1.126E+01, gamma 4.998677E+03, time 0.925ms
+[INFO   ] DREAMPlace - full step 2.707 ms
+[INFO   ] DREAMPlace - optimizer step 1.392 ms
+[INFO   ] DREAMPlace - iteration  203, ( 203,  0,  0), Obj 2.188435E+07, NetCrossing 3.901E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.090808E-08, HPWL 2.225337E+07, Overflow 3.219022E-01, MaxDensity 1.126E+01, gamma 4.933900E+03, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.577 ms
+[INFO   ] DREAMPlace - optimizer step 1.374 ms
+[INFO   ] DREAMPlace - iteration  204, ( 204,  0,  0), Obj 2.188956E+07, NetCrossing 4.135E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.193954E-08, HPWL 2.225924E+07, Overflow 3.177403E-01, MaxDensity 1.126E+01, gamma 4.863357E+03, time 0.823ms
+[INFO   ] DREAMPlace - full step 2.540 ms
+[INFO   ] DREAMPlace - optimizer step 2.563 ms
+[INFO   ] DREAMPlace - iteration  205, ( 205,  0,  0), Obj 2.189543E+07, NetCrossing 3.837E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.301769E-08, HPWL 2.226681E+07, Overflow 3.136760E-01, MaxDensity 1.126E+01, gamma 4.760880E+03, time 0.818ms
+[INFO   ] DREAMPlace - full step 3.725 ms
+[INFO   ] DREAMPlace - optimizer step 1.491 ms
+[INFO   ] DREAMPlace - iteration  206, ( 206,  0,  0), Obj 2.190198E+07, NetCrossing 4.108E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.414307E-08, HPWL 2.227166E+07, Overflow 3.102233E-01, MaxDensity 1.127E+01, gamma 4.662895E+03, time 0.821ms
+[INFO   ] DREAMPlace - full step 2.656 ms
+[INFO   ] DREAMPlace - optimizer step 1.355 ms
+[INFO   ] DREAMPlace - iteration  207, ( 207,  0,  0), Obj 2.190879E+07, NetCrossing 4.155E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.533311E-08, HPWL 2.227759E+07, Overflow 3.080384E-01, MaxDensity 1.127E+01, gamma 4.581240E+03, time 0.810ms
+[INFO   ] DREAMPlace - full step 2.502 ms
+[INFO   ] DREAMPlace - optimizer step 1.369 ms
+[INFO   ] DREAMPlace - iteration  208, ( 208,  0,  0), Obj 2.191543E+07, NetCrossing 4.265E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.657776E-08, HPWL 2.228359E+07, Overflow 3.064772E-01, MaxDensity 1.127E+01, gamma 4.530308E+03, time 0.813ms
+[INFO   ] DREAMPlace - full step 2.527 ms
+[INFO   ] DREAMPlace - optimizer step 1.340 ms
+[INFO   ] DREAMPlace - iteration  209, ( 209,  0,  0), Obj 2.192138E+07, NetCrossing 4.467E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.788335E-08, HPWL 2.229085E+07, Overflow 3.054550E-01, MaxDensity 1.127E+01, gamma 4.494261E+03, time 0.832ms
+[INFO   ] DREAMPlace - full step 2.507 ms
+[INFO   ] DREAMPlace - optimizer step 1.353 ms
+[INFO   ] DREAMPlace - iteration  210, ( 210,  0,  0), Obj 2.192713E+07, NetCrossing 4.264E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.924789E-08, HPWL 2.229795E+07, Overflow 3.022715E-01, MaxDensity 1.127E+01, gamma 4.470814E+03, time 0.818ms
+[INFO   ] DREAMPlace - full step 2.513 ms
+[INFO   ] DREAMPlace - optimizer step 1.372 ms
+[INFO   ] DREAMPlace - iteration  211, ( 211,  0,  0), Obj 2.193282E+07, NetCrossing 3.974E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.067990E-08, HPWL 2.230578E+07, Overflow 2.997860E-01, MaxDensity 1.126E+01, gamma 4.398578E+03, time 0.818ms
+[INFO   ] DREAMPlace - full step 2.532 ms
+[INFO   ] DREAMPlace - optimizer step 1.522 ms
+[INFO   ] DREAMPlace - iteration  212, ( 212,  0,  0), Obj 2.194098E+07, NetCrossing 3.978E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.217876E-08, HPWL 2.231386E+07, Overflow 2.962857E-01, MaxDensity 1.126E+01, gamma 4.342990E+03, time 0.812ms
+[INFO   ] DREAMPlace - full step 2.700 ms
+[INFO   ] DREAMPlace - optimizer step 1.365 ms
+[INFO   ] DREAMPlace - iteration  213, ( 213,  0,  0), Obj 2.194879E+07, NetCrossing 4.372E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.374964E-08, HPWL 2.232234E+07, Overflow 2.939876E-01, MaxDensity 1.126E+01, gamma 4.265898E+03, time 0.813ms
+[INFO   ] DREAMPlace - full step 2.528 ms
+[INFO   ] DREAMPlace - optimizer step 1.380 ms
+[INFO   ] DREAMPlace - iteration  214, ( 214,  0,  0), Obj 2.195780E+07, NetCrossing 3.687E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.539524E-08, HPWL 2.233100E+07, Overflow 2.896960E-01, MaxDensity 1.126E+01, gamma 4.216029E+03, time 0.825ms
+[INFO   ] DREAMPlace - full step 2.545 ms
+[INFO   ] DREAMPlace - optimizer step 1.350 ms
+[INFO   ] DREAMPlace - iteration  215, ( 215,  0,  0), Obj 2.196583E+07, NetCrossing 4.096E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.712016E-08, HPWL 2.233914E+07, Overflow 2.859205E-01, MaxDensity 1.127E+01, gamma 4.124457E+03, time 0.816ms
+[INFO   ] DREAMPlace - full step 2.521 ms
+[INFO   ] DREAMPlace - optimizer step 1.358 ms
+[INFO   ] DREAMPlace - iteration  216, ( 216,  0,  0), Obj 2.197612E+07, NetCrossing 4.194E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.893200E-08, HPWL 2.234750E+07, Overflow 2.823877E-01, MaxDensity 1.127E+01, gamma 4.045543E+03, time 0.817ms
+[INFO   ] DREAMPlace - full step 2.520 ms
+[INFO   ] DREAMPlace - optimizer step 1.408 ms
+[INFO   ] DREAMPlace - iteration  217, ( 217,  0,  0), Obj 2.198612E+07, NetCrossing 4.562E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.083099E-08, HPWL 2.235535E+07, Overflow 2.777304E-01, MaxDensity 1.127E+01, gamma 3.973068E+03, time 0.816ms
+[INFO   ] DREAMPlace - full step 2.581 ms
+[INFO   ] DREAMPlace - optimizer step 1.361 ms
+[INFO   ] DREAMPlace - iteration  218, ( 218,  0,  0), Obj 2.199599E+07, NetCrossing 4.010E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.282562E-08, HPWL 2.236308E+07, Overflow 2.736376E-01, MaxDensity 1.127E+01, gamma 3.879506E+03, time 0.829ms
+[INFO   ] DREAMPlace - full step 2.530 ms
+[INFO   ] DREAMPlace - optimizer step 1.409 ms
+[INFO   ] DREAMPlace - iteration  219, ( 219,  0,  0), Obj 2.200722E+07, NetCrossing 4.158E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.491851E-08, HPWL 2.237070E+07, Overflow 2.712591E-01, MaxDensity 1.126E+01, gamma 3.799106E+03, time 0.822ms
+[INFO   ] DREAMPlace - full step 2.567 ms
+[INFO   ] DREAMPlace - optimizer step 1.381 ms
+[INFO   ] DREAMPlace - iteration  220, ( 220,  0,  0), Obj 2.201802E+07, NetCrossing 4.225E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.711435E-08, HPWL 2.237820E+07, Overflow 2.653524E-01, MaxDensity 1.126E+01, gamma 3.753149E+03, time 0.806ms
+[INFO   ] DREAMPlace - full step 2.524 ms
+[INFO   ] DREAMPlace - optimizer step 1.359 ms
+[INFO   ] DREAMPlace - iteration  221, ( 221,  0,  0), Obj 2.202762E+07, NetCrossing 3.897E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.941835E-08, HPWL 2.238583E+07, Overflow 2.621031E-01, MaxDensity 1.125E+01, gamma 3.641413E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.510 ms
+[INFO   ] DREAMPlace - optimizer step 1.522 ms
+[INFO   ] DREAMPlace - iteration  222, ( 222,  0,  0), Obj 2.204141E+07, NetCrossing 4.223E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.183414E-08, HPWL 2.239478E+07, Overflow 2.585855E-01, MaxDensity 1.125E+01, gamma 3.581370E+03, time 0.816ms
+[INFO   ] DREAMPlace - full step 2.688 ms
+[INFO   ] DREAMPlace - optimizer step 1.429 ms
+[INFO   ] DREAMPlace - iteration  223, ( 223,  0,  0), Obj 2.205307E+07, NetCrossing 4.172E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.435795E-08, HPWL 2.240368E+07, Overflow 2.515209E-01, MaxDensity 1.123E+01, gamma 3.517484E+03, time 0.807ms
+[INFO   ] DREAMPlace - full step 2.574 ms
+[INFO   ] DREAMPlace - optimizer step 1.426 ms
+[INFO   ] DREAMPlace - iteration  224, ( 224,  0,  0), Obj 2.206584E+07, NetCrossing 3.947E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.700506E-08, HPWL 2.241404E+07, Overflow 2.475414E-01, MaxDensity 1.120E+01, gamma 3.392604E+03, time 0.803ms
+[INFO   ] DREAMPlace - full step 2.582 ms
+[INFO   ] DREAMPlace - optimizer step 1.403 ms
+[INFO   ] DREAMPlace - iteration  225, ( 225,  0,  0), Obj 2.208333E+07, NetCrossing 4.199E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.976896E-08, HPWL 2.242504E+07, Overflow 2.452034E-01, MaxDensity 1.116E+01, gamma 3.324221E+03, time 0.820ms
+[INFO   ] DREAMPlace - full step 2.573 ms
+[INFO   ] DREAMPlace - optimizer step 1.410 ms
+[INFO   ] DREAMPlace - iteration  226, ( 226,  0,  0), Obj 2.209833E+07, NetCrossing 3.974E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.266126E-08, HPWL 2.243649E+07, Overflow 2.418818E-01, MaxDensity 1.111E+01, gamma 3.284689E+03, time 0.809ms
+[INFO   ] DREAMPlace - full step 2.555 ms
+[INFO   ] DREAMPlace - optimizer step 1.398 ms
+[INFO   ] DREAMPlace - iteration  227, ( 227,  0,  0), Obj 2.211277E+07, NetCrossing 4.389E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.568936E-08, HPWL 2.244787E+07, Overflow 2.381751E-01, MaxDensity 1.108E+01, gamma 3.229334E+03, time 0.826ms
+[INFO   ] DREAMPlace - full step 2.563 ms
+[INFO   ] DREAMPlace - optimizer step 1.516 ms
+[INFO   ] DREAMPlace - iteration  228, ( 228,  0,  0), Obj 2.212907E+07, NetCrossing 4.263E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.886447E-08, HPWL 2.246202E+07, Overflow 2.331903E-01, MaxDensity 1.109E+01, gamma 3.168662E+03, time 0.851ms
+[INFO   ] DREAMPlace - full step 2.725 ms
+[INFO   ] DREAMPlace - optimizer step 1.573 ms
+[INFO   ] DREAMPlace - iteration  229, ( 229,  0,  0), Obj 2.214682E+07, NetCrossing 4.012E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.216516E-08, HPWL 2.247533E+07, Overflow 2.303555E-01, MaxDensity 1.111E+01, gamma 3.088861E+03, time 0.856ms
+[INFO   ] DREAMPlace - full step 2.805 ms
+[INFO   ] DREAMPlace - optimizer step 1.500 ms
+[INFO   ] DREAMPlace - iteration  230, ( 230,  0,  0), Obj 2.216650E+07, NetCrossing 4.002E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.563298E-08, HPWL 2.249125E+07, Overflow 2.261109E-01, MaxDensity 1.112E+01, gamma 3.044380E+03, time 0.839ms
+[INFO   ] DREAMPlace - full step 2.717 ms
+[INFO   ] DREAMPlace - optimizer step 1.441 ms
+[INFO   ] DREAMPlace - iteration  231, ( 231,  0,  0), Obj 2.218467E+07, NetCrossing 4.479E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.923856E-08, HPWL 2.250487E+07, Overflow 2.226821E-01, MaxDensity 1.113E+01, gamma 2.978972E+03, time 0.817ms
+[INFO   ] DREAMPlace - full step 2.614 ms
+[INFO   ] DREAMPlace - optimizer step 1.414 ms
+[INFO   ] DREAMPlace - iteration  232, ( 232,  0,  0), Obj 2.220448E+07, NetCrossing 4.516E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.304274E-08, HPWL 2.252106E+07, Overflow 2.191209E-01, MaxDensity 1.113E+01, gamma 2.927163E+03, time 0.809ms
+[INFO   ] DREAMPlace - full step 2.572 ms
+[INFO   ] DREAMPlace - optimizer step 1.384 ms
+[INFO   ] DREAMPlace - iteration  233, ( 233,  0,  0), Obj 2.222410E+07, NetCrossing 3.851E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.699829E-08, HPWL 2.253553E+07, Overflow 2.159750E-01, MaxDensity 1.112E+01, gamma 2.874307E+03, time 0.798ms
+[INFO   ] DREAMPlace - full step 2.522 ms
+[INFO   ] DREAMPlace - optimizer step 1.376 ms
+[INFO   ] DREAMPlace - iteration  234, ( 234,  0,  0), Obj 2.224412E+07, NetCrossing 4.117E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.116413E-08, HPWL 2.255248E+07, Overflow 2.137492E-01, MaxDensity 1.093E+01, gamma 2.828410E+03, time 0.817ms
+[INFO   ] DREAMPlace - full step 2.537 ms
+[INFO   ] DREAMPlace - optimizer step 1.518 ms
+[INFO   ] DREAMPlace - iteration  235, ( 235,  0,  0), Obj 2.226448E+07, NetCrossing 4.329E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.549640E-08, HPWL 2.256712E+07, Overflow 2.122400E-01, MaxDensity 1.072E+01, gamma 2.796379E+03, time 0.833ms
+[INFO   ] DREAMPlace - full step 2.692 ms
+[INFO   ] DREAMPlace - optimizer step 1.491 ms
+[INFO   ] DREAMPlace - iteration  236, ( 236,  0,  0), Obj 2.228437E+07, NetCrossing 3.824E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.000667E-07, HPWL 2.258393E+07, Overflow 2.094525E-01, MaxDensity 1.049E+01, gamma 2.774868E+03, time 0.821ms
+[INFO   ] DREAMPlace - full step 2.678 ms
+[INFO   ] DREAMPlace - optimizer step 1.389 ms
+[INFO   ] DREAMPlace - iteration  237, ( 237,  0,  0), Obj 2.230448E+07, NetCrossing 4.286E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.048242E-07, HPWL 2.259992E+07, Overflow 2.087661E-01, MaxDensity 1.021E+01, gamma 2.735569E+03, time 0.845ms
+[INFO   ] DREAMPlace - full step 2.583 ms
+[INFO   ] DREAMPlace - optimizer step 1.367 ms
+[INFO   ] DREAMPlace - iteration  238, ( 238,  0,  0), Obj 2.232604E+07, NetCrossing 3.742E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.098203E-07, HPWL 2.261935E+07, Overflow 2.080166E-01, MaxDensity 9.913E+00, gamma 2.725979E+03, time 0.821ms
+[INFO   ] DREAMPlace - full step 2.535 ms
+[INFO   ] DREAMPlace - optimizer step 1.378 ms
+[INFO   ] DREAMPlace - iteration  239, ( 239,  0,  0), Obj 2.234581E+07, NetCrossing 3.247E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.149994E-07, HPWL 2.263701E+07, Overflow 2.072661E-01, MaxDensity 9.594E+00, gamma 2.715544E+03, time 0.811ms
+[INFO   ] DREAMPlace - full step 2.535 ms
+[INFO   ] DREAMPlace - optimizer step 1.418 ms
+[INFO   ] DREAMPlace - iteration  240, ( 240,  0,  0), Obj 2.236532E+07, NetCrossing 3.987E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.204525E-07, HPWL 2.265716E+07, Overflow 2.071993E-01, MaxDensity 9.183E+00, gamma 2.705136E+03, time 0.836ms
+[INFO   ] DREAMPlace - full step 2.609 ms
+[INFO   ] DREAMPlace - optimizer step 1.493 ms
+[INFO   ] DREAMPlace - iteration  241, ( 241,  0,  0), Obj 2.238530E+07, NetCrossing 3.758E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.261204E-07, HPWL 2.267616E+07, Overflow 2.073528E-01, MaxDensity 9.333E+00, gamma 2.704211E+03, time 0.846ms
+[INFO   ] DREAMPlace - full step 2.689 ms
+[INFO   ] DREAMPlace - optimizer step 1.471 ms
+[INFO   ] DREAMPlace - iteration  242, ( 242,  0,  0), Obj 2.240474E+07, NetCrossing 3.614E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.320761E-07, HPWL 2.269781E+07, Overflow 2.045550E-01, MaxDensity 9.535E+00, gamma 2.706337E+03, time 0.857ms
+[INFO   ] DREAMPlace - full step 2.694 ms
+[INFO   ] DREAMPlace - optimizer step 1.497 ms
+[INFO   ] DREAMPlace - iteration  243, ( 243,  0,  0), Obj 2.242416E+07, NetCrossing 3.904E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.382620E-07, HPWL 2.271797E+07, Overflow 2.016831E-01, MaxDensity 9.703E+00, gamma 2.667868E+03, time 0.833ms
+[INFO   ] DREAMPlace - full step 2.689 ms
+[INFO   ] DREAMPlace - optimizer step 1.511 ms
+[INFO   ] DREAMPlace - iteration  244, ( 244,  0,  0), Obj 2.244615E+07, NetCrossing 4.223E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.447677E-07, HPWL 2.274075E+07, Overflow 2.023224E-01, MaxDensity 9.883E+00, gamma 2.628952E+03, time 0.818ms
+[INFO   ] DREAMPlace - full step 2.671 ms
+[INFO   ] DREAMPlace - optimizer step 1.440 ms
+[INFO   ] DREAMPlace - iteration  245, ( 245,  0,  0), Obj 2.246761E+07, NetCrossing 3.204E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.515241E-07, HPWL 2.275859E+07, Overflow 1.974075E-01, MaxDensity 9.981E+00, gamma 2.637565E+03, time 0.835ms
+[INFO   ] DREAMPlace - full step 2.625 ms
+[INFO   ] DREAMPlace - optimizer step 1.387 ms
+[INFO   ] DREAMPlace - iteration  246, ( 246,  0,  0), Obj 2.248460E+07, NetCrossing 3.702E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.587052E-07, HPWL 2.277954E+07, Overflow 1.969271E-01, MaxDensity 9.590E+00, gamma 2.572061E+03, time 0.820ms
+[INFO   ] DREAMPlace - full step 2.557 ms
+[INFO   ] DREAMPlace - optimizer step 1.367 ms
+[INFO   ] DREAMPlace - iteration  247, ( 247,  0,  0), Obj 2.250677E+07, NetCrossing 3.750E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.661545E-07, HPWL 2.279480E+07, Overflow 1.952629E-01, MaxDensity 9.219E+00, gamma 2.565746E+03, time 0.803ms
+[INFO   ] DREAMPlace - full step 2.512 ms
+[INFO   ] DREAMPlace - optimizer step 1.358 ms
+[INFO   ] DREAMPlace - iteration  248, ( 248,  0,  0), Obj 2.252506E+07, NetCrossing 3.891E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.740913E-07, HPWL 2.281537E+07, Overflow 1.920724E-01, MaxDensity 8.000E+00, gamma 2.543990E+03, time 0.807ms
+[INFO   ] DREAMPlace - full step 2.526 ms
+[INFO   ] DREAMPlace - optimizer step 1.426 ms
+[INFO   ] DREAMPlace - iteration  249, ( 249,  0,  0), Obj 2.254577E+07, NetCrossing 3.950E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.822726E-07, HPWL 2.283096E+07, Overflow 1.929694E-01, MaxDensity 6.703E+00, gamma 2.502795E+03, time 0.802ms
+[INFO   ] DREAMPlace - full step 2.568 ms
+[INFO   ] DREAMPlace - optimizer step 1.478 ms
+[INFO   ] DREAMPlace - iteration  250, ( 250,  0,  0), Obj 2.256956E+07, NetCrossing 3.926E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.909708E-07, HPWL 2.285574E+07, Overflow 1.843150E-01, MaxDensity 6.391E+00, gamma 2.514309E+03, time 0.854ms
+[INFO   ] DREAMPlace - full step 2.705 ms
+[INFO   ] DREAMPlace - optimizer step 1.469 ms
+[INFO   ] DREAMPlace - iteration  251, ( 251,  0,  0), Obj 2.259047E+07, NetCrossing 4.115E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.998276E-07, HPWL 2.287429E+07, Overflow 1.819086E-01, MaxDensity 6.300E+00, gamma 2.405396E+03, time 0.834ms
+[INFO   ] DREAMPlace - full step 2.672 ms
+[INFO   ] DREAMPlace - optimizer step 2.798 ms
+[INFO   ] DREAMPlace - iteration  252, ( 252,  0,  0), Obj 2.262554E+07, NetCrossing 4.012E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.092772E-07, HPWL 2.290624E+07, Overflow 1.742073E-01, MaxDensity 6.325E+00, gamma 2.375960E+03, time 0.848ms
+[INFO   ] DREAMPlace - full step 4.007 ms
+[INFO   ] DREAMPlace - optimizer step 1.355 ms
+[INFO   ] DREAMPlace - iteration  253, ( 253,  0,  0), Obj 2.265350E+07, NetCrossing 3.752E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.187645E-07, HPWL 2.292771E+07, Overflow 1.677260E-01, MaxDensity 6.330E+00, gamma 2.284152E+03, time 0.840ms
+[INFO   ] DREAMPlace - full step 2.540 ms
+[INFO   ] DREAMPlace - optimizer step 1.434 ms
+[INFO   ] DREAMPlace - iteration  254, ( 254,  0,  0), Obj 2.268869E+07, NetCrossing 3.651E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.290163E-07, HPWL 2.295725E+07, Overflow 1.596779E-01, MaxDensity 6.305E+00, gamma 2.209643E+03, time 0.813ms
+[INFO   ] DREAMPlace - full step 2.639 ms
+[INFO   ] DREAMPlace - optimizer step 1.398 ms
+[INFO   ] DREAMPlace - iteration  255, ( 255,  0,  0), Obj 2.272008E+07, NetCrossing 4.179E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.394791E-07, HPWL 2.297884E+07, Overflow 1.573020E-01, MaxDensity 6.300E+00, gamma 2.120497E+03, time 0.808ms
+[INFO   ] DREAMPlace - full step 2.548 ms
+[INFO   ] DREAMPlace - optimizer step 1.351 ms
+[INFO   ] DREAMPlace - iteration  256, ( 256,  0,  0), Obj 2.275268E+07, NetCrossing 3.871E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.506972E-07, HPWL 2.300374E+07, Overflow 1.546474E-01, MaxDensity 6.300E+00, gamma 2.094873E+03, time 0.813ms
+[INFO   ] DREAMPlace - full step 2.508 ms
+[INFO   ] DREAMPlace - optimizer step 1.341 ms
+[INFO   ] DREAMPlace - iteration  257, ( 257,  0,  0), Obj 2.277641E+07, NetCrossing 3.724E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.623200E-07, HPWL 2.301988E+07, Overflow 1.550902E-01, MaxDensity 6.300E+00, gamma 2.066611E+03, time 0.817ms
+[INFO   ] DREAMPlace - full step 2.475 ms
+[INFO   ] DREAMPlace - optimizer step 1.452 ms
+[INFO   ] DREAMPlace - iteration  258, ( 258,  0,  0), Obj 2.280186E+07, NetCrossing 3.576E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.748171E-07, HPWL 2.304275E+07, Overflow 1.531134E-01, MaxDensity 6.300E+00, gamma 2.071298E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.630 ms
+[INFO   ] DREAMPlace - optimizer step 1.458 ms
+[INFO   ] DREAMPlace - iteration  259, ( 259,  0,  0), Obj 2.282427E+07, NetCrossing 3.894E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.876394E-07, HPWL 2.306104E+07, Overflow 1.550448E-01, MaxDensity 6.300E+00, gamma 2.050453E+03, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.646 ms
+[INFO   ] DREAMPlace - optimizer step 1.455 ms
+[INFO   ] DREAMPlace - iteration  260, ( 260,  0,  0), Obj 2.285124E+07, NetCrossing 3.714E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.012523E-07, HPWL 2.308706E+07, Overflow 1.524596E-01, MaxDensity 6.300E+00, gamma 2.070818E+03, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.716 ms
+[INFO   ] DREAMPlace - optimizer step 1.456 ms
+[INFO   ] DREAMPlace - iteration  261, ( 261,  0,  0), Obj 2.287524E+07, NetCrossing 3.646E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.151693E-07, HPWL 2.310857E+07, Overflow 1.524842E-01, MaxDensity 6.300E+00, gamma 2.043605E+03, time 0.867ms
+[INFO   ] DREAMPlace - full step 2.654 ms
+[INFO   ] DREAMPlace - optimizer step 1.445 ms
+[INFO   ] DREAMPlace - iteration  262, ( 262,  0,  0), Obj 2.290661E+07, NetCrossing 3.638E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.299370E-07, HPWL 2.313983E+07, Overflow 1.460516E-01, MaxDensity 6.300E+00, gamma 2.043862E+03, time 0.866ms
+[INFO   ] DREAMPlace - full step 2.655 ms
+[INFO   ] DREAMPlace - optimizer step 1.396 ms
+[INFO   ] DREAMPlace - iteration  263, ( 263,  0,  0), Obj 2.293667E+07, NetCrossing 3.878E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.449276E-07, HPWL 2.316727E+07, Overflow 1.440675E-01, MaxDensity 6.300E+00, gamma 1.977684E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.552 ms
+[INFO   ] DREAMPlace - optimizer step 1.375 ms
+[INFO   ] DREAMPlace - iteration  264, ( 264,  0,  0), Obj 2.297533E+07, NetCrossing 3.442E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.607913E-07, HPWL 2.320316E+07, Overflow 1.375865E-01, MaxDensity 6.300E+00, gamma 1.957707E+03, time 0.796ms
+[INFO   ] DREAMPlace - full step 2.512 ms
+[INFO   ] DREAMPlace - optimizer step 1.376 ms
+[INFO   ] DREAMPlace - iteration  265, ( 265,  0,  0), Obj 2.300715E+07, NetCrossing 3.810E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.769403E-07, HPWL 2.323102E+07, Overflow 1.393347E-01, MaxDensity 6.300E+00, gamma 1.893850E+03, time 0.809ms
+[INFO   ] DREAMPlace - full step 2.523 ms
+[INFO   ] DREAMPlace - optimizer step 1.468 ms
+[INFO   ] DREAMPlace - iteration  266, ( 266,  0,  0), Obj 2.304275E+07, NetCrossing 3.923E+01, NetCrossingWeight 0.000000E+00, DensityWeight 3.942532E-07, HPWL 2.326221E+07, Overflow 1.369036E-01, MaxDensity 6.300E+00, gamma 1.910867E+03, time 0.818ms
+[INFO   ] DREAMPlace - full step 2.639 ms
+[INFO   ] DREAMPlace - optimizer step 1.484 ms
+[INFO   ] DREAMPlace - iteration  267, ( 267,  0,  0), Obj 2.306931E+07, NetCrossing 3.805E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.121696E-07, HPWL 2.328653E+07, Overflow 1.335598E-01, MaxDensity 6.300E+00, gamma 1.887244E+03, time 0.854ms
+[INFO   ] DREAMPlace - full step 2.698 ms
+[INFO   ] DREAMPlace - optimizer step 1.477 ms
+[INFO   ] DREAMPlace - iteration  268, ( 268,  0,  0), Obj 2.310485E+07, NetCrossing 3.830E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.313136E-07, HPWL 2.332290E+07, Overflow 1.301639E-01, MaxDensity 6.300E+00, gamma 1.855228E+03, time 0.855ms
+[INFO   ] DREAMPlace - full step 2.694 ms
+[INFO   ] DREAMPlace - optimizer step 1.562 ms
+[INFO   ] DREAMPlace - iteration  269, ( 269,  0,  0), Obj 2.314179E+07, NetCrossing 4.211E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.505887E-07, HPWL 2.335470E+07, Overflow 1.313873E-01, MaxDensity 6.300E+00, gamma 1.823270E+03, time 0.851ms
+[INFO   ] DREAMPlace - full step 2.879 ms
+[INFO   ] DREAMPlace - optimizer step 1.456 ms
+[INFO   ] DREAMPlace - iteration  270, ( 270,  0,  0), Obj 2.317878E+07, NetCrossing 3.795E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.710254E-07, HPWL 2.338947E+07, Overflow 1.263057E-01, MaxDensity 6.300E+00, gamma 1.834719E+03, time 0.870ms
+[INFO   ] DREAMPlace - full step 2.719 ms
+[INFO   ] DREAMPlace - optimizer step 1.465 ms
+[INFO   ] DREAMPlace - iteration  271, ( 271,  0,  0), Obj 2.320866E+07, NetCrossing 3.803E+01, NetCrossingWeight 0.000000E+00, DensityWeight 4.921854E-07, HPWL 2.341637E+07, Overflow 1.245446E-01, MaxDensity 6.300E+00, gamma 1.787628E+03, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.687 ms
+[INFO   ] DREAMPlace - optimizer step 1.486 ms
+[INFO   ] DREAMPlace - iteration  272, ( 272,  0,  0), Obj 2.325149E+07, NetCrossing 4.146E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.148603E-07, HPWL 2.345849E+07, Overflow 1.246749E-01, MaxDensity 6.203E+00, gamma 1.771591E+03, time 0.867ms
+[INFO   ] DREAMPlace - full step 2.691 ms
+[INFO   ] DREAMPlace - optimizer step 1.399 ms
+[INFO   ] DREAMPlace - iteration  273, ( 273,  0,  0), Obj 2.329627E+07, NetCrossing 3.740E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.374386E-07, HPWL 2.349752E+07, Overflow 1.229041E-01, MaxDensity 4.818E+00, gamma 1.772773E+03, time 0.813ms
+[INFO   ] DREAMPlace - full step 2.555 ms
+[INFO   ] DREAMPlace - optimizer step 1.369 ms
+[INFO   ] DREAMPlace - iteration  274, ( 274,  0,  0), Obj 2.333647E+07, NetCrossing 3.479E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.612484E-07, HPWL 2.353880E+07, Overflow 1.221110E-01, MaxDensity 5.097E+00, gamma 1.756782E+03, time 0.814ms
+[INFO   ] DREAMPlace - full step 2.523 ms
+[INFO   ] DREAMPlace - optimizer step 1.424 ms
+[INFO   ] DREAMPlace - iteration  275, ( 275,  0,  0), Obj 2.337114E+07, NetCrossing 3.780E+01, NetCrossingWeight 0.000000E+00, DensityWeight 5.859297E-07, HPWL 2.356623E+07, Overflow 1.217429E-01, MaxDensity 5.348E+00, gamma 1.749668E+03, time 0.813ms
+[INFO   ] DREAMPlace - full step 2.599 ms
+[INFO   ] DREAMPlace - optimizer step 1.455 ms
+[INFO   ] DREAMPlace - iteration  276, ( 276,  0,  0), Obj 2.340616E+07, NetCrossing 3.499E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.128780E-07, HPWL 2.360180E+07, Overflow 1.182578E-01, MaxDensity 5.645E+00, gamma 1.746376E+03, time 0.829ms
+[INFO   ] DREAMPlace - full step 2.663 ms
+[INFO   ] DREAMPlace - optimizer step 1.461 ms
+[INFO   ] DREAMPlace - iteration  277, ( 277,  0,  0), Obj 2.343701E+07, NetCrossing 3.634E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.403392E-07, HPWL 2.362943E+07, Overflow 1.174801E-01, MaxDensity 6.155E+00, gamma 1.715509E+03, time 0.828ms
+[INFO   ] DREAMPlace - full step 2.652 ms
+[INFO   ] DREAMPlace - optimizer step 1.460 ms
+[INFO   ] DREAMPlace - iteration  278, ( 278,  0,  0), Obj 2.346881E+07, NetCrossing 3.671E+01, NetCrossingWeight 0.000000E+00, DensityWeight 6.697713E-07, HPWL 2.366074E+07, Overflow 1.186270E-01, MaxDensity 6.300E+00, gamma 1.708695E+03, time 0.840ms
+[INFO   ] DREAMPlace - full step 2.643 ms
+[INFO   ] DREAMPlace - optimizer step 1.467 ms
+[INFO   ] DREAMPlace - iteration  279, ( 279,  0,  0), Obj 2.349116E+07, NetCrossing 3.953E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.001964E-07, HPWL 2.367975E+07, Overflow 1.160607E-01, MaxDensity 6.300E+00, gamma 1.718753E+03, time 0.827ms
+[INFO   ] DREAMPlace - full step 2.657 ms
+[INFO   ] DREAMPlace - optimizer step 1.445 ms
+[INFO   ] DREAMPlace - iteration  280, ( 280,  0,  0), Obj 2.351389E+07, NetCrossing 3.587E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.332611E-07, HPWL 2.370840E+07, Overflow 1.124768E-01, MaxDensity 6.300E+00, gamma 1.696331E+03, time 0.843ms
+[INFO   ] DREAMPlace - full step 2.648 ms
+[INFO   ] DREAMPlace - optimizer step 1.456 ms
+[INFO   ] DREAMPlace - iteration  281, ( 281,  0,  0), Obj 2.353776E+07, NetCrossing 3.523E+01, NetCrossingWeight 0.000000E+00, DensityWeight 7.668547E-07, HPWL 2.373074E+07, Overflow 1.169824E-01, MaxDensity 6.234E+00, gamma 1.665506E+03, time 0.840ms
+[INFO   ] DREAMPlace - full step 2.640 ms
+[INFO   ] DREAMPlace - optimizer step 1.461 ms
+[INFO   ] DREAMPlace - iteration  282, ( 282,  0,  0), Obj 2.356459E+07, NetCrossing 3.158E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.026939E-07, HPWL 2.375718E+07, Overflow 1.166245E-01, MaxDensity 5.528E+00, gamma 1.704350E+03, time 0.841ms
+[INFO   ] DREAMPlace - full step 2.659 ms
+[INFO   ] DREAMPlace - optimizer step 1.627 ms
+[INFO   ] DREAMPlace - iteration  283, ( 283,  0,  0), Obj 2.357826E+07, NetCrossing 3.721E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.397276E-07, HPWL 2.377270E+07, Overflow 1.109910E-01, MaxDensity 5.600E+00, gamma 1.701231E+03, time 0.834ms
+[INFO   ] DREAMPlace - full step 2.837 ms
+[INFO   ] DREAMPlace - optimizer step 1.436 ms
+[INFO   ] DREAMPlace - iteration  284, ( 284,  0,  0), Obj 2.360381E+07, NetCrossing 3.376E+01, NetCrossingWeight 0.000000E+00, DensityWeight 8.798083E-07, HPWL 2.379910E+07, Overflow 1.087101E-01, MaxDensity 4.563E+00, gamma 1.652892E+03, time 0.805ms
+[INFO   ] DREAMPlace - full step 2.587 ms
+[INFO   ] DREAMPlace - optimizer step 1.408 ms
+[INFO   ] DREAMPlace - iteration  285, ( 285,  0,  0), Obj 2.363478E+07, NetCrossing 3.860E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.204052E-07, HPWL 2.382302E+07, Overflow 1.044502E-01, MaxDensity 5.052E+00, gamma 1.633713E+03, time 0.810ms
+[INFO   ] DREAMPlace - full step 2.553 ms
+[INFO   ] DREAMPlace - optimizer step 1.412 ms
+[INFO   ] DREAMPlace - iteration  286, ( 286,  0,  0), Obj 2.366466E+07, NetCrossing 3.336E+01, NetCrossingWeight 0.000000E+00, DensityWeight 9.632084E-07, HPWL 2.385073E+07, Overflow 1.037920E-01, MaxDensity 5.618E+00, gamma 1.598488E+03, time 0.818ms
+[INFO   ] DREAMPlace - full step 2.567 ms
+[INFO   ] DREAMPlace - optimizer step 1.488 ms
+[INFO   ] DREAMPlace - iteration  287, ( 287,  0,  0), Obj 2.369299E+07, NetCrossing 3.265E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.007470E-06, HPWL 2.387304E+07, Overflow 1.006657E-01, MaxDensity 6.224E+00, gamma 1.593113E+03, time 0.805ms
+[INFO   ] DREAMPlace - full step 2.630 ms
+[INFO   ] DREAMPlace - optimizer step 1.432 ms
+[INFO   ] DREAMPlace - iteration  288, ( 288,  0,  0), Obj 2.372387E+07, NetCrossing 3.920E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.054559E-06, HPWL 2.390187E+07, Overflow 9.865824E-02, MaxDensity 6.300E+00, gamma 1.567831E+03, time 0.803ms
+[INFO   ] DREAMPlace - full step 2.587 ms
+[INFO   ] DREAMPlace - optimizer step 1.497 ms
+[INFO   ] DREAMPlace - iteration  289, ( 289,  0,  0), Obj 2.375719E+07, NetCrossing 3.657E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.102846E-06, HPWL 2.393095E+07, Overflow 9.788917E-02, MaxDensity 6.300E+00, gamma 1.551809E+03, time 0.793ms
+[INFO   ] DREAMPlace - full step 2.678 ms
+[INFO   ] DREAMPlace - optimizer step 1.518 ms
+[INFO   ] DREAMPlace - iteration  290, ( 290,  0,  0), Obj 2.379572E+07, NetCrossing 3.823E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.153303E-06, HPWL 2.396799E+07, Overflow 9.930481E-02, MaxDensity 6.300E+00, gamma 1.545714E+03, time 0.815ms
+[INFO   ] DREAMPlace - full step 2.664 ms
+[INFO   ] DREAMPlace - optimizer step 1.429 ms
+[INFO   ] DREAMPlace - iteration  291, ( 291,  0,  0), Obj 2.382700E+07, NetCrossing 3.496E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.204731E-06, HPWL 2.399785E+07, Overflow 9.561611E-02, MaxDensity 5.892E+00, gamma 1.556952E+03, time 0.787ms
+[INFO   ] DREAMPlace - full step 2.555 ms
+[INFO   ] DREAMPlace - optimizer step 1.453 ms
+[INFO   ] DREAMPlace - iteration  292, ( 292,  0,  0), Obj 2.386441E+07, NetCrossing 3.495E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.259713E-06, HPWL 2.403778E+07, Overflow 9.005434E-02, MaxDensity 5.014E+00, gamma 1.527840E+03, time 0.803ms
+[INFO   ] DREAMPlace - full step 2.603 ms
+[INFO   ] DREAMPlace - optimizer step 1.422 ms
+[INFO   ] DREAMPlace - iteration  293, ( 293,  0,  0), Obj 2.390106E+07, NetCrossing 3.288E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.315356E-06, HPWL 2.407040E+07, Overflow 8.484185E-02, MaxDensity 4.558E+00, gamma 1.484973E+03, time 0.814ms
+[INFO   ] DREAMPlace - full step 2.578 ms
+[INFO   ] DREAMPlace - optimizer step 1.410 ms
+[INFO   ] DREAMPlace - iteration  294, ( 294,  0,  0), Obj 2.393605E+07, NetCrossing 3.086E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.374858E-06, HPWL 2.410256E+07, Overflow 8.457366E-02, MaxDensity 5.020E+00, gamma 1.445890E+03, time 0.804ms
+[INFO   ] DREAMPlace - full step 2.560 ms
+[INFO   ] DREAMPlace - optimizer step 1.457 ms
+[INFO   ] DREAMPlace - iteration  295, ( 295,  0,  0), Obj 2.395004E+07, NetCrossing 3.379E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.437145E-06, HPWL 2.411055E+07, Overflow 8.313964E-02, MaxDensity 5.352E+00, gamma 1.443907E+03, time 0.792ms
+[INFO   ] DREAMPlace - full step 2.619 ms
+[INFO   ] DREAMPlace - optimizer step 2.728 ms
+[INFO   ] DREAMPlace - iteration  296, ( 296,  0,  0), Obj 2.397260E+07, NetCrossing 3.436E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.507322E-06, HPWL 2.413699E+07, Overflow 8.156095E-02, MaxDensity 5.774E+00, gamma 1.433351E+03, time 0.827ms
+[INFO   ] DREAMPlace - full step 3.901 ms
+[INFO   ] DREAMPlace - optimizer step 1.440 ms
+[INFO   ] DREAMPlace - iteration  297, ( 297,  0,  0), Obj 2.399092E+07, NetCrossing 3.633E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.576865E-06, HPWL 2.415292E+07, Overflow 8.270378E-02, MaxDensity 6.300E+00, gamma 1.421819E+03, time 0.844ms
+[INFO   ] DREAMPlace - full step 2.606 ms
+[INFO   ] DREAMPlace - optimizer step 1.395 ms
+[INFO   ] DREAMPlace - iteration  298, ( 298,  0,  0), Obj 2.401305E+07, NetCrossing 3.536E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.652035E-06, HPWL 2.417536E+07, Overflow 8.068834E-02, MaxDensity 6.300E+00, gamma 1.430158E+03, time 0.790ms
+[INFO   ] DREAMPlace - full step 2.527 ms
+[INFO   ] DREAMPlace - optimizer step 1.575 ms
+[INFO   ] DREAMPlace - iteration  299, ( 299,  0,  0), Obj 2.403409E+07, NetCrossing 3.041E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.729219E-06, HPWL 2.419576E+07, Overflow 8.030359E-02, MaxDensity 5.853E+00, gamma 1.415485E+03, time 0.824ms
+[INFO   ] DREAMPlace - full step 2.745 ms
+[INFO   ] DREAMPlace - plotting to bms_project/power_circuit/results/circuit/plot/iter0300.png takes 0.028 seconds
+[INFO   ] DREAMPlace - optimizer step 2.068 ms
+[INFO   ] DREAMPlace - iteration  300, ( 300,  0,  0), Obj 2.406261E+07, NetCrossing 3.811E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.810525E-06, HPWL 2.422233E+07, Overflow 7.842988E-02, MaxDensity 5.600E+00, gamma 1.412701E+03, time 0.801ms
+[INFO   ] DREAMPlace - full step 31.387 ms
+[INFO   ] DREAMPlace - optimizer step 1.436 ms
+[INFO   ] DREAMPlace - iteration  301, ( 301,  0,  0), Obj 2.409134E+07, NetCrossing 3.507E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.894021E-06, HPWL 2.424836E+07, Overflow 7.754559E-02, MaxDensity 6.300E+00, gamma 1.399221E+03, time 0.834ms
+[INFO   ] DREAMPlace - full step 2.631 ms
+[INFO   ] DREAMPlace - optimizer step 1.411 ms
+[INFO   ] DREAMPlace - iteration  302, ( 302,  0,  0), Obj 2.412327E+07, NetCrossing 3.855E+01, NetCrossingWeight 0.000000E+00, DensityWeight 1.981521E-06, HPWL 2.427808E+07, Overflow 7.830813E-02, MaxDensity 6.281E+00, gamma 1.392904E+03, time 0.835ms
+[INFO   ] DREAMPlace - full step 2.573 ms
+[INFO   ] DREAMPlace - optimizer step 1.401 ms
+[INFO   ] DREAMPlace - iteration  303, ( 303,  0,  0), Obj 2.414910E+07, NetCrossing 3.081E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.071992E-06, HPWL 2.430238E+07, Overflow 7.471091E-02, MaxDensity 5.600E+00, gamma 1.398350E+03, time 0.824ms
+[INFO   ] DREAMPlace - full step 2.567 ms
+[INFO   ] DREAMPlace - optimizer step 1.491 ms
+[INFO   ] DREAMPlace - iteration  304, ( 304,  0,  0), Obj 2.417437E+07, NetCrossing 3.324E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.168235E-06, HPWL 2.432663E+07, Overflow 7.436121E-02, MaxDensity 6.300E+00, gamma 1.372847E+03, time 0.822ms
+[INFO   ] DREAMPlace - full step 2.663 ms
+[INFO   ] DREAMPlace - optimizer step 1.477 ms
+[INFO   ] DREAMPlace - iteration  305, ( 305,  0,  0), Obj 2.419991E+07, NetCrossing 3.755E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.268964E-06, HPWL 2.434574E+07, Overflow 7.606184E-02, MaxDensity 6.163E+00, gamma 1.370392E+03, time 0.822ms
+[INFO   ] DREAMPlace - full step 2.650 ms
+[INFO   ] DREAMPlace - optimizer step 1.517 ms
+[INFO   ] DREAMPlace - iteration  306, ( 306,  0,  0), Obj 2.422564E+07, NetCrossing 3.810E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.376076E-06, HPWL 2.437030E+07, Overflow 7.454183E-02, MaxDensity 4.809E+00, gamma 1.382369E+03, time 0.851ms
+[INFO   ] DREAMPlace - full step 2.729 ms
+[INFO   ] DREAMPlace - optimizer step 1.427 ms
+[INFO   ] DREAMPlace - iteration  307, ( 307,  0,  0), Obj 2.425765E+07, NetCrossing 3.482E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.486353E-06, HPWL 2.440316E+07, Overflow 7.312614E-02, MaxDensity 5.759E+00, gamma 1.371659E+03, time 0.842ms
+[INFO   ] DREAMPlace - full step 2.626 ms
+[INFO   ] DREAMPlace - optimizer step 1.429 ms
+[INFO   ] DREAMPlace - iteration  308, ( 308,  0,  0), Obj 2.429910E+07, NetCrossing 3.473E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.598739E-06, HPWL 2.444359E+07, Overflow 7.127626E-02, MaxDensity 6.300E+00, gamma 1.361759E+03, time 0.831ms
+[INFO   ] DREAMPlace - full step 2.612 ms
+[INFO   ] DREAMPlace - optimizer step 1.412 ms
+[INFO   ] DREAMPlace - iteration  309, ( 309,  0,  0), Obj 2.434483E+07, NetCrossing 3.347E+01, NetCrossingWeight 0.000000E+00, DensityWeight 2.713340E-06, HPWL 2.448929E+07, Overflow 6.918945E-02, MaxDensity 6.300E+00, gamma 1.348930E+03, time 0.826ms
+[INFO   ] DREAMPlace - full step 2.593 ms
+[INFO   ] DREAMPlace - Lgamma stopping criteria: 309 > 100 and (( 0.0691895 < 0.1 and 2.44893e+07 > 2.44436e+07 ) or 6.3 < 1.0)
+[INFO   ] DREAMPlace - optimizer nesterov takes 1.124 seconds
+[INFO   ] DREAMPlace - Best theta: tensor([0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+        0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+        0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+        0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+        0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+        0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+        0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+        0., 0., 0., 0., 0., 0., 0., 0., 0., 0.], device='cuda:0')
+[INFO   ] DREAMPlace - plotting to bms_project/power_circuit/results/circuit/plot/iter9999.png takes 0.029 seconds
+[INFO   ] DREAMPlace - plotting to bms_project/power_circuit/results/circuit/plot/iter0310.png takes 0.028 seconds
+[INFO   ] DREAMPlace - Start legalization
+[INFO   ] DREAMPlace - legalization takes 0.016 seconds
+[INFO   ] DREAMPlace - iteration  310, HPWL 2.453996E+07, time 0.313ms
+[INFO   ] DREAMPlace - plotting to bms_project/power_circuit/results/circuit/plot/iter0311.png takes 0.031 seconds
+[INFO   ] DREAMPlace - plotting to bms_project/power_circuit/results/circuit/plot/iter0311.png takes 0.028 seconds
+[INFO   ] DREAMPlace - rsmt computation takes 0.037 seconds
+[INFO   ] DREAMPlace - flute rsmt 2.453996E+07
+[INFO   ] DREAMPlace - unweighted hpwl 2.453996E+07
+[INFO   ] DREAMPlace - non-linear placement takes 4.98 seconds
+[INFO   ] DREAMPlace - writing to bms_project/power_circuit/results/circuit/circuit.gp.pl
+[INFO   ] DREAMPlace - writing to bms_project/power_circuit/results/circuit/circuit.gp.pl
+[INFO   ] DREAMPlace - write_pl takes 0.001 seconds
+[INFO   ] DREAMPlace - write SolutionFileFormat.BOOKSHELF takes 0.001 seconds
+[INFO   ] DREAMPlace - placement takes 5.370 seconds
+[INFO   ] DREAMPlace - Final PPA: {'rsmt': 24539958.0, 'hpwl': 24539958.0, 'congestion': inf, 'density': 0.7, 'net_crossing': inf, 'iteration': 310, 'objective': 24344832.0, 'overflow': 0.06918945163488388, 'max_density': 6.299999713897705}
