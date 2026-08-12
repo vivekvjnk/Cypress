@@ -439,18 +439,23 @@ if __name__ == "__main__":
         print("       python converter.py render <json> <out_png>")
         sys.exit(1)
 
-    cmd = sys.argv[1]
+    cmd = sys.argv[1].lstrip('-')
     conv = CircuitJSONConverter()
-    if cmd == "to_bookshelf_pcb":
+    if cmd in ["to_bookshelf_pcb", "to_bookshelf"]:
         name = sys.argv[4] if len(sys.argv) > 4 else "circuit"
         print("calling bookshelf converter...")
         conv.to_bookshelf_pcb(sys.argv[2], sys.argv[3], name)
     elif cmd == "to_bookshelf_schematic":
         name = sys.argv[4] if len(sys.argv) > 4 else "circuit"
         conv.to_bookshelf_schematic(sys.argv[2], sys.argv[3], name)
-    elif cmd == "from_bookshelf_pcb":
+    elif cmd in ["from_bookshelf_pcb", "from_bookshelf"]:
         conv.from_bookshelf_pcb(sys.argv[2], sys.argv[3], sys.argv[4])
     elif cmd == "from_bookshelf_schematic":
         conv.from_bookshelf_schematic(sys.argv[2], sys.argv[3], sys.argv[4])
     elif cmd == "render":
         conv.render_to_png(sys.argv[2], sys.argv[3])
+    else:
+        print(f"[E] Unrecognized command: '{sys.argv[1]}'")
+        print("Usage: python converter.py to_bookshelf_pcb <json> <out_dir> [name]")
+        print("       python converter.py from_bookshelf_pcb <orig_json> <pl_file> <out_json>")
+        sys.exit(1)

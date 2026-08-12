@@ -1,5 +1,5 @@
 FROM nvcr.io/nvidia/pytorch:21.10-py3
-MAINTAINER <haoxingr@nvidia.com>
+LABEL maintainer="haoxingr@nvidia.com"
 
 WORKDIR /Cypress
 
