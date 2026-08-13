@@ -1,6 +1,7 @@
+from __future__ import annotations
 import json
 import os
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Tuple
 import numpy as np
 
 class CircuitJSONMatrixConverter:
@@ -168,6 +169,57 @@ class CircuitJSONMatrixConverter:
         fixed_comps = [c for c in components if is_fixed(c)]
         sorted_components = movable_comps + fixed_comps
 
+        # De-overlap fixed components to prevent fixed area overlap in placement engine
+        if len(fixed_comps) > 1:
+            fixed_boxes = []
+            for c in fixed_comps:
+                meta = c.get("_courtyard_meta", {})
+                w = meta.get("w_cy") if "_courtyard_meta" in c else (c.get("width", 0) or c.get("size", {}).get("width", 0))
+                h = meta.get("h_cy") if "_courtyard_meta" in c else (c.get("height", 0) or c.get("size", {}).get("height", 0))
+                cx = meta.get("eff_center_x") if "_courtyard_meta" in c else c["center"]["x"]
+                cy = meta.get("eff_center_y") if "_courtyard_meta" in c else c["center"]["y"]
+                fixed_boxes.append({"comp": c, "cx": cx, "cy": cy, "w": w, "h": h})
+
+            changed = True
+            passes = 0
+            while changed and passes < 100:
+                changed = False
+                passes += 1
+                for i in range(len(fixed_boxes)):
+                    for j in range(len(fixed_boxes)):
+                        if i == j: continue
+                        b1, b2 = fixed_boxes[i], fixed_boxes[j]
+                        dx = abs(b1["cx"] - b2["cx"]) - (b1["w"] + b2["w"]) / 2.0
+                        dy = abs(b1["cy"] - b2["cy"]) - (b1["h"] + b2["h"]) / 2.0
+                        if dx < 0 and dy < 0:
+                            overlap_x, overlap_y = -dx, -dy
+                            if overlap_x <= overlap_y:
+                                shift = (overlap_x + 0.01) / 2.0
+                                if b1["cx"] <= b2["cx"]:
+                                    b1["cx"] -= shift
+                                    b2["cx"] += shift
+                                else:
+                                    b1["cx"] += shift
+                                    b2["cx"] -= shift
+                            else:
+                                shift = (overlap_y + 0.01) / 2.0
+                                if b1["cy"] <= b2["cy"]:
+                                    b1["cy"] -= shift
+                                    b2["cy"] += shift
+                                else:
+                                    b1["cy"] += shift
+                                    b2["cy"] -= shift
+                            changed = True
+
+            for fb in fixed_boxes:
+                c = fb["comp"]
+                if "_courtyard_meta" in c:
+                    c["_courtyard_meta"]["eff_center_x"] = fb["cx"]
+                    c["_courtyard_meta"]["eff_center_y"] = fb["cy"]
+                else:
+                    c["center"]["x"] = fb["cx"]
+                    c["center"]["y"] = fb["cy"]
+
         # Vectorized Component Transformation using Matrix Multiplication
         X_json = np.array([
             [
@@ -253,6 +305,7 @@ class CircuitJSONMatrixConverter:
         if not os.path.exists(pl_path):
             return new_positions
             
+        orient_to_rot = {"N": 0, "W": 90, "S": 180, "E": 270, "FN": 0, "FW": 90, "FS": 180, "FE": 270}
         with open(pl_path, 'r') as f:
             for line in f:
                 if line.startswith("UCLA") or line.startswith("#") or not line.strip():
@@ -263,7 +316,13 @@ class CircuitJSONMatrixConverter:
                     try:
                         x = float(parts[1])
                         y = float(parts[2])
-                        new_positions[node_id] = (x, y)
+                        rot = 0
+                        if len(parts) >= 5 and parts[3] == ":":
+                            orient_str = parts[4]
+                            rot = orient_to_rot.get(orient_str, 0)
+                        elif len(parts) >= 4 and parts[3] in orient_to_rot:
+                            rot = orient_to_rot.get(parts[3], 0)
+                        new_positions[node_id] = (x, y, rot)
                     except ValueError:
                         continue
         return new_positions
@@ -408,16 +467,29 @@ class CircuitJSONMatrixConverter:
         for c in updated_comps:
             cid = c.get("pcb_component_id") or c.get("schematic_component_id")
             pos = new_positions[cid]
+            rot = pos[2] if len(pos) >= 3 else (c.get("rotation", 0) or 0)
             if c.get("type") == "pcb_component":
                 sub_elems = sub_elems_by_comp.get(cid, [])
                 w_cy, h_cy, dx_c, dy_c = self._extract_component_courtyard_bbox(c, sub_elems)
-                cy_metas.append({"w_cy": w_cy, "h_cy": h_cy, "dx_c": dx_c, "dy_c": dy_c})
-                state_rows.append([pos[0], pos[1], w_cy * self.scale, h_cy * self.scale, 1.0])
+                cy_metas.append({"w_cy": w_cy, "h_cy": h_cy, "dx_c": dx_c, "dy_c": dy_c, "rot": rot})
+                if rot in [90, 270]:
+                    eff_w_bs = h_cy * self.scale
+                    eff_h_bs = w_cy * self.scale
+                else:
+                    eff_w_bs = w_cy * self.scale
+                    eff_h_bs = h_cy * self.scale
+                state_rows.append([pos[0], pos[1], eff_w_bs, eff_h_bs, 1.0])
             else:
                 w = c.get("width", 0) or c.get("size", {}).get("width", 0)
                 h = c.get("height", 0) or c.get("size", {}).get("height", 0)
-                cy_metas.append({"w_cy": w, "h_cy": h, "dx_c": 0.0, "dy_c": 0.0})
-                state_rows.append([pos[0], pos[1], w * self.scale, h * self.scale, 1.0])
+                cy_metas.append({"w_cy": w, "h_cy": h, "dx_c": 0.0, "dy_c": 0.0, "rot": rot})
+                if rot in [90, 270]:
+                    eff_w_bs = h * self.scale
+                    eff_h_bs = w * self.scale
+                else:
+                    eff_w_bs = w * self.scale
+                    eff_h_bs = h * self.scale
+                state_rows.append([pos[0], pos[1], eff_w_bs, eff_h_bs, 1.0])
 
         X_bs_new = np.array(state_rows)
 
@@ -428,7 +500,19 @@ class CircuitJSONMatrixConverter:
         shifts = {}
         for comp, meta, (new_eff_cx, new_eff_cy, _, _, _) in zip(updated_comps, cy_metas, X_json_new):
             comp_id = comp.get("pcb_component_id") or comp.get("schematic_component_id")
+            pos_info = new_positions[comp_id]
             
+            # Update rotation
+            if len(pos_info) >= 3:
+                comp["rotation"] = pos_info[2]
+            
+            # Update width/height to intrinsic dimensions used in Bookshelf
+            if "width" in comp: comp["width"] = meta["w_cy"]
+            if "height" in comp: comp["height"] = meta["h_cy"]
+            if "size" in comp and isinstance(comp["size"], dict):
+                if "width" in comp["size"]: comp["size"]["width"] = meta["w_cy"]
+                if "height" in comp["size"]: comp["size"]["height"] = meta["h_cy"]
+
             # Un-shift courtyard center offset to find new component nominal center
             rot = comp.get("rotation", 0) or 0
             rad = np.radians(rot)
@@ -548,10 +632,24 @@ class CircuitJSONMatrixConverter:
         ctx.stroke()
 
         for comp in components:
-            c_xl = comp["center"]["x"] - comp["width"] / 2
-            c_yl = comp["center"]["y"] - comp["height"] / 2
-            c_xh = comp["center"]["x"] + comp["width"] / 2
-            c_yh = comp["center"]["y"] + comp["height"] / 2
+            rot = comp.get("rotation", 0) or 0
+            meta = comp.get("_courtyard_meta", {})
+            if meta:
+                raw_w = meta.get("w_cy", comp.get("width", 0))
+                raw_h = meta.get("h_cy", comp.get("height", 0))
+            else:
+                raw_w = comp.get("width", 0) or comp.get("size", {}).get("width", 0)
+                raw_h = comp.get("height", 0) or comp.get("size", {}).get("height", 0)
+
+            if rot in [90, 270]:
+                eff_w, eff_h = raw_h, raw_w
+            else:
+                eff_w, eff_h = raw_w, raw_h
+
+            c_xl = comp["center"]["x"] - eff_w / 2.0
+            c_yl = comp["center"]["y"] - eff_h / 2.0
+            c_xh = comp["center"]["x"] + eff_w / 2.0
+            c_yh = comp["center"]["y"] + eff_h / 2.0
 
             px_xl = norm_x(c_xl)
             px_yh = norm_y(c_yh)
