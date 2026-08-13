@@ -24,7 +24,7 @@ When evaluating placement runs, monitor `DREAMPlace.log` telemetry to identify t
        ▼                       ▼                       ▼
 • γ ↑ (4.0 → 10.0)      • λ_D ↑ (1e-6 → 8e-5)   • enable_rotation: 1
 • lr ↓ (0.01 → 0.002)   • opt: nesterov         • net_crossing_flag: 1
-• net_crossing: 0       • enable_fillers: 0*    • γ ↓ in late stages
+• net_mult: 1.0*        • enable_fillers: 0*    • Early orient trigger
 ```
 
 *Note: For macro-only sparse PCB designs, set `enable_fillers: 0` to prevent dummy filler cell explosion.*
@@ -36,7 +36,7 @@ When evaluating placement runs, monitor `DREAMPlace.log` telemetry to identify t
   1. **Increase Base Wirelength Scale ($\gamma$)**: Raise base `"gamma"` from `4.0` to `10.0` or `20.0` in the JSON config. A larger $\gamma$ distributes boundary forces smoothly across neighboring pins.
   2. **Disable Net Crossing During Early Spreading**: Set `"net_crossing_flag": 0` during initial global placement stages to eliminate steep $O(N^2)$ Bézier segment penalties that inflate density weights.
   3. **Reduce Learning Rate**: Lower `"learning_rate"` in `global_place_stages` from `0.01` to `0.002` or `0.005`.
-  4. **Lower Initial Density Weight**: Set `"density_weight"` to `1e-5` to soften initial electrostatic repulsion forces.
+  4. **Maintain Static Penalty Weights**: For runs > 1,000 iterations, set `"macro_overlap_mult_weight": 1.0` to prevent exponential weight growth driving the loss to `Obj NAN`.
 
 ### Regime B: Component Overlap & Stalled Overflow
 * **Observable Symptoms**: Global placement terminates prematurely or stalls with high overflow ($\text{Overflow} > 0.1$), leaving cell clusters overlapping.
@@ -55,7 +55,8 @@ When evaluating placement runs, monitor `DREAMPlace.log` telemetry to identify t
   2. **Two-Phase Net Crossing Strategy**:
      * **Phase 1**: Run global placement with `"net_crossing_flag": 0` until overflow drops below `0.10`.
      * **Phase 2**: Enable `"net_crossing_flag": 1` for orientation refinement to avoid density weight explosion.
-  3. **Sharpen Boundary Forces in Late Stages**: Reduce `"gamma"` (e.g., $10.0 \to 4.0 \to 1.0$) in later placement stages to force LSE/WA wirelength closer to exact HPWL bounding boxes.
+  3. **Lower Orientation Trigger Threshold**: Trigger orientation updates earlier (e.g. `iteration >= 100`) for fast-converging sparse layouts to ensure optimized angles are captured before global placement completes.
+  4. **Sharpen Boundary Forces in Late Stages**: Reduce `"gamma"` (e.g., $10.0 \to 4.0 \to 1.0$) in later placement stages to force LSE/WA wirelength closer to exact HPWL bounding boxes.
 
 ### Regime D: Local Minima Trapping
 * **Observable Symptoms**: Optimization converges rapidly but yields high HPWL and poor layout symmetry.
@@ -63,6 +64,11 @@ When evaluating placement runs, monitor `DREAMPlace.log` telemetry to identify t
 * **Prescribed Adjustments**:
   1. **Enable Center Randomization & Noise**: Set `"random_center_init_flag": 1` and increase `"gp_noise_ratio"` from `0.025` to `0.05` in [`dreamplace/BasicPlace.py`](../../../dreamplace/BasicPlace.py) to inject symmetry-breaking perturbations ($\mathcal{N}(0, \sigma^2)$).
   2. **Multi-GPU Bayesian Exploration**: Run MOTPE hyperparameter search (`./tuner/run_tuner.sh`) across parallel GPUs.
+
+### 5. Advanced Solver Stability (Internal Optimization)
+For developers modifying the core Cypress/DREAMPlace engine:
+* **Rotation-Aware Footprints**: When `enable_rotation` is active, pairwise macro overlap operators must dynamically project bounding box dimensions using $W_{eff} = W|\cos\theta| + H|\sin\theta|$.
+* **Deterministic Angle Resolution**: Ensure `update_best_theta()` uses deterministic `torch.argmax(orient_logits)` for export rather than stochastic sampling to prevent sub-optimal orientation capture.
 
 ---
 
