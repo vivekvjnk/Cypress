@@ -1,0 +1,858 @@
+UCLA nets 1.0
+
+NumNets : 298
+NumPins : 555
+
+NetDegree : 2 N0
+	pcb_component_2 I : 753 0
+	pcb_component_0 I : 737 5979
+NetDegree : 2 N1
+	pcb_component_3 I : 824 0
+	pcb_component_0 I : -2262 -5420
+NetDegree : 2 N2
+	pcb_component_4 I : 753 0
+	pcb_component_5 I : -825 0
+NetDegree : 2 N3
+	pcb_component_5 I : 825 0
+	pcb_component_0 I : -1762 -5420
+NetDegree : 2 N4
+	pcb_component_0 I : -1762 -5420
+	pcb_component_6 I : -825 0
+NetDegree : 2 N5
+	pcb_component_0 I : 737 5979
+	pcb_component_6 I : 824 0
+NetDegree : 2 N6
+	pcb_component_7 I : 824 0
+	pcb_component_0 I : -1262 -5420
+NetDegree : 2 N7
+	pcb_component_8 I : 753 0
+	pcb_component_9 I : -824 0
+NetDegree : 2 N8
+	pcb_component_9 I : 824 0
+	pcb_component_0 I : -762 -5420
+NetDegree : 2 N9
+	pcb_component_0 I : -762 -5420
+	pcb_component_10 I : -824 0
+NetDegree : 2 N10
+	pcb_component_0 I : -1762 -5420
+	pcb_component_10 I : 825 0
+NetDegree : 2 N11
+	pcb_component_11 I : 824 0
+	pcb_component_0 I : -262 -5420
+NetDegree : 2 N12
+	pcb_component_12 I : 753 0
+	pcb_component_13 I : -825 0
+NetDegree : 2 N13
+	pcb_component_13 I : 824 0
+	pcb_component_0 I : 237 -5420
+NetDegree : 2 N14
+	pcb_component_0 I : 237 -5420
+	pcb_component_14 I : -825 0
+NetDegree : 2 N15
+	pcb_component_0 I : -762 -5420
+	pcb_component_14 I : 824 0
+NetDegree : 2 N16
+	pcb_component_15 I : 824 0
+	pcb_component_0 I : 737 -5420
+NetDegree : 2 N17
+	pcb_component_16 I : 753 0
+	pcb_component_17 I : -825 0
+NetDegree : 2 N18
+	pcb_component_17 I : 824 0
+	pcb_component_0 I : 1237 -5420
+NetDegree : 2 N19
+	pcb_component_0 I : 1237 -5420
+	pcb_component_18 I : -824 0
+NetDegree : 2 N20
+	pcb_component_0 I : 237 -5420
+	pcb_component_18 I : 825 0
+NetDegree : 2 N21
+	pcb_component_19 I : 824 0
+	pcb_component_0 I : 1737 -5420
+NetDegree : 2 N22
+	pcb_component_20 I : 753 0
+	pcb_component_21 I : -825 0
+NetDegree : 2 N23
+	pcb_component_21 I : 824 0
+	pcb_component_0 I : 2237 -5420
+NetDegree : 2 N24
+	pcb_component_0 I : 2237 -5420
+	pcb_component_22 I : -825 0
+NetDegree : 2 N25
+	pcb_component_0 I : 1237 -5420
+	pcb_component_22 I : 824 0
+NetDegree : 2 N26
+	pcb_component_23 I : 824 0
+	pcb_component_0 I : 2737 -5420
+NetDegree : 2 N27
+	pcb_component_24 I : 753 0
+	pcb_component_25 I : -825 0
+NetDegree : 2 N28
+	pcb_component_25 I : 824 0
+	pcb_component_0 I : 3237 -5420
+NetDegree : 2 N29
+	pcb_component_0 I : 3237 -5420
+	pcb_component_26 I : -824 0
+NetDegree : 2 N30
+	pcb_component_0 I : 2237 -5420
+	pcb_component_26 I : 825 0
+NetDegree : 2 N31
+	pcb_component_27 I : 824 0
+	pcb_component_0 I : 3737 -5420
+NetDegree : 2 N32
+	pcb_component_28 I : 753 0
+	pcb_component_29 I : -825 0
+NetDegree : 2 N33
+	pcb_component_29 I : 825 0
+	pcb_component_0 I : 5687 -3470
+NetDegree : 2 N34
+	pcb_component_0 I : 5687 -3470
+	pcb_component_30 I : -825 0
+NetDegree : 2 N35
+	pcb_component_0 I : 3237 -5420
+	pcb_component_30 I : 824 0
+NetDegree : 2 N36
+	pcb_component_31 I : 824 0
+	pcb_component_0 I : 5687 -2970
+NetDegree : 2 N37
+	pcb_component_32 I : 753 0
+	pcb_component_33 I : -825 0
+NetDegree : 2 N38
+	pcb_component_33 I : 825 0
+	pcb_component_0 I : 5687 -2470
+NetDegree : 2 N39
+	pcb_component_0 I : 5687 -2470
+	pcb_component_34 I : -824 0
+NetDegree : 2 N40
+	pcb_component_0 I : 5687 -3470
+	pcb_component_34 I : 825 0
+NetDegree : 2 N41
+	pcb_component_35 I : 824 0
+	pcb_component_0 I : 5687 -1970
+NetDegree : 2 N42
+	pcb_component_36 I : 753 0
+	pcb_component_37 I : -825 0
+NetDegree : 2 N43
+	pcb_component_37 I : 825 0
+	pcb_component_0 I : 5687 -1470
+NetDegree : 2 N44
+	pcb_component_0 I : 5687 -1470
+	pcb_component_38 I : -825 0
+NetDegree : 2 N45
+	pcb_component_0 I : 5687 -2470
+	pcb_component_38 I : 824 0
+NetDegree : 2 N46
+	pcb_component_39 I : 824 0
+	pcb_component_0 I : 5687 -970
+NetDegree : 2 N47
+	pcb_component_40 I : 753 0
+	pcb_component_41 I : -825 0
+NetDegree : 2 N48
+	pcb_component_41 I : 825 0
+	pcb_component_0 I : 5687 -470
+NetDegree : 2 N49
+	pcb_component_0 I : 5687 -470
+	pcb_component_42 I : -824 0
+NetDegree : 2 N50
+	pcb_component_0 I : 5687 -1470
+	pcb_component_42 I : 825 0
+NetDegree : 2 N51
+	pcb_component_43 I : 824 0
+	pcb_component_0 I : 5687 29
+NetDegree : 2 N52
+	pcb_component_44 I : 753 0
+	pcb_component_45 I : -825 0
+NetDegree : 2 N53
+	pcb_component_45 I : 825 0
+	pcb_component_0 I : 5687 529
+NetDegree : 2 N54
+	pcb_component_0 I : 5687 529
+	pcb_component_46 I : -825 0
+NetDegree : 2 N55
+	pcb_component_0 I : 5687 -470
+	pcb_component_46 I : 824 0
+NetDegree : 2 N56
+	pcb_component_47 I : 824 0
+	pcb_component_0 I : 5687 1029
+NetDegree : 2 N57
+	pcb_component_48 I : 753 0
+	pcb_component_49 I : -824 0
+NetDegree : 2 N58
+	pcb_component_49 I : 825 0
+	pcb_component_0 I : 5687 1529
+NetDegree : 2 N59
+	pcb_component_0 I : 5687 1529
+	pcb_component_50 I : -824 0
+NetDegree : 2 N60
+	pcb_component_0 I : 5687 529
+	pcb_component_50 I : 825 0
+NetDegree : 2 N61
+	pcb_component_51 I : 824 0
+	pcb_component_0 I : 5687 2029
+NetDegree : 2 N62
+	pcb_component_52 I : 753 0
+	pcb_component_53 I : -824 0
+NetDegree : 2 N63
+	pcb_component_53 I : 825 0
+	pcb_component_0 I : 5687 2529
+NetDegree : 2 N64
+	pcb_component_0 I : 5687 2529
+	pcb_component_54 I : -825 0
+NetDegree : 2 N65
+	pcb_component_0 I : 5687 1529
+	pcb_component_54 I : 824 0
+NetDegree : 2 N66
+	pcb_component_55 I : 824 0
+	pcb_component_0 I : 5687 3029
+NetDegree : 2 N67
+	pcb_component_56 I : 753 0
+	pcb_component_57 I : -824 0
+NetDegree : 2 N68
+	pcb_component_57 I : 825 0
+	pcb_component_0 I : 5687 3529
+NetDegree : 2 N69
+	pcb_component_0 I : 5687 3529
+	pcb_component_58 I : -824 0
+NetDegree : 2 N70
+	pcb_component_0 I : 5687 2529
+	pcb_component_58 I : 825 0
+NetDegree : 2 N71
+	pcb_component_59 I : 824 0
+	pcb_component_0 I : 5687 4029
+NetDegree : 2 N72
+	pcb_component_60 I : 753 0
+	pcb_component_61 I : -824 0
+NetDegree : 2 N73
+	pcb_component_61 I : 825 0
+	pcb_component_0 I : 3737 5979
+NetDegree : 2 N74
+	pcb_component_0 I : 3737 5979
+	pcb_component_62 I : -825 0
+NetDegree : 2 N75
+	pcb_component_0 I : 5687 3529
+	pcb_component_62 I : 824 0
+NetDegree : 2 N76
+	pcb_component_63 I : 824 0
+	pcb_component_0 I : 3237 5979
+NetDegree : 2 N77
+	pcb_component_64 I : 753 0
+	pcb_component_65 I : -824 0
+NetDegree : 2 N78
+	pcb_component_65 I : 825 0
+	pcb_component_0 I : 2737 5979
+NetDegree : 2 N79
+	pcb_component_0 I : 2737 5979
+	pcb_component_66 I : -824 0
+NetDegree : 2 N80
+	pcb_component_0 I : 3737 5979
+	pcb_component_66 I : 825 0
+NetDegree : 2 N81
+	pcb_component_0 I : -3762 -5420
+	pcb_component_67 I : -824 0
+NetDegree : 2 N82
+	pcb_component_0 I : 737 5979
+	pcb_component_67 I : 824 0
+NetDegree : 2 N83
+	pcb_component_0 I : -3762 -5420
+	pcb_component_1 I : 2544 -144
+NetDegree : 2 N84
+	pcb_component_0 I : -3762 5979
+	pcb_component_1 I : -4405 2162
+NetDegree : 2 N85
+	pcb_component_1 I : -4405 -2417
+	pcb_component_0 I : -3262 5979
+NetDegree : 2 N86
+	pcb_component_0 I : -3262 5979
+	pcb_component_68 I : -824 0
+NetDegree : 2 N87
+	pcb_component_0 I : 737 5979
+	pcb_component_68 I : 824 0
+NetDegree : 2 N88
+	pcb_component_0 I : 1237 5979
+	pcb_component_69 I : -824 0
+NetDegree : 2 N89
+	pcb_component_0 I : 737 5979
+	pcb_component_69 I : 824 0
+NetDegree : 2 N90
+	pcb_component_0 I : -5712 4029
+	pcb_component_70 I : -824 0
+NetDegree : 2 N91
+	pcb_component_0 I : 737 5979
+	pcb_component_70 I : 824 0
+NetDegree : 2 N92
+	pcb_component_0 I : -2262 5979
+	pcb_component_71 I : -824 0
+NetDegree : 2 N93
+	pcb_component_0 I : 737 5979
+	pcb_component_71 I : 824 0
+NetDegree : 2 N94
+	pcb_component_0 I : 1737 5979
+	pcb_component_72 I : -824 0
+NetDegree : 2 N95
+	pcb_component_0 I : 2237 5979
+	pcb_component_72 I : 824 0
+NetDegree : 2 N96
+	pcb_component_0 I : 2237 5979
+	pcb_component_0 I : 737 5979
+NetDegree : 2 N97
+	pcb_component_0 I : -5712 -3470
+	pcb_component_73 I : -824 0
+NetDegree : 2 N98
+	pcb_component_0 I : -5712 -2970
+	pcb_component_73 I : 824 0
+NetDegree : 2 N99
+	pcb_component_0 I : -1762 5979
+	pcb_component_74 I : -824 0
+NetDegree : 2 N100
+	pcb_component_0 I : 737 5979
+	pcb_component_74 I : 824 0
+NetDegree : 2 N101
+	pcb_component_0 I : -1262 5979
+	pcb_component_75 I : -824 0
+NetDegree : 2 N102
+	pcb_component_0 I : -762 5979
+	pcb_component_76 I : -824 0
+NetDegree : 2 N103
+	pcb_component_0 I : 237 5979
+	pcb_component_77 I : -824 0
+NetDegree : 2 N104
+	pcb_component_0 I : -262 5979
+	pcb_component_78 I : -824 0
+NetDegree : 2 N105
+	pcb_component_0 I : 737 5979
+	pcb_component_0 I : -5712 3529
+NetDegree : 2 N106
+	pcb_component_0 I : -5712 3529
+	pcb_component_0 I : -2762 5979
+NetDegree : 2 N107
+	pcb_component_0 I : -2762 5979
+	pcb_component_0 I : -12 279
+NetDegree : 2 N108
+	pcb_component_0 I : -2262 5979
+	pcb_component_79 I : -824 0
+NetDegree : 2 N109
+	pcb_component_0 I : -5712 -2470
+	pcb_component_79 I : 824 0
+NetDegree : 2 N110
+	pcb_component_0 I : -5712 3029
+	pcb_component_80 I : -824 0
+NetDegree : 2 N111
+	pcb_component_0 I : -5712 -1970
+	pcb_component_80 I : 824 0
+NetDegree : 2 N112
+	pcb_component_0 I : -5712 3029
+	pcb_component_81 I : -824 0
+NetDegree : 2 N113
+	pcb_component_0 I : -5712 -1470
+	pcb_component_81 I : 824 0
+NetDegree : 2 N114
+	pcb_component_0 I : -5712 3029
+	pcb_component_82 I : -824 0
+NetDegree : 2 N115
+	pcb_component_0 I : -5712 -970
+	pcb_component_82 I : 824 0
+NetDegree : 2 N116
+	pcb_component_0 I : -5712 3029
+	pcb_component_83 I : -824 0
+NetDegree : 2 N117
+	pcb_component_0 I : -5712 -470
+	pcb_component_83 I : 824 0
+NetDegree : 2 N118
+	pcb_component_0 I : -5712 3029
+	pcb_component_84 I : -824 0
+NetDegree : 2 N119
+	pcb_component_0 I : -5712 29
+	pcb_component_84 I : 824 0
+NetDegree : 2 N120
+	pcb_component_0 I : -5712 3029
+	pcb_component_85 I : -824 0
+NetDegree : 2 N121
+	pcb_component_0 I : -5712 529
+	pcb_component_85 I : 824 0
+NetDegree : 2 N122
+	pcb_component_0 I : -5712 3029
+	pcb_component_86 I : -824 0
+NetDegree : 2 N123
+	pcb_component_0 I : -5712 1029
+	pcb_component_86 I : 824 0
+NetDegree : 2 N124
+	pcb_component_0 I : -5712 3029
+	pcb_component_87 I : -824 0
+NetDegree : 2 N125
+	pcb_component_0 I : -5712 1529
+	pcb_component_87 I : 824 0
+NetDegree : 2 N126
+	pcb_component_88 I : -1409 2780
+	pcb_component_91 I : -825 0
+NetDegree : 2 N127
+	pcb_component_88 I : -1409 2780
+	pcb_component_100 I : 510 0
+NetDegree : 2 N128
+	pcb_component_88 I : -759 -2780
+	pcb_component_93 I : -509 0
+NetDegree : 2 N129
+	pcb_component_93 I : -509 0
+	pcb_component_95 I : 510 0
+NetDegree : 2 N130
+	pcb_component_95 I : 510 0
+	pcb_component_96 I : 510 0
+NetDegree : 2 N131
+	pcb_component_96 I : 510 0
+	pcb_component_98 I : 510 0
+NetDegree : 2 N132
+	pcb_component_88 I : 2490 2780
+	pcb_component_91 I : 825 0
+NetDegree : 2 N133
+	pcb_component_91 I : 825 0
+	pcb_component_92 I : 824 0
+NetDegree : 2 N134
+	pcb_component_92 I : 824 0
+	pcb_component_93 I : 509 0
+NetDegree : 2 N135
+	pcb_component_93 I : 509 0
+	pcb_component_94 I : 509 0
+NetDegree : 2 N136
+	pcb_component_94 I : 509 0
+	pcb_component_97 I : 510 0
+NetDegree : 2 N137
+	pcb_component_88 I : -759 2780
+	pcb_component_92 I : -824 0
+NetDegree : 2 N138
+	pcb_component_88 I : -2059 -2780
+	pcb_component_94 I : -509 0
+NetDegree : 2 N139
+	pcb_component_88 I : 1191 -2780
+	pcb_component_97 I : -510 0
+NetDegree : 2 N140
+	pcb_component_88 I : 1840 -2780
+	pcb_component_95 I : -510 0
+NetDegree : 2 N141
+	pcb_component_88 I : -109 -2780
+	pcb_component_96 I : -510 0
+NetDegree : 2 N142
+	pcb_component_88 I : -109 2780
+	pcb_component_89 I : -2324 -5937
+NetDegree : 2 N143
+	pcb_component_89 I : -2324 5937
+	pcb_component_102 I : -509 0
+NetDegree : 2 N144
+	pcb_component_102 I : 509 0
+	pcb_component_106 I : -509 0
+NetDegree : 2 N145
+	pcb_component_88 I : 541 2780
+	pcb_component_89 I : 2755 -5937
+NetDegree : 2 N146
+	pcb_component_89 I : 2755 5937
+	pcb_component_103 I : -509 0
+NetDegree : 2 N147
+	pcb_component_103 I : 509 0
+	pcb_component_107 I : -509 0
+NetDegree : 2 N148
+	pcb_component_106 I : 509 0
+	pcb_component_107 I : 509 0
+NetDegree : 2 N149
+	pcb_component_88 I : 1840 2780
+	pcb_component_90 I : -2324 -5937
+NetDegree : 2 N150
+	pcb_component_90 I : -2324 5937
+	pcb_component_104 I : -509 0
+NetDegree : 2 N151
+	pcb_component_104 I : 509 0
+	pcb_component_108 I : -509 0
+NetDegree : 2 N152
+	pcb_component_88 I : 1191 2780
+	pcb_component_90 I : 2755 -5937
+NetDegree : 2 N153
+	pcb_component_90 I : 2755 5937
+	pcb_component_105 I : -509 0
+NetDegree : 2 N154
+	pcb_component_105 I : 509 0
+	pcb_component_109 I : -509 0
+NetDegree : 2 N155
+	pcb_component_108 I : 509 0
+	pcb_component_109 I : 509 0
+NetDegree : 2 N156
+	pcb_component_116 I : -1892 -5426
+	pcb_component_129 I : -824 0
+NetDegree : 2 N157
+	pcb_component_129 I : -824 0
+	pcb_component_130 I : -824 0
+NetDegree : 2 N158
+	pcb_component_116 I : 1917 -5426
+	pcb_component_129 I : 824 0
+NetDegree : 2 N159
+	pcb_component_129 I : 824 0
+	pcb_component_130 I : 824 0
+NetDegree : 2 N160
+	pcb_component_130 I : 824 0
+	pcb_component_127 I : 824 0
+NetDegree : 2 N161
+	pcb_component_127 I : 824 0
+	pcb_component_128 I : 824 0
+NetDegree : 2 N162
+	pcb_component_116 I : -1892 5473
+	pcb_component_131 I : -824 0
+NetDegree : 2 N163
+	pcb_component_131 I : -824 0
+	pcb_component_132 I : -824 0
+NetDegree : 2 N164
+	pcb_component_132 I : -824 0
+	pcb_component_117 I : -1312 -962
+NetDegree : 2 N165
+	pcb_component_132 I : -824 0
+	pcb_component_122 I : -824 0
+NetDegree : 2 N166
+	pcb_component_116 I : 1917 5473
+	pcb_component_131 I : 824 0
+NetDegree : 2 N167
+	pcb_component_131 I : 824 0
+	pcb_component_132 I : 824 0
+NetDegree : 2 N168
+	pcb_component_132 I : 824 0
+	pcb_component_117 I : 1287 -12
+NetDegree : 2 N169
+	pcb_component_132 I : 824 0
+	pcb_component_123 I : 824 0
+NetDegree : 2 N170
+	pcb_component_122 I : 824 0
+	pcb_component_123 I : -824 0
+NetDegree : 2 N171
+	pcb_component_116 I : -622 5473
+	pcb_component_118 I : -825 0
+NetDegree : 2 N172
+	pcb_component_118 I : 825 0
+	pcb_component_117 I : 1287 937
+NetDegree : 2 N173
+	pcb_component_122 I : 824 0
+	pcb_component_121 I : -824 0
+NetDegree : 2 N174
+	pcb_component_121 I : 824 0
+	pcb_component_117 I : 1287 937
+NetDegree : 2 N175
+	pcb_component_116 I : 647 5473
+	pcb_component_119 I : -825 0
+NetDegree : 2 N176
+	pcb_component_119 I : 825 0
+	pcb_component_117 I : -1312 937
+NetDegree : 2 N177
+	pcb_component_120 I : -824 0
+	pcb_component_117 I : -1312 937
+NetDegree : 2 N178
+	pcb_component_120 I : 825 0
+	pcb_component_117 I : 1287 -962
+NetDegree : 2 N179
+	pcb_component_124 I : 824 0
+	pcb_component_116 I : -622 -5426
+NetDegree : 2 N180
+	pcb_component_116 I : -622 -5426
+	pcb_component_126 I : -824 0
+NetDegree : 2 N181
+	pcb_component_126 I : -824 0
+	pcb_component_127 I : -824 0
+NetDegree : 2 N182
+	pcb_component_125 I : 824 0
+	pcb_component_116 I : 647 -5426
+NetDegree : 2 N183
+	pcb_component_116 I : 647 -5426
+	pcb_component_126 I : 824 0
+NetDegree : 2 N184
+	pcb_component_126 I : 824 0
+	pcb_component_128 I : -824 0
+NetDegree : 2 N185
+	pcb_component_134 I : 824 0
+	pcb_component_135 I : 4356 -723
+NetDegree : 2 N186
+	pcb_component_135 I : -4343 -723
+	pcb_component_136 I : -2500 0
+NetDegree : 2 N187
+	pcb_component_136 I : -2500 0
+	pcb_component_137 I : 0 1637
+NetDegree : 2 N188
+	pcb_component_137 I : 0 -1612
+	pcb_component_138 I : -2500 0
+NetDegree : 2 N189
+	pcb_component_138 I : -2500 0
+	pcb_component_133 I : 1930 2777
+NetDegree : 2 N190
+	pcb_component_133 I : 1930 2777
+	pcb_component_133 I : -1879 2777
+NetDegree : 2 N191
+	pcb_component_136 I : 2500 0
+	pcb_component_138 I : 2500 0
+NetDegree : 2 N192
+	pcb_component_138 I : 2500 0
+	pcb_component_139 I : 4356 -723
+NetDegree : 2 N193
+	pcb_component_139 I : 4356 -723
+	pcb_component_141 I : 2699 0
+NetDegree : 2 N194
+	pcb_component_141 I : 2699 0
+	pcb_component_142 I : -1647 12
+NetDegree : 2 N195
+	pcb_component_133 I : -1879 -2766
+	pcb_component_133 I : -609 -2766
+NetDegree : 2 N196
+	pcb_component_133 I : -609 -2766
+	pcb_component_140 I : -1500 0
+NetDegree : 2 N197
+	pcb_component_140 I : -1500 0
+	pcb_component_139 I : -4343 -723
+NetDegree : 2 N198
+	pcb_component_140 I : 1500 0
+	pcb_component_141 I : -2699 0
+NetDegree : 2 N199
+	pcb_component_141 I : -2699 0
+	pcb_component_143 I : 4356 -723
+NetDegree : 2 N200
+	pcb_component_143 I : 4356 -723
+	pcb_component_142 I : 1622 12
+NetDegree : 2 N201
+	pcb_component_140 I : 1500 0
+	pcb_component_148 I : -1917 2755
+NetDegree : 2 N202
+	pcb_component_148 I : -647 -2654
+	pcb_component_136 I : 2500 0
+NetDegree : 2 N203
+	pcb_component_148 I : 622 -2654
+	pcb_component_136 I : 2500 0
+NetDegree : 2 N204
+	pcb_component_148 I : 622 2755
+	pcb_component_136 I : 2500 0
+NetDegree : 2 N205
+	pcb_component_148 I : -647 2755
+	pcb_component_136 I : 2500 0
+NetDegree : 2 N206
+	pcb_component_143 I : -4343 -723
+	pcb_component_144 I : -912 0
+NetDegree : 2 N207
+	pcb_component_144 I : -912 0
+	pcb_component_145 I : -912 0
+NetDegree : 2 N208
+	pcb_component_145 I : 912 0
+	pcb_component_146 I : -912 0
+NetDegree : 2 N209
+	pcb_component_146 I : -912 0
+	pcb_component_133 I : 660 -2766
+NetDegree : 2 N210
+	pcb_component_146 I : 912 0
+	pcb_component_133 I : -1879 -2766
+NetDegree : 2 N211
+	pcb_component_144 I : 912 0
+	pcb_component_133 I : -1879 -2766
+NetDegree : 2 N212
+	pcb_component_133 I : 1930 -2766
+	pcb_component_147 I : -825 0
+NetDegree : 2 N213
+	pcb_component_147 I : 825 0
+	pcb_component_133 I : -1879 -2766
+NetDegree : 2 N214
+	pcb_component_149 I : 1371 3797
+	pcb_component_163 I : -824 0
+NetDegree : 2 N215
+	pcb_component_163 I : 824 0
+	pcb_component_155 I : -6324 2527
+NetDegree : 2 N216
+	pcb_component_150 I : 1371 3797
+	pcb_component_164 I : -824 0
+NetDegree : 2 N217
+	pcb_component_164 I : 824 0
+	pcb_component_159 I : -6324 2527
+NetDegree : 2 N218
+	pcb_component_155 I : -6324 2527
+	pcb_component_156 I : -6324 2527
+NetDegree : 2 N219
+	pcb_component_156 I : -6324 2527
+	pcb_component_157 I : -6324 2527
+NetDegree : 2 N220
+	pcb_component_157 I : -6324 2527
+	pcb_component_158 I : -6324 2527
+NetDegree : 2 N221
+	pcb_component_159 I : -6324 2527
+	pcb_component_160 I : -6324 2527
+NetDegree : 2 N222
+	pcb_component_160 I : -6324 2527
+	pcb_component_161 I : -6324 2527
+NetDegree : 2 N223
+	pcb_component_161 I : -6324 2527
+	pcb_component_162 I : -6324 2527
+NetDegree : 2 N224
+	pcb_component_155 I : -6324 -2552
+	pcb_component_156 I : -6324 -2552
+NetDegree : 2 N225
+	pcb_component_156 I : -6324 -2552
+	pcb_component_157 I : -6324 -2552
+NetDegree : 2 N226
+	pcb_component_157 I : -6324 -2552
+	pcb_component_158 I : -6324 -2552
+NetDegree : 2 N227
+	pcb_component_159 I : -6324 -2552
+	pcb_component_160 I : -6324 -2552
+NetDegree : 2 N228
+	pcb_component_160 I : -6324 -2552
+	pcb_component_161 I : -6324 -2552
+NetDegree : 2 N229
+	pcb_component_161 I : -6324 -2552
+	pcb_component_162 I : -6324 -2552
+NetDegree : 2 N230
+	pcb_component_162 I : -6324 -2552
+	pcb_component_167 I : -2962 0
+NetDegree : 2 N231
+	pcb_component_155 I : 3888 -12
+	pcb_component_156 I : 3888 -12
+NetDegree : 2 N232
+	pcb_component_156 I : 3888 -12
+	pcb_component_157 I : 3888 -12
+NetDegree : 2 N233
+	pcb_component_157 I : 3888 -12
+	pcb_component_158 I : 3888 -12
+NetDegree : 2 N234
+	pcb_component_159 I : 3888 -12
+	pcb_component_160 I : 3888 -12
+NetDegree : 2 N235
+	pcb_component_160 I : 3888 -12
+	pcb_component_161 I : 3888 -12
+NetDegree : 2 N236
+	pcb_component_161 I : 3888 -12
+	pcb_component_162 I : 3888 -12
+NetDegree : 2 N237
+	pcb_component_155 I : 3888 -12
+	pcb_component_159 I : 3888 -12
+NetDegree : 2 N238
+	pcb_component_165 I : -825 0
+	pcb_component_155 I : -6324 2527
+NetDegree : 2 N239
+	pcb_component_165 I : 825 0
+	pcb_component_155 I : -6324 -2552
+NetDegree : 2 N240
+	pcb_component_166 I : -825 0
+	pcb_component_159 I : -6324 2527
+NetDegree : 2 N241
+	pcb_component_166 I : 825 0
+	pcb_component_159 I : -6324 -2552
+NetDegree : 2 N242
+	pcb_component_167 I : 2962 0
+	pcb_component_167 I : 2962 0
+NetDegree : 2 N243
+	pcb_component_167 I : -2962 0
+	pcb_component_168 I : -824 0
+NetDegree : 2 N244
+	pcb_component_167 I : 2962 0
+	pcb_component_169 I : -824 0
+NetDegree : 2 N245
+	pcb_component_168 I : 824 0
+	pcb_component_170 I : -824 0
+NetDegree : 2 N246
+	pcb_component_169 I : 824 0
+	pcb_component_171 I : -824 0
+NetDegree : 2 N247
+	pcb_component_170 I : 824 0
+	pcb_component_149 I : 3911 3797
+NetDegree : 2 N248
+	pcb_component_171 I : 824 0
+	pcb_component_149 I : 3911 3797
+NetDegree : 2 N249
+	pcb_component_151 I : -912 0
+	pcb_component_149 I : -3708 3797
+NetDegree : 2 N250
+	pcb_component_151 I : 912 0
+	pcb_component_149 I : 3911 3797
+NetDegree : 2 N251
+	pcb_component_152 I : -912 0
+	pcb_component_149 I : -3708 3797
+NetDegree : 2 N252
+	pcb_component_152 I : 912 0
+	pcb_component_149 I : 3911 3797
+NetDegree : 2 N253
+	pcb_component_153 I : -912 0
+	pcb_component_150 I : -3708 3797
+NetDegree : 2 N254
+	pcb_component_153 I : 912 0
+	pcb_component_150 I : 3911 3797
+NetDegree : 2 N255
+	pcb_component_154 I : -912 0
+	pcb_component_150 I : -3708 3797
+NetDegree : 2 N256
+	pcb_component_154 I : 912 0
+	pcb_component_150 I : 3911 3797
+NetDegree : 1 N257
+	pcb_component_172 I : 0 0
+NetDegree : 1 N258
+	pcb_component_173 I : 0 0
+NetDegree : 1 N265
+	pcb_component_175 I : -15240 0
+NetDegree : 1 N266
+	pcb_component_175 I : -12700 0
+NetDegree : 1 N268
+	pcb_component_175 I : -10160 0
+NetDegree : 1 N270
+	pcb_component_174 I : 0 0
+NetDegree : 1 N275
+	pcb_component_176 I : -20320 0
+NetDegree : 1 N276
+	pcb_component_176 I : -17780 0
+NetDegree : 1 N277
+	pcb_component_176 I : -15240 0
+NetDegree : 1 N278
+	pcb_component_176 I : -12700 0
+NetDegree : 1 N279
+	pcb_component_176 I : -10160 0
+NetDegree : 1 N280
+	pcb_component_176 I : -7620 0
+NetDegree : 1 N281
+	pcb_component_176 I : -5080 0
+NetDegree : 1 N282
+	pcb_component_176 I : -2539 0
+NetDegree : 1 N283
+	pcb_component_176 I : 0 0
+NetDegree : 1 N284
+	pcb_component_176 I : 2539 0
+NetDegree : 1 N285
+	pcb_component_176 I : 5079 0
+NetDegree : 1 N286
+	pcb_component_176 I : 7620 0
+NetDegree : 1 N287
+	pcb_component_176 I : 10160 0
+NetDegree : 1 N288
+	pcb_component_176 I : 12700 0
+NetDegree : 1 N289
+	pcb_component_176 I : 15240 0
+NetDegree : 1 N290
+	pcb_component_176 I : 17780 0
+NetDegree : 1 N291
+	pcb_component_176 I : 20320 0
+NetDegree : 1 N292
+	pcb_component_177 I : -11430 0
+NetDegree : 1 N293
+	pcb_component_177 I : -8890 0
+NetDegree : 1 N294
+	pcb_component_177 I : -6350 0
+NetDegree : 1 N295
+	pcb_component_177 I : -3809 0
+NetDegree : 1 N296
+	pcb_component_177 I : -1269 0
+NetDegree : 1 N297
+	pcb_component_177 I : 1269 0
+NetDegree : 1 N298
+	pcb_component_177 I : 3810 0
+NetDegree : 1 N299
+	pcb_component_177 I : 6350 0
+NetDegree : 1 N300
+	pcb_component_177 I : 8890 0
+NetDegree : 1 N301
+	pcb_component_177 I : 11430 0
+NetDegree : 1 N303
+	pcb_component_175 I : -7620 0
+NetDegree : 1 N304
+	pcb_component_175 I : -5080 0
+NetDegree : 1 N305
+	pcb_component_175 I : -2540 0
+NetDegree : 1 N306
+	pcb_component_175 I : 0 0
+NetDegree : 1 N307
+	pcb_component_175 I : 2540 0
+NetDegree : 1 N308
+	pcb_component_175 I : 5080 0
+NetDegree : 1 N309
+	pcb_component_175 I : 7619 0
+NetDegree : 1 N310
+	pcb_component_175 I : 15240 0

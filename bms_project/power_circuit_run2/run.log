@@ -1,0 +1,260 @@
+[WARNING] DEF input file not specified, cannot output DEF file; set to DEFSIMPLE
+[INFO   ] lef_input = 
+[INFO   ] def_input = 
+[INFO   ] verilog_input = 
+[INFO   ] bookshelf_aux_input = bms_project/power_circuit_run2/bookshelf/circuit.aux
+[INFO   ] bookshelf_pl_input = 
+[INFO   ] def_size_input = 
+[INFO   ] def_output = -out.def
+[INFO   ] rpt_output = 
+[INFO   ] target_util = 0
+[INFO   ] max_displace = 0
+[INFO   ] bin size = (10, 10) #rows
+[INFO   ] sbin size = (5, 5) #rows
+[INFO   ] bin_space_threshold = 0.2
+[INFO   ] abu = 2,10 5,5 10,2 20,1 
+[INFO   ] def_ignore_cells = 
+[INFO   ] macro_obs_aware_layers = 
+[INFO   ] enable_place = true
+[INFO   ] enable_legalize = true
+[INFO   ] evaluate_overlap = false
+[INFO   ] move_multi_row_cell = true
+[INFO   ] align_power_line = true
+[INFO   ] cluster_cell = false
+[INFO   ] sort_nets_by_degree = false
+[INFO   ] file_format = BOOKSHELF
+[INFO   ] max_iters = 6
+[WARNING] no DEF file specified
+[WARNING] no Verilog file specified
+[INFO   ] reading bms_project/power_circuit_run2/bookshelf/circuit.aux
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_2 3294x1769 @(37386,-176836) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_3 2960x1460 @(18040,39970) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_4 3294x1769 @(17872,37200) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_5 2960x1460 @(18793,33990) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_6 2960x1460 @(18793,30780) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_7 2960x1460 @(18416,28830) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_8 3294x1769 @(18249,26060) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_9 2960x1460 @(19170,22850) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_10 2960x1460 @(19170,19640) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_11 2960x1460 @(18793,17690) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_12 3294x1769 @(18626,14920) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_13 2960x1460 @(19546,11710) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_14 2960x1460 @(19546,8500) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_15 2960x1460 @(19170,6550) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_16 3294x1769 @(19003,3780) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_17 2960x1460 @(19923,570) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_18 2960x1460 @(19923,-2639) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_19 2960x1460 @(19546,-4589) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_20 3294x1769 @(19379,-7359) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_21 2960x1460 @(20300,-10569) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_22 2960x1460 @(20300,-13779) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_23 2960x1460 @(19923,-15729) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_24 3294x1769 @(19756,-18499) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_25 2960x1460 @(20676,-21709) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_26 2960x1460 @(20676,-24919) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_27 2960x1460 @(20300,-26869) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_28 3294x1769 @(20133,-29639) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_29 2960x1460 @(21053,-32849) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_30 2960x1460 @(21053,-36059) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_31 2960x1460 @(20676,-38009) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_32 3294x1769 @(20509,-40779) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_33 2960x1460 @(21430,-43989) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_34 2960x1460 @(21430,-47199) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_35 2960x1460 @(21053,-49149) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_36 3294x1769 @(20886,-51919) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_37 2960x1460 @(21806,-55129) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_38 2960x1460 @(21806,-58339) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_39 2960x1460 @(21430,-60289) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_40 3294x1769 @(21263,-63059) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_41 2960x1460 @(22183,-66269) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_42 2960x1460 @(22183,-69479) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_43 2960x1460 @(21806,-71429) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_44 3294x1769 @(21639,-74199) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_45 2960x1460 @(22560,-77409) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_46 2960x1460 @(22560,-80619) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_47 2960x1460 @(22183,-82569) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_48 3294x1769 @(22016,-85339) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_49 2960x1460 @(22936,-88549) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_50 2960x1460 @(22936,-91759) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_51 2960x1460 @(22560,-93709) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_52 3294x1769 @(22393,-96479) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_53 2960x1460 @(23313,-99689) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_54 2960x1460 @(23313,-102899) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_55 2960x1460 @(22936,-104849) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_56 3294x1769 @(22769,-107619) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_57 2960x1460 @(23690,-110829) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_58 2960x1460 @(23690,-114039) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_59 2960x1460 @(23313,-115989) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_60 3294x1769 @(23146,-118759) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_61 2960x1460 @(24066,-121969) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_62 2960x1460 @(24066,-125179) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_63 2960x1460 @(23690,-127129) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_64 3294x1769 @(23523,-129899) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_65 2960x1460 @(24443,-133109) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_66 2960x1460 @(24443,-136319) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_67 2960x1460 @(37553,-144546) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_68 2960x1460 @(37553,-147006) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_69 2960x1460 @(37553,-149466) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_70 2960x1460 @(37553,-151926) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_71 2960x1460 @(37553,-154386) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_72 2960x1460 @(37553,-156846) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_73 2960x1460 @(37553,-159306) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_74 2960x1460 @(37553,-161766) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_75 2960x1460 @(37553,-164226) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_76 2960x1460 @(37553,-166686) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_77 2960x1460 @(37553,-169146) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_78 2960x1460 @(37553,-171606) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_79 2960x1460 @(37553,-174066) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_80 2960x1460 @(37553,-179296) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_81 2960x1460 @(37553,-181756) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_82 2960x1460 @(37553,-184216) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_83 2960x1460 @(37553,-186676) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_84 2960x1460 @(37553,-189136) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_85 2960x1460 @(37553,-191596) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_86 2960x1460 @(37553,-194056) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_87 2960x1460 @(37553,-196516) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_88 6113x7612 @(46727,46193) with 13 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_91 2960x1460 @(48520,54270) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_92 2960x1460 @(38520,39270) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_93 1860x940 @(39070,34530) with 4 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_94 1860x940 @(39070,29530) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_95 1860x940 @(29070,59530) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_96 1860x940 @(29070,64530) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_97 1860x940 @(29070,69530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_98 1860x940 @(29070,74530) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_99 1860x940 @(29070,79530) with 0 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_100 1860x940 @(69070,69530) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_101 1860x940 @(99070,54530) with 0 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_102 1860x940 @(89070,61530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_103 1860x940 @(89070,56530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_104 1860x940 @(89070,42530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_105 1860x940 @(89070,37530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_106 1860x940 @(84070,59530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_107 1860x940 @(84070,54530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_108 1860x940 @(84070,44530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_109 1860x940 @(84070,39530) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_110 1860x940 @(94070,61530) with 0 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_111 1860x940 @(94070,56530) with 0 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_112 1860x940 @(94070,42530) with 0 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_113 1860x940 @(94070,37530) with 0 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_114 4056x3497 @(90105,57248) with 0 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_115 4056x3497 @(90105,42248) with 0 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_116 6519x12746 @(46727,43603) with 10 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_117 4208x3598 @(32643,44625) with 7 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_118 2960x1460 @(30304,44020) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_119 2960x1460 @(36255,44020) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_120 2960x1460 @(33300,41415) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_121 2960x1460 @(30840,40060) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_122 2960x1460 @(30840,36100) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_123 2960x1460 @(34050,36925) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_124 2960x1460 @(30840,32890) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_125 2960x1460 @(30840,30429) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_126 2960x1460 @(30840,27969) with 4 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_127 2960x1460 @(26880,27969) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_128 2960x1460 @(28860,25509) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_129 2960x1460 @(28860,23049) with 4 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_130 2960x1460 @(25650,24759) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_131 2960x1460 @(28860,20589) with 4 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_132 2960x1460 @(29633,18129) with 6 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_133 5427x7600 @(47260,46193) with 9 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_134 2960x1460 @(33280,46790) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_135 11091x4741 @(29315,37861) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_137 4818x5503 @(38232,34686) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_139 11091x4741 @(44280,17390) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_142 4691x2506 @(61322,20349) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_143 11091x4741 @(67025,17423) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_144 3360x1900 @(79117,19568) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_145 3360x1900 @(78387,23198) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_146 3360x1900 @(78387,27558) with 3 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_147 2960x1460 @(49070,3255) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_148 5503x7460 @(47260,46219) with 5 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_151 3360x1900 @(13320,44050) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_152 3360x1900 @(23320,44050) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_153 3360x1900 @(73320,44050) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_154 3360x1900 @(83320,44050) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_163 2960x1460 @(33520,57270) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_164 2960x1460 @(63520,72270) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_165 2960x1460 @(48520,57270) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_166 2960x1460 @(48520,86270) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_167 7660x3860 @(46170,28070) with 4 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_168 2960x1460 @(38520,29270) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_169 2960x1460 @(58520,29270) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_170 2960x1460 @(38520,24270) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_171 2960x1460 @(58520,24270) with 2 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_172 3540x3540 @(48230,48230) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_173 3540x3540 @(48230,48230) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_174 3540x3540 @(48230,48230) with 1 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_175 34020x3540 @(32990,48230) with 11 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_176 44180x3540 @(27910,48230) with 17 pins
+[WARNING] detect large movable macros that will be handled differently from standard cells: pcb_component_177 26400x3540 @(36800,48230) with 10 pins
+[WARNING] no additional Bookshelf .pl file specified
+[WARNING] 7 nets with 7 pins from same nodes
+[WARNING] 48 nets should be ignored due to not enough pins
+[INFO   ] sort nodes in the order of movable and fixed
+[INFO   ] Group cells for fence regions
+[INFO   ] Construct 0 groups
+[INFO   ] Fence region groups done
+[DEBUG  ] num_terminals 18, numFixed 18, numPlaceBlockages 0, num_terminal_NIs 0
+[DEBUG  ] fixed area overlap: 2.24351e+09 fixed area total: 2.6625e+09, space area = 7.75649e+09
+[INFO   ] writing placement to bms_project/power_circuit_run2/results/circuit/plot/iter0000.png
+[INFO   ] writing placement to bms_project/power_circuit_run2/results/circuit/plot/iter0100.png
+[INFO   ] writing placement to bms_project/power_circuit_run2/results/circuit/plot/iter0200.png
+[INFO   ] writing placement to bms_project/power_circuit_run2/results/circuit/plot/iter0300.png
+[INFO   ] writing placement to bms_project/power_circuit_run2/results/circuit/plot/iter9999.png
+[INFO   ] writing placement to bms_project/power_circuit_run2/results/circuit/plot/iter0348.png
+[INFO   ] Macro legalization: regard 160 cells as dummy fixed (movable macros)
+[INFO   ] Rough legalize small clusters with 34 macros
+[INFO   ] Legalize movable macros on Hannan grids
+[INFO   ] round 0
+[DEBUG  ] maximum grid spacing 2960x1460, equivalent to 33x68 bins
+[DEBUG  ] Construct 274x433 Hannan grids, diamond search sequence 37813
+[INFO   ] Legalize movable macros with linear programming on constraint graphs
+[DEBUG  ] source 178, terminal 179
+[DEBUG  ] Original slack: TNS[X/Y] = 0/-151125, WNS[X/Y] = 0/-10963
+[DEBUG  ] switch arc (160, 9) from 1 to 0
+[DEBUG  ] switch arc (160, 5) from 1 to 0
+[DEBUG  ] switch arc (160, 77) from 1 to 0
+[DEBUG  ] switch arc (160, 8) from 1 to 0
+[DEBUG  ] switch arc (66, 68) from 1 to 0
+[DEBUG  ] switch arc (81, 73) from 1 to 0
+[DEBUG  ] switch arc (160, 66) from 1 to 0
+[DEBUG  ] switch arc (65, 84) from 1 to 0
+[DEBUG  ] switch arc (45, 1) from 1 to 0
+[DEBUG  ] switch arc (160, 65) from 1 to 0
+[DEBUG  ] switch arc (160, 12) from 1 to 0
+[DEBUG  ] switch arc (41, 57) from 1 to 0
+[DEBUG  ] switch arc (33, 37) from 1 to 0
+[DEBUG  ] switch arc (160, 4) from 1 to 0
+[DEBUG  ] switch arc (67, 16) from 1 to 0
+[DEBUG  ] switch arc (160, 67) from 1 to 0
+[DEBUG  ] switch arc (160, 70) from 1 to 0
+[DEBUG  ] switch arc (160, 24) from 1 to 0
+[DEBUG  ] switch arc (160, 64) from 1 to 0
+[DEBUG  ] switch arc (28, 60) from 1 to 0
+[DEBUG  ] switch arc (44, 40) from 1 to 0
+[DEBUG  ] switch arc (160, 28) from 1 to 0
+[DEBUG  ] switch arc (160, 44) from 1 to 0
+[DEBUG  ] switch arc (160, 52) from 1 to 0
+[DEBUG  ] switch arc (160, 36) from 1 to 0
+[DEBUG  ] switch arc (160, 34) from 1 to 0
+[DEBUG  ] switch arc (160, 30) from 1 to 0
+[DEBUG  ] Adjusted slack: TNS[X/Y] = 0/-36234, WNS[X/Y] = 0/-9503
+[INFO   ] Macro displacement total 664451, max 23495.7, weighted total 1.13895e+06, max 86332.4
+[WARNING] macro 8 (14673, 659, 17633, 2119) var 8 overlaps with macro 77 (12174, 599, 15134, 2059) var 77, fixed: 0
+[INFO   ] Legalize movable macros on Hannan grids
+[INFO   ] round 0
+[DEBUG  ] maximum grid spacing 1860x940, equivalent to 53x106 bins
+[DEBUG  ] Construct 221x548 Hannan grids, diamond search sequence 24421
+[INFO   ] Macro displacement total 631708, max 20535.7, weighted total 1.07486e+06, max 86332.4
+[DEBUG  ] Macro legality check PASSED
+[INFO   ] Legalize movable macros with linear programming on constraint graphs
+[INFO   ] Macro displacement total 212237, max 13394.4, weighted total 435026, max 86332.4
+[DEBUG  ] Macro legality check PASSED
+[INFO   ] use best macro displacement total 212237, max 13394.4, weighted total 435026, max 86332.4
+[INFO   ] Align macros to site and rows
+[DEBUG  ] Macro legality check PASSED
+[INFO   ] Macro legalization takes 29.5118 ms
+[INFO   ] Macro legalization: regard 0 cells as dummy fixed (movable macros)
+[INFO   ] Macro legalization takes 0.014571 ms
+[INFO   ] writing placement to bms_project/power_circuit_run2/results/circuit/plot/iter0349.png
+[INFO   ] writing placement to bms_project/power_circuit_run2/results/circuit/plot/iter0349.png

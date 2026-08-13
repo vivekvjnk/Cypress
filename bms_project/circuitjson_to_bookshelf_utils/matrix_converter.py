@@ -51,6 +51,77 @@ class CircuitJSONMatrixConverter:
         M_bs_to_json = np.linalg.inv(M_json_to_bs)
         return M_json_to_bs, M_bs_to_json
 
+    def _extract_component_courtyard_bbox(self, comp: Dict[str, Any], sub_elements: List[Dict[str, Any]]) -> tuple[float, float, float, float]:
+        """
+        Calculates reference width, height, and courtyard center offset (dx_c, dy_c)
+        in local reference frame (rotation = 0) by un-rotating all associated courtyard 
+        geometries and pads.
+        """
+        c_x = comp["center"]["x"]
+        c_y = comp["center"]["y"]
+        rot = comp.get("rotation", 0) or 0
+        rad = np.radians(-rot)
+        cos_r, sin_r = np.cos(rad), np.sin(rad)
+
+        def unrotate(x: float, y: float) -> tuple[float, float]:
+            dx, dy = x - c_x, y - c_y
+            ux = dx * cos_r - dy * sin_r
+            uy = dx * sin_r + dy * cos_r
+            return ux, uy
+
+        local_pts = []
+
+        for elem in sub_elements:
+            t = elem.get("type")
+            if t == "pcb_courtyard_rect":
+                rx, ry = elem.get("center", {}).get("x", 0), elem.get("center", {}).get("y", 0)
+                rw, rh = elem.get("width", 0), elem.get("height", 0)
+                r_rot = elem.get("ccw_rotation", 0) or 0
+                
+                lux, luy = unrotate(rx, ry)
+                rel_rot = np.radians(r_rot - rot)
+                rcos, rsin = np.cos(rel_rot), np.sin(rel_rot)
+
+                for dx, dy in [(-rw/2.0, -rh/2.0), (rw/2.0, -rh/2.0), (rw/2.0, rh/2.0), (-rw/2.0, rh/2.0)]:
+                    corner_x = lux + dx * rcos - dy * rsin
+                    corner_y = luy + dx * rsin + dy * rcos
+                    local_pts.append((corner_x, corner_y))
+
+            elif t == "pcb_courtyard_outline":
+                for pt in elem.get("outline", []):
+                    local_pts.append(unrotate(pt.get("x", 0), pt.get("y", 0)))
+
+            elif t == "pcb_courtyard_circle":
+                cx, cy = elem.get("center", {}).get("x", 0), elem.get("center", {}).get("y", 0)
+                r = elem.get("radius", 0)
+                lux, luy = unrotate(cx, cy)
+                local_pts.extend([(lux - r, luy - r), (lux + r, luy + r)])
+
+            elif t in ("pcb_smtpad", "pcb_plated_hole"):
+                px = elem.get("x", elem.get("center", {}).get("x", 0))
+                py = elem.get("y", elem.get("center", {}).get("y", 0))
+                pw = elem.get("width", 0) or elem.get("shape_width", 0) or 0
+                ph = elem.get("height", 0) or elem.get("shape_height", 0) or 0
+                lux, luy = unrotate(px, py)
+                local_pts.extend([(lux - pw/2.0, luy - ph/2.0), (lux + pw/2.0, luy + ph/2.0)])
+
+        if not local_pts:
+            w = comp.get("width", 0) or comp.get("size", {}).get("width", 0) or 1.0
+            h = comp.get("height", 0) or comp.get("size", {}).get("height", 0) or 1.0
+            return float(w), float(h), 0.0, 0.0
+
+        xs = [p[0] for p in local_pts]
+        ys = [p[1] for p in local_pts]
+        min_x, max_x = min(xs), max(xs)
+        min_y, max_y = min(ys), max(ys)
+
+        w_cy = max_x - min_x
+        h_cy = max_y - min_y
+        dx_c = (min_x + max_x) / 2.0
+        dy_c = (min_y + max_y) / 2.0
+
+        return float(w_cy), float(h_cy), float(dx_c), float(dy_c)
+
     def _calculate_bounding_box(self, items: List[Dict], padding: float = 10.0) -> Dict[str, Any]:
         if not items:
             return {"width": 100.0, "height": 100.0, "center": {"x": 0.0, "y": 0.0}}
@@ -85,8 +156,12 @@ class CircuitJSONMatrixConverter:
             os.makedirs(output_dir)
 
         def is_fixed(comp):
-            w = comp.get("width", 0) or comp.get("size", {}).get("width", 0)
-            h = comp.get("height", 0) or comp.get("size", {}).get("height", 0)
+            meta = comp.get("_courtyard_meta")
+            if meta:
+                w, h = meta["w_cy"], meta["h_cy"]
+            else:
+                w = comp.get("width", 0) or comp.get("size", {}).get("width", 0)
+                h = comp.get("height", 0) or comp.get("size", {}).get("height", 0)
             return w > 7.0 and h > 7.0
 
         movable_comps = [c for c in components if not is_fixed(c)]
@@ -96,10 +171,10 @@ class CircuitJSONMatrixConverter:
         # Vectorized Component Transformation using Matrix Multiplication
         X_json = np.array([
             [
-                c["center"]["x"],
-                c["center"]["y"],
-                c.get("width", 0) or c.get("size", {}).get("width", 0),
-                c.get("height", 0) or c.get("size", {}).get("height", 0),
+                c["_courtyard_meta"]["eff_center_x"] if "_courtyard_meta" in c else c["center"]["x"],
+                c["_courtyard_meta"]["eff_center_y"] if "_courtyard_meta" in c else c["center"]["y"],
+                c["_courtyard_meta"]["w_cy"] if "_courtyard_meta" in c else (c.get("width", 0) or c.get("size", {}).get("width", 0)),
+                c["_courtyard_meta"]["h_cy"] if "_courtyard_meta" in c else (c.get("height", 0) or c.get("size", {}).get("height", 0)),
                 1.0
             ]
             for c in sorted_components
@@ -204,26 +279,66 @@ class CircuitJSONMatrixConverter:
 
         M_json_to_bs, _ = self._get_matrices(board)
 
-        # Vectorized Pin Relative Offset mapping using NumPy
-        comp_dict = {c["pcb_component_id"]: c for c in components}
+        # Extract courtyard keep-out bounding box for each pcb_component
+        valid_sub_types = {"pcb_courtyard_rect", "pcb_courtyard_outline", "pcb_courtyard_circle", "pcb_smtpad", "pcb_plated_hole"}
+        sub_elems_by_comp = {}
+        for obj in data:
+            if obj.get("type") in valid_sub_types:
+                cid = obj.get("pcb_component_id")
+                if cid:
+                    sub_elems_by_comp.setdefault(cid, []).append(obj)
+
+        comp_dict = {}
+        for c in components:
+            cid = c["pcb_component_id"]
+            sub_elems = sub_elems_by_comp.get(cid, [])
+            w_cy, h_cy, dx_c, dy_c = self._extract_component_courtyard_bbox(c, sub_elems)
+            
+            # Compute effective world center of courtyard bounding box at component rotation
+            rot = c.get("rotation", 0) or 0
+            rad = np.radians(rot)
+            cos_r, sin_r = np.cos(rad), np.sin(rad)
+            eff_cx = c["center"]["x"] + (dx_c * cos_r - dy_c * sin_r)
+            eff_cy = c["center"]["y"] + (dx_c * sin_r + dy_c * cos_r)
+
+            c["_courtyard_meta"] = {
+                "w_cy": w_cy,
+                "h_cy": h_cy,
+                "dx_c": dx_c,
+                "dy_c": dy_c,
+                "eff_center_x": eff_cx,
+                "eff_center_y": eff_cy
+            }
+            comp_dict[cid] = c
+
         valid_ports = [p for p in ports if p.get("pcb_component_id") in comp_dict]
         
         if valid_ports:
-            port_pts = np.array([[p["x"], p["y"]] for p in valid_ports])
-            comp_pts = np.array([[comp_dict[p["pcb_component_id"]]["center"]["x"],
-                                  comp_dict[p["pcb_component_id"]]["center"]["y"]] for p in valid_ports])
-            
-            # R_pin = S * (P_port - C_comp)
-            rel_offsets = self.scale * (port_pts - comp_pts)
-            
-            port_map = {
-                p["source_port_id"]: {
+            port_map = {}
+            for p in valid_ports:
+                c = comp_dict[p["pcb_component_id"]]
+                rot = c.get("rotation", 0) or 0
+                rad = np.radians(-rot)
+                cos_r, sin_r = np.cos(rad), np.sin(rad)
+
+                # World offset from nominal component center
+                dx = p["x"] - c["center"]["x"]
+                dy = p["y"] - c["center"]["y"]
+
+                # Local unrotated pin position relative to nominal component center
+                ux = dx * cos_r - dy * sin_r
+                uy = dx * sin_r + dy * cos_r
+
+                # Subtract courtyard center offset
+                meta = c["_courtyard_meta"]
+                rel_x = self.scale * (ux - meta["dx_c"])
+                rel_y = self.scale * (uy - meta["dy_c"])
+
+                port_map[p["source_port_id"]] = {
                     "comp_id": p["pcb_component_id"],
-                    "rel_x": rel_offsets[i, 0],
-                    "rel_y": rel_offsets[i, 1]
+                    "rel_x": rel_x,
+                    "rel_y": rel_y
                 }
-                for i, p in enumerate(valid_ports)
-            }
         else:
             port_map = {}
 
@@ -279,25 +394,51 @@ class CircuitJSONMatrixConverter:
         if not updated_comps:
             return data
 
-        # Vectorized Placement Back-Annotation using M_bs_to_json
-        X_bs_new = np.array([
-            [
-                new_positions[c.get("pcb_component_id") or c.get("schematic_component_id")][0],
-                new_positions[c.get("pcb_component_id") or c.get("schematic_component_id")][1],
-                (c.get("width", 0) or c.get("size", {}).get("width", 0)) * self.scale,
-                (c.get("height", 0) or c.get("size", {}).get("height", 0)) * self.scale,
-                1.0
-            ]
-            for c in updated_comps
-        ])
+        valid_sub_types = {"pcb_courtyard_rect", "pcb_courtyard_outline", "pcb_courtyard_circle", "pcb_smtpad", "pcb_plated_hole"}
+        sub_elems_by_comp = {}
+        for obj in data:
+            if obj.get("type") in valid_sub_types:
+                cid = obj.get("pcb_component_id")
+                if cid:
+                    sub_elems_by_comp.setdefault(cid, []).append(obj)
 
-        # Batch Inverse Matrix Transformation: X_json_new = X_bs_new @ M_bs_to_json.T
+        # Build X_bs_new using courtyard bounding box sizes if PCB component
+        state_rows = []
+        cy_metas = []
+        for c in updated_comps:
+            cid = c.get("pcb_component_id") or c.get("schematic_component_id")
+            pos = new_positions[cid]
+            if c.get("type") == "pcb_component":
+                sub_elems = sub_elems_by_comp.get(cid, [])
+                w_cy, h_cy, dx_c, dy_c = self._extract_component_courtyard_bbox(c, sub_elems)
+                cy_metas.append({"w_cy": w_cy, "h_cy": h_cy, "dx_c": dx_c, "dy_c": dy_c})
+                state_rows.append([pos[0], pos[1], w_cy * self.scale, h_cy * self.scale, 1.0])
+            else:
+                w = c.get("width", 0) or c.get("size", {}).get("width", 0)
+                h = c.get("height", 0) or c.get("size", {}).get("height", 0)
+                cy_metas.append({"w_cy": w, "h_cy": h, "dx_c": 0.0, "dy_c": 0.0})
+                state_rows.append([pos[0], pos[1], w * self.scale, h * self.scale, 1.0])
+
+        X_bs_new = np.array(state_rows)
+
+        # Batch Inverse Matrix Transformation: X_json_new gives effective courtyard center positions
         X_json_new = X_bs_new @ M_bs_to_json.T
 
         # Calculate component displacements (shifts)
         shifts = {}
-        for comp, (new_xc, new_yc, _, _, _) in zip(updated_comps, X_json_new):
+        for comp, meta, (new_eff_cx, new_eff_cy, _, _, _) in zip(updated_comps, cy_metas, X_json_new):
             comp_id = comp.get("pcb_component_id") or comp.get("schematic_component_id")
+            
+            # Un-shift courtyard center offset to find new component nominal center
+            rot = comp.get("rotation", 0) or 0
+            rad = np.radians(rot)
+            cos_r, sin_r = np.cos(rad), np.sin(rad)
+            c_world_shift_x = meta["dx_c"] * cos_r - meta["dy_c"] * sin_r
+            c_world_shift_y = meta["dx_c"] * sin_r + meta["dy_c"] * cos_r
+
+            new_xc = new_eff_cx - c_world_shift_x
+            new_yc = new_eff_cy - c_world_shift_y
+
             old_xc, old_yc = comp["center"]["x"], comp["center"]["y"]
             dx, dy = new_xc - old_xc, new_yc - old_yc
             shifts[comp_id] = (dx, dy)
