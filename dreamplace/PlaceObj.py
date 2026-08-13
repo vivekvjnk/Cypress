@@ -495,7 +495,10 @@ class PlaceObj(nn.Module):
             )
 
         if self.params.macro_overlap_flag:
-            self.macro_overlap = self.op_collections.macro_overlap_op(pos)
+            theta = None
+            if self.params.enable_rotation:
+                theta = self.op_collections.pin_pos_op.get_theta(self.data_collections.orient_logits)
+            self.macro_overlap = self.op_collections.macro_overlap_op(pos, theta)
             result = torch.add(
                 result, self.macro_overlap, alpha=self.macro_overlap_weight.item()
             )
@@ -1829,20 +1832,22 @@ class PlaceObj(nn.Module):
 
     def build_two_side_macro_overlap(self, placedb):
 
-        def eval_two_side_macro_overlap(pos):
+        def eval_two_side_macro_overlap(pos, theta=None):
             num_nodes = pos.numel() // 2
             # top side macro overlap
             if placedb.num_top_phy_nodes == 0:
                 top_macro_overlap = torch.tensor(0.0, dtype=pos.dtype, device=pos.device)
             else:
                 top_pos = torch.cat((pos[self.placedb.top_nodes_idx], pos[self.placedb.top_nodes_idx + num_nodes]), dim=0).contiguous()
-                top_macro_overlap = self.op_collections.top_macro_overlap_op(top_pos)
+                top_theta = theta[self.placedb.top_nodes_idx] if theta is not None else None
+                top_macro_overlap = self.op_collections.top_macro_overlap_op(top_pos, top_theta)
             # bottom side macro overlap
             if placedb.num_btm_phy_nodes == 0:
                 btm_macro_overlap = torch.tensor(0.0, dtype=pos.dtype, device=pos.device)
             else:
                 btm_pos = torch.cat((pos[self.placedb.btm_nodes_idx], pos[self.placedb.btm_nodes_idx + num_nodes]), dim=0).contiguous()
-                btm_macro_overlap = self.op_collections.btm_macro_overlap_op(btm_pos)
+                btm_theta = theta[self.placedb.btm_nodes_idx] if theta is not None else None
+                btm_macro_overlap = self.op_collections.btm_macro_overlap_op(btm_pos, btm_theta)
             return top_macro_overlap + btm_macro_overlap
     
         return eval_two_side_macro_overlap

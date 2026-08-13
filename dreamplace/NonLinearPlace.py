@@ -399,7 +399,7 @@ class NonLinearPlace(BasicPlace.BasicPlace):
                     optimizer.zero_grad()
 
                     update_orient_cond = (
-                        iteration >= 500 and iteration % 100 == 0
+                        iteration >= 100 and iteration % 20 == 0
                     )
                     
                     if params.enable_rotation and update_orient_cond:
@@ -1197,6 +1197,9 @@ class NonLinearPlace(BasicPlace.BasicPlace):
         self.data_collections.net_weights.fill_(1.0)
 
         # plot placement
+        if params.enable_rotation:
+            self.update_best_theta()
+
         # if params.plot_flag:
         self.plot(params, placedb, iteration, cur_pos)
 

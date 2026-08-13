@@ -189,5 +189,12 @@ class EvalMetrics(object):
                     / pin_utilization_map_sum
                 )
             if "macro_overlap" in ops:
-                self.macro_overlap = ops["macro_overlap"](var).data
+                theta = None
+                if data_collections is not None and hasattr(data_collections, 'orient_logits') and data_collections.orient_logits is not None:
+                    # We need a way to get theta from orient_logits here. 
+                    # Usually evaluate is called with torch.no_grad()
+                    # In EvalMetrics, we don't have pin_pos_op easily, but we can compute it.
+                    # Or we just use best_theta.
+                    theta = data_collections.best_theta
+                self.macro_overlap = ops["macro_overlap"](var, theta).data
         self.eval_time = time.time() - tt

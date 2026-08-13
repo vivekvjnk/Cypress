@@ -161,20 +161,50 @@ class MacroOverlap(nn.Module):
             + self.macro_area
         )
 
-    def forward(self, pos):
+    def forward(self, pos, theta=None):
         if self.num_movable_macros == 0:
             return torch.zeros(1, dtype=pos[0].dtype, device=pos[0].device)
 
         num_nodes = pos.numel() // 2
-        # center positions of macros
-        x = (
-            pos[: self.num_movable_nodes][self.movable_macro_mask]
-            + self.macro_size_x[: self.num_movable_macros] / 2
-        )
-        y = (
-            pos[num_nodes : num_nodes + self.num_movable_nodes][self.movable_macro_mask]
-            + self.macro_size_y[: self.num_movable_macros] / 2
-        )
+
+        # Adjust macro sizes based on rotation if theta is provided
+        if theta is not None:
+            # theta is for all nodes in this module (movable + fixed + filler)
+            # Slice to movable nodes and then to macros
+            movable_theta = theta[: self.num_movable_nodes]
+            macro_theta = movable_theta[self.movable_macro_mask]
+            
+            cos_t = torch.cos(macro_theta).abs()
+            sin_t = torch.sin(macro_theta).abs()
+            
+            curr_size_x = self.macro_size_x * cos_t + self.macro_size_y * sin_t
+            curr_size_y = self.macro_size_x * sin_t + self.macro_size_y * cos_t
+            
+            # center positions of macros
+            x = (
+                pos[: self.num_movable_nodes][self.movable_macro_mask]
+                + curr_size_x / 2
+            )
+            y = (
+                pos[num_nodes : num_nodes + self.num_movable_nodes][self.movable_macro_mask]
+                + curr_size_y / 2
+            )
+            
+            # delta_size_x = (size_i + size_j) / 2
+            delta_size_x = (curr_size_x.view(-1, 1) + curr_size_x.view(1, -1)) / 2.0
+            delta_size_y = (curr_size_y.view(-1, 1) + curr_size_y.view(1, -1)) / 2.0
+        else:
+            # center positions of macros
+            x = (
+                pos[: self.num_movable_nodes][self.movable_macro_mask]
+                + self.macro_size_x[: self.num_movable_macros] / 2
+            )
+            y = (
+                pos[num_nodes : num_nodes + self.num_movable_nodes][self.movable_macro_mask]
+                + self.macro_size_y[: self.num_movable_macros] / 2
+            )
+            delta_size_x = self.delta_size_x
+            delta_size_y = self.delta_size_y
 
         # add the boundary nodes
         x = torch.cat((x, self.bndry_pos_x))
@@ -187,21 +217,21 @@ class MacroOverlap(nn.Module):
 
         # bell shape x overlap
         Px = torch.where(
-            delta_x <= self.delta_size_x,
+            delta_x <= delta_size_x,
             torch.where(
-                delta_x <= self.delta_size_x / 2,
-                1 - 2 * ((delta_x / self.delta_size_x) ** 2),
-                2 * (((delta_x - self.delta_size_x) / self.delta_size_x) ** 2),
+                delta_x <= delta_size_x / 2,
+                1 - 2 * ((delta_x / delta_size_x) ** 2),
+                2 * (((delta_x - delta_size_x) / delta_size_x) ** 2),
             ),
             torch.tensor(0.0, dtype=pos[0].dtype, device=pos[0].device),
         )
         # bell shape y overlap
         Py = torch.where(
-            delta_y <= self.delta_size_y,
+            delta_y <= delta_size_y,
             torch.where(
-                delta_y <= self.delta_size_y / 2,
-                1 - 2 * ((delta_y / self.delta_size_y) ** 2),
-                2 * (((delta_y - self.delta_size_y) / self.delta_size_y) ** 2),
+                delta_y <= delta_size_y / 2,
+                1 - 2 * ((delta_y / delta_size_y) ** 2),
+                2 * (((delta_y - delta_size_y) / delta_size_y) ** 2),
             ),
             torch.tensor(0.0, dtype=pos[0].dtype, device=pos[0].device),
         )

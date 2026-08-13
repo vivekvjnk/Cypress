@@ -160,6 +160,15 @@ class PinPos(nn.Module):
         self.h = h
         self.w = w
 
+    def get_theta(self, orient_logits):
+        if self.use_best_theta or orient_logits is None:
+            return self.best_theta
+        else:
+            y = torch.nn.functional.gumbel_softmax(orient_logits, tau=1.0, hard=True)
+            index_tensor = torch.arange(4).unsqueeze(0).expand_as(y).to(y.device)
+            choices = torch.sum(y * index_tensor, dim=1)
+            return choices * math.pi / 2
+
     def forward(self, pos):
         """
         @brief API 
@@ -168,17 +177,7 @@ class PinPos(nn.Module):
         assert pos.numel() % 2 == 0
         num_nodes = pos.numel() // 2
 
-        if self.use_best_theta or self.orient_logits is None:
-            self.theta = self.best_theta
-        else:
-            # rotation is enabled
-            y = torch.nn.functional.gumbel_softmax(self.orient_logits, tau=1.0, hard=True)
-            index_tensor = torch.arange(4).unsqueeze(0).expand_as(y).to(y.device)
-            choices = torch.sum(y * index_tensor, dim=1)
-            self.theta = choices * math.pi / 2
-        # else:
-            # initialize theta to 0
-            # self.theta = torch.zeros(num_nodes, dtype=pos.dtype, device=pos.device)
+        self.theta = self.get_theta(self.orient_logits)
 
         if pos.is_cuda:
             if self.algorithm == 'segment':

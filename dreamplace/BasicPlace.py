@@ -658,7 +658,8 @@ class BasicPlace(nn.Module):
 
     
     def update_best_theta(self):
-        choices = torch.argmax(nn.functional.gumbel_softmax(self.orient_logits, tau=1, hard=True), dim=1)
+        # choices = torch.argmax(nn.functional.gumbel_softmax(self.orient_logits, tau=1, hard=True), dim=1)
+        choices = torch.argmax(self.orient_logits, dim=1)
         # self.data_collections.best_theta = choices * np.pi / 2
         # update in-place
         self.data_collections.best_orient_choice.copy_(choices)
